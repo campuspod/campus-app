@@ -37,7 +37,7 @@
   box-shadow: none;
 
   &::placeholder { color: var(--app-muted, #6b757a); }
-  &:focus-visible { border-color: var(--app-accent, $primary); outline: none; box-shadow: 0 0 0 3px rgba(41, 174, 130, 0.14); }
+  &:focus-visible { border-color: var(--app-accent, $primary); outline: none; box-shadow: 0 0 0 3px rgba(224, 125, 146, 0.14); }
 }
 
 .composerFoot {
@@ -75,7 +75,7 @@
   transition: border-color 0.15s ease, background-color 0.15s ease;
 
   svg { color: var(--app-accent, $primary); }
-  @media (hover: hover) { &:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--app-hover, $hover-fill); border-color: rgba(41, 174, 130, 0.35); } }
+  @media (hover: hover) { &:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--app-hover, $hover-fill); border-color: rgba(224, 125, 146, 0.35); } }
   &[aria-pressed="true"] { background: var(--app-accent, $primary); border-color: var(--app-accent, $primary); color: var(--app-on-orange, #fff); svg { color: var(--app-on-orange, #fff); } }
   &[aria-disabled="true"], &:disabled { opacity: 0.55; cursor: not-allowed; }
 }
@@ -187,7 +187,7 @@
   border: 1px solid var(--app-border, $line);
   background: var(--app-accent-soft, $accent-soft);
 }
-.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, $surface); color: var(--app-accent, #229b72); }
+.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, $surface); color: var(--app-accent, #dc607a); }
 .achLabel { color: var(--app-accent-text, $primary); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
 .achTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: 17px; color: var(--app-text, $deep); overflow-wrap: anywhere; }
 .achLink { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; color: var(--app-accent-text, $primary); font-size: 13px; font-weight: 600; }
@@ -198,7 +198,7 @@
   overflow: hidden;
   border: 1px solid var(--app-border, transparent);
   background: var(--app-code-bg, #1c1917);
-  figcaption { padding: 6px 12px; background: var(--app-code-head, #2b2622); color: #d4e6e0; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+  figcaption { padding: 6px 12px; background: var(--app-code-head, #2b2622); color: #ecdfe1; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
   pre { margin: 0; padding: 12px; max-height: 420px; overflow: auto; }
   code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: var(--app-code-text, #f6f1ee); white-space: pre; }
 }
@@ -390,4 +390,20 @@
   .composerFoot { padding-left: 0; }
   .card { padding: 14px 14px 10px; }
   .actions { gap: 10px; }
+}
+
+// F33: Admin badge on posts and comments by admins (role checked on the server).
+.adminBadge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: $primary;
+  color: $surface;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  white-space: nowrap;
 }

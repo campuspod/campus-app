@@ -19,19 +19,19 @@
   place-items: center;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #cae7dd));
+  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #efdce0));
   color: var(--app-accent-text);
 
-  &[data-category="technology"], &[data-category="career"] { background: linear-gradient(135deg, var(--app-wash, $hover-fill), #9ddcc7); }
-  &[data-category="environment"], &[data-category="sports"] { background: linear-gradient(135deg, #efe9e3, #9de3cc); }
-  &[data-category="culture"], &[data-category="social"] { background: linear-gradient(135deg, #dbeee8, #5fdab1); }
+  &[data-category="technology"], &[data-category="career"] { background: linear-gradient(135deg, var(--app-wash, $hover-fill), #ebc6ce); }
+  &[data-category="environment"], &[data-category="sports"] { background: linear-gradient(135deg, #efe9e3, #f0ccd4); }
+  &[data-category="culture"], &[data-category="social"] { background: linear-gradient(135deg, #f3e7e9, #eeb6c3); }
 
   svg { position: relative; z-index: 1; }
 }
 
 :global(html[data-theme="dark"]) [data-themed="true"] .art {
-  background: radial-gradient(ellipse 80% 90% at 85% 0%, rgba(41, 174, 130, 0.24), transparent 65%), linear-gradient(135deg, #1b1714, #0f1e19);
-  color: #68dbb5;
+  background: radial-gradient(ellipse 80% 90% at 85% 0%, rgba(224, 125, 146, 0.24), transparent 65%), linear-gradient(135deg, #1b1714, #2a1519);
+  color: #eebac5;
   &[data-category="technology"], &[data-category="career"] { background: radial-gradient(ellipse 80% 90% at 85% 0%, rgba(96, 165, 250, 0.18), transparent 65%), linear-gradient(135deg, #171819, #1c1e22); }
   &[data-category="environment"], &[data-category="sports"] { background: radial-gradient(ellipse 80% 90% at 85% 0%, rgba(74, 222, 128, 0.16), transparent 65%), linear-gradient(135deg, #161816, #1b201b); }
   &[data-category="culture"], &[data-category="social"] { background: radial-gradient(ellipse 80% 90% at 85% 0%, rgba(244, 114, 182, 0.16), transparent 65%), linear-gradient(135deg, #1a1617, #221a1c); }

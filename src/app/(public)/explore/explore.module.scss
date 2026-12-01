@@ -4,9 +4,9 @@
 // Explore — same language as the landing page: dark intro band with orange light,
 // warm sand body, white cards, Inter throughout (owner request 2026-11-30).
 $x-bg: #0f0f11;
-$x-orange: #29b083;
-$x-orange-btn: #0f845d; // BUG-E2E-A11Y-06: white text needs 4.5:1 (this is 4.70:1)
-$x-sand: #ccebe0;
+$x-orange: #e11d48;
+$x-orange-btn: #be123c; // white text 6.3:1
+$x-sand: #f3e0e4;
 $x-body: var(--font-body), system-ui, sans-serif;
 
 @mixin x-container {
@@ -111,19 +111,19 @@ $x-body: var(--font-body), system-ui, sans-serif;
     padding: 0 8px;
     border-radius: 8px;
     background: rgba($x-orange, 0.16);
-    color: #5bd8af;
+    color: #edb3c0;
     font-size: 14px;
   }
   @media (hover: hover) { &:hover { border-color: rgba($x-orange, 0.6); background: rgba($x-orange, 0.06); } }
-  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
 }
 
 // ---------- Body ----------
 .body {
   padding-block: 48px 64px;
   background:
-    radial-gradient(ellipse 800px 480px at 100% 0%, rgba(#9ae0c9, 0.65), transparent 70%),
-    radial-gradient(ellipse 700px 420px at 0% 100%, rgba(#9ae0c9, 0.55), transparent 70%),
+    radial-gradient(ellipse 800px 480px at 100% 0%, rgba(#eec9d1, 0.65), transparent 70%),
+    radial-gradient(ellipse 700px 420px at 0% 100%, rgba(#eec9d1, 0.55), transparent 70%),
     $x-sand;
   color: #111;
 }
@@ -145,7 +145,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
   width: 48px;
   height: 48px;
   border-radius: 13px;
-  background: linear-gradient(145deg, #d7f4ea, #bfecdd);
+  background: linear-gradient(145deg, #f9e9ed, #f5dce2);
   color: $x-orange;
   box-shadow: 0 8px 18px rgba($x-orange, 0.16);
 }
@@ -166,7 +166,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #0c6346;
+  color: #ab1535;
 }
 .blurb { margin-top: 2px; font-size: 15px; color: #4a4340; }
 
@@ -184,19 +184,19 @@ $x-body: var(--font-body), system-ui, sans-serif;
   flex-direction: column;
   height: 100%;
   padding: 22px 22px 20px;
-  border: 1px solid #d4ede5;
+  border: 1px solid #f3e3e7;
   border-radius: 18px;
   background: #fffaf6;
-  box-shadow: 0 10px 30px rgba(#0c513a, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 10px 30px rgba(#8b152e, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
   color: #111;
   text-decoration: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   @media (hover: hover) {
-    &:hover { transform: translateY(-3px); border-color: rgba($x-orange, 0.45); box-shadow: 0 16px 38px rgba(#0c513a, 0.13); }
+    &:hover { transform: translateY(-3px); border-color: rgba($x-orange, 0.45); box-shadow: 0 16px 38px rgba(#8b152e, 0.13); }
   }
   &:focus-visible { outline: 3px solid $x-orange; outline-offset: 3px; }
 }
-.cardKind { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #0c6346; }
+.cardKind { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ab1535; }
 .cardTitle {
   margin-top: 8px;
   font-family: $x-body;
@@ -215,7 +215,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
   font-size: 14px;
   color: #4a4340;
   li { display: flex; align-items: center; gap: 8px; }
-  svg { flex: none; color: #0e7d58; }
+  svg { flex: none; color: #d71841; }
 }
 .cardCta {
   display: inline-flex;
@@ -225,7 +225,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
   padding-top: 18px;
   font-size: 14.5px;
   font-weight: 700;
-  color: #0e7d58;
+  color: #d71841;
 }
 
 // Empty state — calm, premium, with a clear next step.
@@ -237,10 +237,10 @@ $x-body: var(--font-body), system-ui, sans-serif;
   align-items: center;
   gap: 20px;
   padding: 26px 28px;
-  border: 1px solid #d4ede5;
+  border: 1px solid #f3e3e7;
   border-radius: 18px;
   background: #fffaf6;
-  box-shadow: 0 10px 30px rgba(#0c513a, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 10px 30px rgba(#8b152e, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
   &::before {
     content: "";
     position: absolute;
@@ -249,7 +249,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
     width: 260px;
     height: 160px;
     border-radius: 50%;
-    background: linear-gradient(200deg, rgba($x-orange, 0.35), rgba(#68dbb5, 0.15) 50%, transparent 75%);
+    background: linear-gradient(200deg, rgba($x-orange, 0.35), rgba(#eebac5, 0.15) 50%, transparent 75%);
     pointer-events: none;
   }
   > * { position: relative; }
@@ -261,7 +261,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
   height: 56px;
   border-radius: 14px;
   border: 1px dashed rgba($x-orange, 0.5);
-  background: #e9f9f3;
+  background: #fcf3f5;
   color: $x-orange;
 }
 .emptyTitle { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; color: #111; }
@@ -271,16 +271,16 @@ $x-body: var(--font-body), system-ui, sans-serif;
   align-items: center;
   gap: 6px;
   padding: 10px 16px;
-  border: 1px solid rgba(#0e7d58, 0.35);
+  border: 1px solid rgba(#d71841, 0.35);
   border-radius: 10px;
   background: #fff;
-  color: #0c6346;
+  color: #ab1535;
   font-size: 14.5px;
   font-weight: 700;
   white-space: nowrap;
   text-decoration: none;
   transition: border-color 0.18s ease, background-color 0.18s ease;
-  @media (hover: hover) { &:hover { border-color: #0e7d58; background: #effaf7; } }
+  @media (hover: hover) { &:hover { border-color: #d71841; background: #fff5f7; } }
   &:focus-visible { outline: 3px solid $x-orange; outline-offset: 3px; }
 }
 
@@ -324,12 +324,12 @@ $x-body: var(--font-body), system-ui, sans-serif;
   text-decoration: none;
   white-space: nowrap;
   transition: background-color 0.18s ease, border-color 0.18s ease;
-  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
 }
 .ctaPrimary {
   background: $x-orange-btn;
   color: #fff;
-  @media (hover: hover) { &:hover { background: #0d7553; } }
+  @media (hover: hover) { &:hover { background: #9f1239; } }
 }
 .ctaSecondary {
   border: 1px solid rgba(255, 255, 255, 0.5);
@@ -358,28 +358,28 @@ $x-body: var(--font-body), system-ui, sans-serif;
   .main { background: #0c0c0c; }
   .body {
     background:
-      radial-gradient(ellipse 800px 480px at 100% 0%, rgba(41, 174, 130, 0.12), transparent 70%),
-      radial-gradient(ellipse 700px 420px at 0% 100%, rgba(41, 174, 130, 0.1), transparent 70%),
+      radial-gradient(ellipse 800px 480px at 100% 0%, rgba(224, 125, 146, 0.12), transparent 70%),
+      radial-gradient(ellipse 700px 420px at 0% 100%, rgba(224, 125, 146, 0.1), transparent 70%),
       #0c0c0c;
     color: #f5f5f4;
   }
   .h2, .cardTitle, .emptyTitle { color: #f5f5f4; }
   .blurb, .facts, .emptyBody { color: #a8a29e; }
-  .count, .cardKind, .cardCta { color: #2ec391; }
-  .facts svg { color: #2ec391; }
-  .sectionIcon { background: rgba(41, 174, 130, 0.14); }
+  .count, .cardKind, .cardCta { color: #e697a8; }
+  .facts svg { color: #e697a8; }
+  .sectionIcon { background: rgba(224, 125, 146, 0.14); }
   .card, .empty {
     border-color: rgba(255, 255, 255, 0.09);
     background: #151413;
     box-shadow: none;
     color: #f5f5f4;
   }
-  .card:hover { border-color: rgba(41, 174, 130, 0.45); box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45); }
-  .emptyIcon { background: rgba(41, 174, 130, 0.14); }
+  .card:hover { border-color: rgba(224, 125, 146, 0.45); box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45); }
+  .emptyIcon { background: rgba(224, 125, 146, 0.14); }
   .emptyCta {
     background: #1c1a18;
     border-color: rgba(255, 255, 255, 0.12);
-    color: #2ec391;
-    &:hover { border-color: #2ec391; background: rgba(41, 174, 130, 0.1); }
+    color: #e697a8;
+    &:hover { border-color: #e697a8; background: rgba(224, 125, 146, 0.1); }
   }
 }

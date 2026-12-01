@@ -5,7 +5,7 @@
   place-items: center;
   flex: none;
   border-radius: 50%;
-  background: var(--app-avatar-bg, linear-gradient(135deg, #dcf5ed, #b1e8d6));
+  background: var(--app-avatar-bg, linear-gradient(135deg, #faecef, #f3d5dc));
   color: var(--app-avatar-fg, $primary-hover);
   font-family: var(--font-display), system-ui, sans-serif;
   font-weight: 700;
@@ -16,6 +16,6 @@
 // BUG-E2E-A11Y-03: the dark avatar only belongs on dark surfaces. Pages outside the themed set stay
 // light even when the saved theme is dark, and there the dark colours dropped to ~1.8:1.
 :global(html[data-theme="dark"]) :global(body:has([data-home="true"], [data-themed="true"])) .avatar {
-  --app-avatar-bg: rgba(41, 174, 130, 0.2);
-  --app-avatar-fg: #2ec391;
+  --app-avatar-bg: rgba(224, 125, 146, 0.2);
+  --app-avatar-fg: #e697a8;
 }

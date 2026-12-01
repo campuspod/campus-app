@@ -19,8 +19,9 @@ export function PostCard({ post, full = false }) {
           <Link id={`post-${post.id}-author`} href={`/profile/${post.author.id}`} className={styles.name}>
             {post.author.name}
           </Link>
+          {post.author.admin ? <span className={styles.adminBadge}>Admin</span> : null}
           <p className={styles.meta}>
-            {post.author.program ? `${post.author.program} student · ` : ""}
+            {post.author.admin ? `${post.author.title} · ` : post.author.program ? `${post.author.program} student · ` : ""}
             <Link href={`/posts/${post.id}`} className={styles.time}>
               <time dateTime={post.createdAt}>{time}</time>
             </Link>
@@ -70,7 +71,8 @@ export function PostCard({ post, full = false }) {
                 <p>
                   <Link href={`/profile/${c.author.id}`} className={styles.commentName}>
                     {c.author.name}
-                  </Link>{" "}
+                  </Link>
+                  {c.author.admin ? <span className={styles.adminBadge}>Admin</span> : null}{" "}
                   <span className={styles.meta}>{relativeTime(c.createdAt)}</span>
                 </p>
                 <LinkifiedText text={c.text} className={styles.commentText} />

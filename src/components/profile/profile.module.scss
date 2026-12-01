@@ -137,7 +137,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   gap: 14px;
   min-height: 66px;
   padding: 12px;
-  border: 1.5px dashed #47cca0;
+  border: 1.5px dashed #e6a6b4;
   border-radius: $radius-sm;
   background: $bg;
   color: $ink;
@@ -288,7 +288,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   background:
     radial-gradient(circle at 88% -30%, rgba($surface, 0.7) 0 22%, transparent 23%),
     radial-gradient(circle at 70% 140%, rgba($accent, 0.55) 0 30%, transparent 31%),
-    linear-gradient(115deg, #efe4f6 0%, #f8e6ee 45%, #e0f6ef 100%);
+    linear-gradient(115deg, #efe4f6 0%, #f8e6ee 45%, #faeef1 100%);
 }
 
 .headerBody {
@@ -539,4 +539,20 @@ $pad: clamp(16px, 2.5vw, 28px);
   .connect { width: 100%; }
   .person { grid-template-columns: auto minmax(0, 1fr); > div:last-child { grid-column: 1 / -1; } }
   .searchForm { flex-direction: column; }
+}
+
+// F33: Admin badge next to an admin's name.
+.adminBadge {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: $primary;
+  color: $surface;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }

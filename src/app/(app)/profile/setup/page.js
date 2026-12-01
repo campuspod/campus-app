@@ -1,4 +1,5 @@
-import { requireUser } from "@/lib/server/auth";
+import { redirect } from "next/navigation";
+import { hasRole, requireUser } from "@/lib/server/auth";
 import { getDb } from "@/lib/server/db";
 import { isReady } from "@/lib/server/readiness";
 import { getOwnProfileForm } from "@/lib/server/profiles";
@@ -10,6 +11,8 @@ export const metadata = { title: "Set up your profile" };
 
 export default async function ProfileSetupPage() {
   const user = await requireUser("/profile/setup");
+  // F33: admins have a staff profile in the admin console, not the student profile.
+  if (hasRole(user, "admin")) redirect("/admin/profile");
   let result;
   if (!isReady("database")) result = { status: "unconfigured" };
   else {

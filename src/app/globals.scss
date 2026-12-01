@@ -127,7 +127,7 @@ img, svg { display: block; max-width: 100%; }
   background: $accent-soft;
   color: $primary-hover;
   border-color: $accent-line;
-  @include hover { background: #d6f3ea; }
+  @include hover { background: #f8e9ec; }
 }
 .btn-ghost {
   background: transparent;
@@ -280,11 +280,11 @@ html[data-theme="dark"] :is([data-themed="true"], [data-home="true"], [data-shel
   --t-muted: #a8a29e;
   --t-line: rgba(255, 255, 255, 0.09);
   --t-line-strong: rgba(255, 255, 255, 0.16);
-  --t-primary: #2ec391;
-  --t-primary-hover: #5fd4ab;
-  --t-brand-tint: rgba(41, 174, 130, 0.14);
-  --t-accent-soft: rgba(41, 174, 130, 0.12);
-  --t-accent-line: rgba(41, 174, 130, 0.35);
+  --t-primary: #fb7185;
+  --t-primary-hover: #fda4af;
+  --t-brand-tint: rgba(224, 125, 146, 0.14);
+  --t-accent-soft: rgba(224, 125, 146, 0.12);
+  --t-accent-line: rgba(224, 125, 146, 0.35);
   --t-success: #4ade80;
   --t-danger: #f87171;
 }

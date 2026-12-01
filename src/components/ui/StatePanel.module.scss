@@ -12,7 +12,7 @@
 
   &[data-compact] { padding: 14px 16px; }
   &[data-variant="error"] { border-color: rgba(179, 38, 30, 0.3); .icon { background: rgba(179, 38, 30, 0.12); color: $danger; } }
-  &[data-variant="unconfigured"] { background: var(--app-surface-2, $surface-2); .icon { background: rgba(245, 158, 11, 0.14); color: #26a379; } }
+  &[data-variant="unconfigured"] { background: var(--app-surface-2, $surface-2); .icon { background: rgba(245, 158, 11, 0.14); color: #dd6d85; } }
 }
 
 .icon {

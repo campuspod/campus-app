@@ -36,9 +36,9 @@
       bottom: -8px;
       height: 2px;
       border-radius: 2px;
-      background: #29b083;
+      background: #e17f94;
     }
-    &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+    &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
   }
 }
 
@@ -67,8 +67,8 @@
   color: var(--l-text, #fff);
   cursor: pointer;
   transition: border-color 0.18s ease, background-color 0.18s ease;
-  @media (hover: hover) { &:hover { border-color: #29b083; color: #29b083; } }
-  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  @media (hover: hover) { &:hover { border-color: #e17f94; color: #e17f94; } }
+  &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
 }
 .loginBtn,
 .startBtn {
@@ -83,7 +83,7 @@
   text-decoration: none;
   white-space: nowrap;
   transition: background-color 0.18s ease, border-color 0.18s ease;
-  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
 }
 .loginBtn {
   padding: 8px 18px;
@@ -95,9 +95,9 @@
 }
 .startBtn {
   padding: 8px 16px;
-  background: #0f845d; // BUG-E2E-A11Y-06: 4.70:1 with white
+  background: #be123c; // crimson, white text 6.3:1
   color: #fff;
-  @media (hover: hover) { &:hover { background: #0d7553; } }
+  @media (hover: hover) { &:hover { background: #9f1239; } }
 }
 
 .footer {

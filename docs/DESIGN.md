@@ -1,4 +1,23 @@
-# Design tokens — "Black, White & Emerald" (owner decision 2026-12-01)
+# Design tokens — "Crimson & Charcoal" (owner decision 2026-12-01, palette option 8)
+
+**2026-12-01 (later the same day): the owner chose palette 8, "Crimson & Charcoal".**
+
+The brand moved from emerald to crimson. Every emerald value in `src/` was converted at the same luminance; semantic greens (success, "Eligible", correct answers) and other section colours stay as they were.
+
+| Use | Light | Dark |
+|---|---|---|
+| Buttons and links | `#BE123C`, with white text (6.3:1) | — |
+| Accents | `#FB7185`, with dark text `#1A0509` | `#FB7185` |
+| Decorative and logo | `#E11D48` | `#E11D48` |
+| Neutrals | stay charcoal and white | stay charcoal and white |
+
+Medal 3 is bronze again; it's a semantic colour, not the brand colour.
+
+Images:
+- The logo, mark and app icons were recoloured to crimson from the original orange files. The emerald versions are in `public/brand/original/emerald-2026-12/`.
+- The landing photo is now `public/images/hero-students-crimson.jpg`.
+
+# (previous) "Black, White & Emerald" (owner decision 2026-12-01)
 
 **2026-12-01:** The owner switched the brand colour from orange to **emerald green, with black and white**.
 

@@ -858,3 +858,11 @@ export const inviteSetupSchema = z.discriminatedUnion("action", [
   z.strictObject({ action: z.literal("peek"), token: inviteToken }),
   z.strictObject({ action: z.literal("complete"), token: inviteToken, password: ruled(rules.password) }),
 ]);
+
+// ---- F33 admin (staff) profile ----
+export const staffProfileSchema = z.strictObject({
+  name: z.string().trim().min(2, "Enter your name.").max(60, "Name must be 60 characters or fewer."),
+  title: z.string().trim().min(2, "Add your designation, e.g. Co-founder.").max(60, "Designation must be 60 characters or fewer."),
+  about: z.string().trim().max(400, "Keep the bio under 400 characters.").optional().default(""),
+  linkedin: social("linkedin").optional().default(""),
+});

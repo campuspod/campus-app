@@ -18,9 +18,9 @@ export default async function OpengraphImage() {
         <div style={{ display: "flex", flexDirection: "column", fontSize: 86, fontWeight: 800, lineHeight: 1.02, color: "#1c1917" }}>
           <span>Find your people.</span>
           <span>Build something</span>
-          <span style={{ color: "#30cd98" }}>together.</span>
+          <span style={{ color: "#e9a2b2" }}>together.</span>
         </div>
-        <div style={{ display: "flex", height: 18, background: "#0e7d58", borderRadius: 9, width: 420 }} />
+        <div style={{ display: "flex", height: 18, background: "#d71841", borderRadius: 9, width: 420 }} />
       </div>
     ),
     size,

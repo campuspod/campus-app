@@ -38,10 +38,10 @@
 }
 
 .dot { position: absolute; left: 10px; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: $danger; transform: translateY(-50%); }
-.icon { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: $radius; background: $accent-soft; color: #229b72; }
+.icon { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: $radius; background: $accent-soft; color: #dc607a; }
 .body { min-width: 0; font-size: 17px; overflow-wrap: anywhere; strong { color: $ink; } }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; color: $muted; font-size: 14px; }
-.unreadTag { margin-left: 6px; padding: 1px 8px; border-radius: 6px; background: #cae7dd; color: $deep; font-weight: 600; }
+.unreadTag { margin-left: 6px; padding: 1px 8px; border-radius: 6px; background: #efdce0; color: $deep; font-weight: 600; }
 .cta { display: grid; justify-items: end; }
 .empty { padding: 0 18px 18px; }
 

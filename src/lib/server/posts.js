@@ -82,11 +82,18 @@ async function authorsById(db, ids) {
   const unique = [...new Set(ids)];
   const oids = unique.filter((i) => ObjectId.isValid(i)).map((i) => new ObjectId(i));
   const [users, profiles] = await Promise.all([
-    db.collection("user").find({ _id: { $in: oids } }, { projection: { name: 1, image: 1 } }).toArray(),
-    db.collection("profiles").find({ _id: { $in: unique } }, { projection: { name: 1, program: 1 } }).toArray(),
+    db.collection("user").find({ _id: { $in: oids } }, { projection: { name: 1, image: 1, roles: 1 } }).toArray(),
+    db.collection("profiles").find({ _id: { $in: unique } }, { projection: { name: 1, program: 1, title: 1 } }).toArray(),
   ]);
   const p = new Map(profiles.map((x) => [x._id, x]));
-  return new Map(users.map((u) => [String(u._id), { id: String(u._id), name: p.get(String(u._id))?.name || u.name || "Member", image: u.image || null, program: p.get(String(u._id))?.program || "" }]));
+  // F33: the Admin badge comes from the author's real role (server-side), never from the client.
+  return new Map(
+    users.map((u) => {
+      const prof = p.get(String(u._id));
+      const admin = Array.isArray(u.roles) && u.roles.includes("admin");
+      return [String(u._id), { id: String(u._id), name: prof?.name || u.name || "Member", image: u.image || null, program: admin ? "" : prof?.program || "", admin, title: admin ? prof?.title || "Campus Pod team" : "" }];
+    }),
+  );
 }
 
 async function decorate(db, viewer, posts, { commentsPer = 2 } = {}) {

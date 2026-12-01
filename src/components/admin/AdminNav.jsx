@@ -8,6 +8,7 @@ import styles from "./AdminShell.module.scss";
 /** Sections not built yet stay visible but are not links (no dead ends). */
 export const ADMIN_NAV = [
   { href: "/admin", label: "Overview", icon: "home", exact: true },
+  { href: "/admin/profile", label: "My profile", icon: "user" },
   { href: "/admin/content", label: "Site content", icon: "doc" },
   { href: "/admin/announcements", label: "Announcements", icon: "flag" },
   { href: "/admin/placements", label: "Sponsored placements", icon: "megaphone" },

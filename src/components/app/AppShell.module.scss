@@ -16,7 +16,7 @@
   --app-line: #{$line};
   --app-border: #{$line};
   --app-accent: #{$orange};
-  --app-accent-soft: #e5f7f1;
+  --app-accent-soft: #fff1f2;
   --app-accent-text: #{$primary};
   --app-search-bg: #f1efeb;
   --app-search-border: transparent;
@@ -40,24 +40,24 @@
     --app-text: #1c1917;
     --app-muted: #635c56;
     --app-line: #eae5df;
-    --app-border: #d8e6e1;
-    --app-accent: #26a278;
-    --app-accent-soft: #e5f7f1;
-    --app-accent-text: #0d7451;
+    --app-border: #ebe1e3;
+    --app-accent: #be123c;
+    --app-accent-soft: #fff1f2;
+    --app-accent-text: #be123c;
     --app-search-bg: #f2efeb;
     --app-search-border: transparent;
     --app-input-bg: #faf8f5;
-    --app-on-orange: #02130e;
-    --app-disabled-bg: #dbe9e5;
+    --app-on-orange: #ffffff;
+    --app-disabled-bg: #eee4e6;
     --app-disabled-text: #827b75;
-    --app-ring-track: #dceae6;
+    --app-ring-track: #efe4e7;
     --app-code-bg: #1e1b18;
     --app-code-head: #2b2622;
     --app-code-text: #f5f2ee;
     --app-comment-bg: #f5f2ee;
     --app-pill-bg: #faf8f5;
     --app-shadow: 0 1px 2px rgba(28, 25, 23, 0.04), 0 4px 12px rgba(28, 25, 23, 0.03);
-    --app-card-hover-border: #aedccd;
+    --app-card-hover-border: #e9cbd1;
     --app-card-hover-shadow: 0 2px 6px rgba(31, 27, 29, 0.05), 0 14px 30px rgba(31, 27, 29, 0.08);
     --app-danger: #b3261e;
     --app-success: #2f7a4b;
@@ -76,13 +76,13 @@
   --app-muted: #9c9690;
   --app-line: rgba(255, 255, 255, 0.08);
   --app-border: rgba(255, 255, 255, 0.09);
-  --app-accent: #29ae82;
-  --app-accent-soft: rgba(41, 174, 130, 0.14);
-  --app-accent-text: #2ec391;
+  --app-accent: #fb7185;
+  --app-accent-soft: rgba(251, 113, 133, 0.14);
+  --app-accent-text: #fb7185;
   --app-search-bg: #1a1816;
   --app-search-border: rgba(255, 255, 255, 0.1);
   --app-input-bg: #1a1816;
-  --app-on-orange: #02130e;
+  --app-on-orange: #1a0509;
   --app-disabled-bg: #2a2724;
   --app-disabled-text: #8c857e;
   --app-ring-track: rgba(255, 255, 255, 0.1);
@@ -93,16 +93,16 @@
   --app-pill-bg: #1b1917;
   --app-shadow: none;
   --app-tile-keep: 0%;
-  --app-card-hover-border: rgba(41, 174, 130, 0.38);
+  --app-card-hover-border: rgba(224, 125, 146, 0.38);
   --app-card-hover-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
   --app-danger: #f87171;
   --app-success: #4ade80;
   --app-chip-bg: #1d1b19;
-  --app-selected-bg: #0e7d58;
-  --app-accent-line: rgba(41, 174, 130, 0.3);
+  --app-selected-bg: #d71841;
+  --app-accent-line: rgba(224, 125, 146, 0.3);
   // Dark values for light-only pastels in the F17 page stylesheets (light keeps each fallback).
   --app-wash: #1b1917;
-  --app-warm: #15241f;
+  --app-warm: #2f1b20;
   --st-ok-bg: rgba(74, 222, 128, 0.12);
   --st-ok-fg: #86efac;
   --st-ok-line: rgba(74, 222, 128, 0.32);
@@ -230,14 +230,14 @@
   }
 
   &:hover {
-    border-color: rgba(41, 174, 130, 0.35);
+    border-color: rgba(224, 125, 146, 0.35);
   }
 
   &:focus-visible {
     outline: none;
     border-color: var(--app-accent);
     background: var(--app-input-bg);
-    box-shadow: 0 0 0 3px rgba(41, 174, 130, 0.14);
+    box-shadow: 0 0 0 3px rgba(224, 125, 146, 0.14);
   }
 }
 

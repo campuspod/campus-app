@@ -14,12 +14,12 @@
   overflow: hidden;
   padding: clamp(96px, 12vw, 140px) clamp(16px, 4vw, 60px) clamp(40px, 6vw, 64px);
   background:
-    radial-gradient(ellipse 50% 90% at 85% 0%, rgba(41, 174, 130, 0.18), transparent 70%),
+    radial-gradient(ellipse 50% 90% at 85% 0%, rgba(224, 125, 146, 0.18), transparent 70%),
     #0f0f11;
   color: #fff;
 }
 .heroInner { max-width: 1120px; margin: 0 auto; display: grid; gap: 12px; }
-.kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #2ec391; }
+.kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #e697a8; }
 .h1 { margin: 0; font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -0.03em; }
 .lead { margin: 0; max-width: 64ch; font-size: clamp(15px, 1.4vw, 17.5px); line-height: 1.6; color: #d6d1cc; }
 .updated { margin: 4px 0 0; font-size: 13.5px; color: #a8a29e; }
@@ -66,12 +66,12 @@
   min-height: 44px;
   padding: 0 20px;
   border-radius: 10px;
-  background: #0f845d;
+  background: #be123c;
   color: #fff;
   font-weight: 700;
   text-decoration: none;
-  @media (hover: hover) { &:hover { background: #0d7553; } }
-  &:focus-visible { outline: 3px solid #2ec391; outline-offset: 3px; }
+  @media (hover: hover) { &:hover { background: #ca163d; } }
+  &:focus-visible { outline: 3px solid #e697a8; outline-offset: 3px; }
 }
 
 // Legal pages: table of contents beside the text on wide screens.

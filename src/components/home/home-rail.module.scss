@@ -139,7 +139,7 @@
 
   &[data-rank="1"] { background: rgba(245, 158, 11, 0.22); color: #f59e0b; }
   &[data-rank="2"] { background: rgba(148, 163, 184, 0.22); color: #94a3b8; }
-  &[data-rank="3"] { background: rgba(38, 163, 121, 0.22); color: #26a379; }
+  &[data-rank="3"] { background: rgba(221, 109, 133, 0.22); color: #dd6d85; }
 }
 
 .rankName {
@@ -234,7 +234,7 @@
 .eventBtn {
   padding: 4px 10px;
   border-radius: 7px;
-  border: 1px solid rgba(41, 174, 130, 0.45);
+  border: 1px solid rgba(224, 125, 146, 0.45);
   color: var(--app-accent-text);
   font-size: 11.5px;
   font-weight: 600;

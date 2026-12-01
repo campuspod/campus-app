@@ -11,9 +11,13 @@ function userObjectId(id) {
   return ObjectId.isValid(id) ? new ObjectId(id) : null;
 }
 
+const isAdminUser = (user) => Array.isArray(user?.roles) && user.roles.includes("admin");
+
 /** Fields safe to show other members (never email or mobile). */
 function publicView(user, profile, college) {
   return {
+    admin: isAdminUser(user),
+    title: isAdminUser(user) ? profile?.title || "Campus Pod team" : "",
     id: String(user._id),
     name: profile?.name || user.name || "Member",
     image: user.image || null,
@@ -41,7 +45,7 @@ async function collegeFor(db, user) {
 export async function getMemberProfile(db, id) {
   const _id = userObjectId(id);
   if (!_id) return null;
-  const user = await db.collection("user").findOne({ _id }, { projection: { name: 1, image: 1, collegeId: 1 } });
+  const user = await db.collection("user").findOne({ _id }, { projection: { name: 1, image: 1, collegeId: 1, roles: 1 } });
   if (!user) return null;
   const [profile, college] = await Promise.all([db.collection("profiles").findOne({ _id: String(_id) }), collegeFor(db, user)]);
   return publicView(user, profile, college);
@@ -70,6 +74,25 @@ export async function getOwnProfileForm(db, sessionUser) {
     college: college ? { name: college.name } : null,
     completed: Boolean(profile?.completedAt),
   };
+}
+
+/** F33: an admin's staff profile (no student fields). */
+export async function getStaffProfile(db, sessionUser) {
+  const p = await db.collection("profiles").findOne({ _id: String(sessionUser.id) }, { projection: { name: 1, title: 1, about: 1, linkedin: 1 } });
+  return { name: p?.name || sessionUser.name || "", title: p?.title || "", about: p?.about || "", linkedin: p?.linkedin || "" };
+}
+
+/** F33: save an admin's staff profile; the caller (adminPost) has already checked the admin role. */
+export async function saveStaffProfile(db, userId, values) {
+  const now = new Date();
+  await db.collection("profiles").updateOne(
+    { _id: String(userId) },
+    { $set: { kind: "staff", name: values.name, nameLower: values.name.toLowerCase(), title: values.title, about: values.about, linkedin: values.linkedin, updatedAt: now }, $setOnInsert: { completedAt: now, createdAt: now } },
+    { upsert: true },
+  );
+  const _id = userObjectId(userId);
+  if (_id) await db.collection("user").updateOne({ _id }, { $set: { name: values.name, updatedAt: now } });
+  return getStaffProfile(db, { id: userId, name: values.name });
 }
 
 export async function isProfileComplete(db, userId) {

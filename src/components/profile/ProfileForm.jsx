@@ -38,7 +38,7 @@ function UploadButton({ ready, label, className = "" }) {
   );
 }
 
-function PhotoControl({ name, image, ready }) {
+export function PhotoControl({ name, image, ready }) {
   const router = useRouter();
   const uid = useId();
   const input = useRef(null);

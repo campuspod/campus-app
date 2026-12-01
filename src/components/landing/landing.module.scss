@@ -5,16 +5,16 @@
 // Theme = <html data-theme="light|dark"> (set before paint from the cp-theme cookie or the
 // system setting). Every colour below comes from the --l-* variables.
 
-$o: #29b083;
+$o: #e11d48; // crimson (matches the logo)
 // BUG-E2E-A11Y-06 (owner decision 2026-12-01, option B): white text needs a darker orange
-// behind it. #0f845d + white = 4.70:1 (WCAG AA 4.5:1); #29b083 stays for decoration.
-$o-btn: #0f845d;
-$o-btn-hover: #0d7553;
+// behind it. Crimson #be123c + white = 6.3:1 (owner palette "Crimson & Charcoal", 2026-12-01).
+$o-btn: #be123c; // white text 6.3:1
+$o-btn-hover: #9f1239;
 
 .landing {
   // dark (default)
   --l-bg: #0f0f11;
-  --l-bg-glow: rgba(41, 176, 131, 0.16);
+  --l-bg-glow: rgba(225, 29, 72, 0.18);
   --l-text: #ffffff;
   --l-nav: #ece7e2;
   --l-body: #d6d0ca;
@@ -24,12 +24,12 @@ $o-btn-hover: #0d7553;
   --l-surface-2: #211f1d;
   --l-border: rgba(255, 255, 255, 0.08);
   --l-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
-  --l-tile: rgba(41, 176, 131, 0.14);
+  --l-tile: rgba(225, 29, 72, 0.14);
   --l-step-bg: #1a1918;
-  --l-why-bg: linear-gradient(135deg, #0d1d17 0%, #191614 55%, #141313 100%);
+  --l-why-bg: linear-gradient(135deg, #2b1318 0%, #191614 55%, #141313 100%);
   --l-soft-btn: #{$o-btn};
   --l-soft-btn-text: #ffffff;
-  --l-accent: #2dbe8e;
+  --l-accent: #fb7185;
   --l-photo-fade: #0f0f11;
   --l-chip: rgba(15, 15, 17, 0.4);
 
@@ -39,24 +39,24 @@ $o-btn-hover: #0d7553;
 }
 
 :global(html[data-theme="light"]) .landing {
-  --l-bg: #e9f9f3;
-  --l-bg-glow: rgba(41, 176, 131, 0.1);
+  --l-bg: #fcf3f5;
+  --l-bg-glow: rgba(225, 29, 72, 0.08);
   --l-text: #141414;
   --l-nav: #2a2522;
   --l-body: #3d3632;
   --l-muted: #6b625c;
   --l-outline: rgba(20, 20, 20, 0.28);
   --l-surface: #ffffff;
-  --l-surface-2: #f2fbf8;
-  --l-border: #caebe0;
-  --l-shadow: 0 16px 40px rgba(12, 81, 58, 0.1);
-  --l-tile: #e3f7f1;
+  --l-surface-2: #fff6f8;
+  --l-border: #f3dee3;
+  --l-shadow: 0 16px 40px rgba(139, 21, 46, 0.1);
+  --l-tile: #fff1f2;
   --l-step-bg: transparent;
-  --l-why-bg: linear-gradient(135deg, #e5f7f1 0%, #f2fbf8 60%, #e9f9f3 100%);
-  --l-soft-btn: #d0f1e6;
+  --l-why-bg: linear-gradient(135deg, #fbf1f3 0%, #fff6f8 60%, #fcf3f5 100%);
+  --l-soft-btn: #ffe4e6;
   --l-soft-btn-text: #1c1917;
-  --l-accent: #259e75; // was #27a67c (2.81:1 on #e9f9f3); now 3.1:1 for large text
-  --l-photo-fade: #e9f9f3;
+  --l-accent: #be123c; // 6.3:1 on white
+  --l-photo-fade: #fcf3f5;
   --l-chip: rgba(255, 255, 255, 0.92);
 }
 
@@ -171,7 +171,7 @@ $o-btn-hover: #0d7553;
   white-space: nowrap;
   transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
   &:active { transform: translateY(1px); }
-  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  &:focus-visible { outline: 3px solid #f3d8de; outline-offset: 3px; }
 }
 .ctaPrimary {
   background: $o-btn;
@@ -371,7 +371,7 @@ $o-btn-hover: #0d7553;
   font-size: 13px;
   &[data-rank="1"] { background: #f5b400; color: #1a1300; }
   &[data-rank="2"] { background: #c8c4bf; color: #1a1a1a; }
-  &[data-rank="3"] { background: #26a077; color: #fff; }
+  &[data-rank="3"] { background: #db6982; color: #fff; }
 }
 .boardName { font-weight: 600; }
 .points { color: #e9e4df; font-weight: 600; }
@@ -564,7 +564,7 @@ $o-btn-hover: #0d7553;
 .appTop { display: flex; align-items: center; justify-content: space-between; }
 .appBar { width: 30%; height: 0.6em; border-radius: 1em; background: rgba(255, 255, 255, 0.06); }
 .appIcons { display: flex; gap: 0.6em; i { width: 1.3em; height: 1.3em; border-radius: 50%; background: rgba(255, 255, 255, 0.12); } }
-.appAvatar { background: linear-gradient(135deg, #68dbb5, $o) !important; }
+.appAvatar { background: linear-gradient(135deg, #eebac5, $o) !important; }
 .appHello { margin-top: 1.2em; font-size: 1.5em; font-weight: 800; color: #fff; }
 .appSub { margin-top: 0.2em; color: #9d968f; }
 .appCards { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0.9em; margin-top: 1.2em; }
@@ -577,7 +577,7 @@ $o-btn-hover: #0d7553;
   border-radius: 0.8em;
   em { font-style: normal; font-weight: 700; color: $o; }
 }
-.appHack { background: linear-gradient(120deg, #2a1e3f 0%, #5b2a8f 70%, #8f3fd1 100%); em { color: #5bd8af; } }
+.appHack { background: linear-gradient(120deg, #2a1e3f 0%, #5b2a8f 70%, #8f3fd1 100%); em { color: #edb3c0; } }
 .appQuiz { background: #1d1c1f; border: 1px solid rgba(255, 255, 255, 0.06); b { position: absolute; right: 0.9em; top: 50%; transform: translateY(-50%); color: $o; font-size: 1.6em; } }
 .appLine { width: 70%; height: 0.55em; border-radius: 1em; background: rgba(255, 255, 255, 0.18); }
 .appLabel { margin-top: 1.2em; font-weight: 700; color: #fff; }
@@ -598,9 +598,9 @@ $o-btn-hover: #0d7553;
   gap: 0.55em;
   li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.9em; padding: 0.7em 0.9em; border-radius: 0.7em; background: #1a191c; border: 1px solid rgba(255, 255, 255, 0.05); }
 }
-.appDate { width: 2.6em; height: 2.6em; border-radius: 0.6em; background: rgba(41, 174, 130, 0.16); box-shadow: inset 0 0 0 1px rgba(41, 174, 130, 0.35); }
+.appDate { width: 2.6em; height: 2.6em; border-radius: 0.6em; background: rgba(224, 125, 146, 0.16); box-shadow: inset 0 0 0 1px rgba(224, 125, 146, 0.35); }
 .appRow { display: grid; gap: 0.45em; i { display: block; height: 0.55em; border-radius: 1em; background: rgba(255, 255, 255, 0.2); } i:first-child { width: 55%; } i:last-child { width: 35%; background: rgba(255, 255, 255, 0.1); } }
-.appChip { width: 4.5em; height: 1.6em; border-radius: 1em; background: rgba(41, 174, 130, 0.22); }
+.appChip { width: 4.5em; height: 1.6em; border-radius: 1em; background: rgba(224, 125, 146, 0.22); }
 
 // ---------- Closing CTA ----------
 .cta {
@@ -640,7 +640,7 @@ $o-btn-hover: #0d7553;
   line-height: 1.2;
   letter-spacing: -0.03em;
   color: #fff;
-  .accentInline { color: #2dbe8e; }
+  .accentInline { color: #e590a3; }
 }
 .ctaText { grid-column: 3; grid-row: 1; max-width: 36ch; font-size: 15px; line-height: 1.55; color: #e4dfda; }
 .cta .ctaPrimary { grid-column: 4; grid-row: 1; }

@@ -22,7 +22,7 @@
   justify-content: center;
   gap: 14px;
   min-height: 96px;
-  border: 1.5px dashed var(--st-bad-line, #47cca0);
+  border: 1.5px dashed var(--st-bad-line, #e6a6b4);
   border-radius: $radius;
   background: var(--app-wash, $bg);
   color: var(--app-text);
@@ -39,7 +39,7 @@
   align-items: center;
   gap: 14px;
   padding: 14px 16px;
-  border: 1px solid var(--app-accent-line, #aee8d4);
+  border: 1px solid var(--app-accent-line, #f3d4db);
   border-radius: $radius;
   background: var(--app-wash, $bg);
   > svg { color: var(--app-accent-text); }
@@ -264,7 +264,7 @@
   display: grid;
   gap: 10px;
   padding: 18px;
-  border: 1px solid var(--app-accent-line, #aee8d4);
+  border: 1px solid var(--app-accent-line, #f3d4db);
   border-radius: $radius;
   background: var(--app-surface);
   &[data-state="done"] { border-color: var(--st-ok-line, #b9dcc4); background: var(--st-ok-bg, $bg); }
@@ -390,9 +390,9 @@
 // Recommendations
 .recGroup { display: grid; gap: 8px; }
 .recGroupTitle { font-size: 18px; color: var(--app-text); }
-.rec { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--app-accent-line, #aee8d4); border-radius: $radius; background: var(--app-surface); &[data-applied] { border-color: var(--st-ok-line, #b9dcc4); background: var(--st-ok-bg, $bg); } }
+.rec { display: grid; gap: 10px; padding: 14px; border: 1px solid var(--app-accent-line, #f3d4db); border-radius: $radius; background: var(--app-surface); &[data-applied] { border-color: var(--st-ok-line, #b9dcc4); background: var(--st-ok-bg, $bg); } }
 .recCurrent { margin: 0; padding: 8px 12px; border-radius: $radius-sm; background: var(--app-wash, $bg); overflow-wrap: anywhere; }
-.recSuggested { padding: 8px 12px; border-radius: $radius-sm; background: var(--app-surface); border: 1px dashed var(--st-bad-line, #47cca0); overflow-wrap: anywhere; }
+.recSuggested { padding: 8px 12px; border-radius: $radius-sm; background: var(--app-surface); border: 1px dashed var(--st-bad-line, #e6a6b4); overflow-wrap: anywhere; }
 .recWhy { font-size: 14px; }
 .recFacts { border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 12px; legend { margin-bottom: 6px; font-size: 14px; font-weight: 600; color: var(--app-text); } }
 .recActions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }

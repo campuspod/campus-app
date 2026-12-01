@@ -5,8 +5,8 @@ import styles from "./PromotedCard.module.scss";
 function ArcsArt({ className }) {
   return (
     <svg className={className} viewBox="0 0 160 180" aria-hidden="true" focusable="false">
-      <path d="M150 10 A140 140 0 0 0 10 150 L150 150 Z" fill="#29ae82" opacity="0.85" />
-      <path d="M150 60 A90 90 0 0 0 60 150 L150 150 Z" fill="#0e7d58" opacity="0.9" />
+      <path d="M150 10 A140 140 0 0 0 10 150 L150 150 Z" fill="#e07d92" opacity="0.85" />
+      <path d="M150 60 A90 90 0 0 0 60 150 L150 150 Z" fill="#d71841" opacity="0.9" />
       <path d="M40 40 A110 110 0 0 1 150 150" fill="none" stroke="#1c1917" strokeWidth="3" opacity="0.5" />
     </svg>
   );

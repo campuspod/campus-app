@@ -44,8 +44,8 @@ export function AuthBackdrop() {
 
         {/* Dark palette gradients */}
         <radialGradient id="ab-dark-crescent" cx="88%" cy="38%" r="72%" fx="92%" fy="36%">
-          <stop offset="0" stopColor="#095038" stopOpacity="0.48" />
-          <stop offset="0.32" stopColor="#061b14" stopOpacity="0.88" />
+          <stop offset="0" stopColor="#8c102b" stopOpacity="0.48" />
+          <stop offset="0.32" stopColor="#2f0a12" stopOpacity="0.88" />
           <stop offset="0.72" stopColor="#100d0b" />
           <stop offset="1" stopColor="#09090a" />
         </radialGradient>
@@ -55,76 +55,76 @@ export function AuthBackdrop() {
           <stop offset="1" stopColor="#140e0a" />
         </linearGradient>
         <linearGradient id="ab-dark-arc-stroke" x1="0.2" y1="0" x2="0.4" y2="1">
-          <stop offset="0" stopColor="#0f845d" stopOpacity="0.15" />
-          <stop offset="0.36" stopColor="#2ec593" stopOpacity="0.96" />
-          <stop offset="0.54" stopColor="#a7e6d1" stopOpacity="1" />
-          <stop offset="0.74" stopColor="#26a178" stopOpacity="0.75" />
-          <stop offset="1" stopColor="#063828" stopOpacity="0.1" />
+          <stop offset="0" stopColor="#e31a45" stopOpacity="0.15" />
+          <stop offset="0.36" stopColor="#e799a9" stopOpacity="0.96" />
+          <stop offset="0.54" stopColor="#f1d0d8" stopOpacity="1" />
+          <stop offset="0.74" stopColor="#dc6b83" stopOpacity="0.75" />
+          <stop offset="1" stopColor="#630b1e" stopOpacity="0.1" />
         </linearGradient>
         <linearGradient id="ab-dark-wave-stroke" x1="0" y1="0.4" x2="1" y2="0.5">
-          <stop offset="0" stopColor="#2fca96" stopOpacity="0.78" />
-          <stop offset="0.14" stopColor="#b1e8d6" stopOpacity="1" />
-          <stop offset="0.35" stopColor="#29ae81" stopOpacity="0.85" />
-          <stop offset="0.58" stopColor="#0a5e42" stopOpacity="0.22" />
-          <stop offset="0.82" stopColor="#109267" stopOpacity="0.32" />
-          <stop offset="1" stopColor="#2bb688" stopOpacity="0.48" />
+          <stop offset="0" stopColor="#e89faf" stopOpacity="0.78" />
+          <stop offset="0.14" stopColor="#f3d5dc" stopOpacity="1" />
+          <stop offset="0.35" stopColor="#e07c92" stopOpacity="0.85" />
+          <stop offset="0.58" stopColor="#a31232" stopOpacity="0.22" />
+          <stop offset="0.82" stopColor="#ea3e63" stopOpacity="0.32" />
+          <stop offset="1" stopColor="#e3879a" stopOpacity="0.48" />
         </linearGradient>
         <radialGradient id="ab-dark-wave-fill" cx="15%" cy="18%" r="75%">
-          <stop offset="0" stopColor="#109267" stopOpacity="0.5" />
-          <stop offset="0.32" stopColor="#052b1e" stopOpacity="0.72" />
+          <stop offset="0" stopColor="#ea3e63" stopOpacity="0.5" />
+          <stop offset="0.32" stopColor="#4d0918" stopOpacity="0.72" />
           <stop offset="0.68" stopColor="#0e0b09" stopOpacity="0.95" />
           <stop offset="1" stopColor="#08080a" />
         </radialGradient>
         <radialGradient id="ab-dark-right-glow" cx="84%" cy="88%" r="48%">
-          <stop offset="0" stopColor="#28ab7f" stopOpacity="0.26" />
-          <stop offset="0.45" stopColor="#094e37" stopOpacity="0.1" />
+          <stop offset="0" stopColor="#df788f" stopOpacity="0.26" />
+          <stop offset="0.45" stopColor="#89102a" stopOpacity="0.1" />
           <stop offset="1" stopColor="#09090b" stopOpacity="0" />
         </radialGradient>
 
         {/* Light palette gradients */}
         <linearGradient id="ab-light-base" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#f2fbf8" />
-          <stop offset="0.55" stopColor="#e8f8f3" />
-          <stop offset="1" stopColor="#d4f2e8" />
+          <stop offset="0" stopColor="#fff6f8" />
+          <stop offset="0.55" stopColor="#fbf2f4" />
+          <stop offset="1" stopColor="#f8e7eb" />
         </linearGradient>
         <radialGradient id="ab-light-crescent" cx="92%" cy="38%" r="78%">
-          <stop offset="0" stopColor="#70deb9" stopOpacity="0.72" />
-          <stop offset="0.35" stopColor="#cbf0e4" stopOpacity="0.85" />
-          <stop offset="0.75" stopColor="#effaf7" />
+          <stop offset="0" stopColor="#f0bec8" stopOpacity="0.72" />
+          <stop offset="0.35" stopColor="#f7e3e8" stopOpacity="0.85" />
+          <stop offset="0.75" stopColor="#fff5f7" />
           <stop offset="1" stopColor="#fffaf5" />
         </radialGradient>
         <linearGradient id="ab-light-fold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#f2fbf8" stopOpacity="0.85" />
+          <stop offset="0" stopColor="#fff6f8" stopOpacity="0.85" />
           <stop offset="0.5" stopColor="#fffdf9" stopOpacity="0.96" />
-          <stop offset="1" stopColor="#dcf5ed" stopOpacity="0.92" />
+          <stop offset="1" stopColor="#faecef" stopOpacity="0.92" />
         </linearGradient>
         <linearGradient id="ab-light-arc-glow" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#2ec593" stopOpacity="0.15" />
-          <stop offset="0.42" stopColor="#2ec593" stopOpacity="0.7" />
-          <stop offset="0.65" stopColor="#34cf9c" stopOpacity="0.48" />
-          <stop offset="1" stopColor="#b5e9d8" stopOpacity="0.1" />
+          <stop offset="0" stopColor="#e799a9" stopOpacity="0.15" />
+          <stop offset="0.42" stopColor="#e799a9" stopOpacity="0.7" />
+          <stop offset="0.65" stopColor="#eaa6b4" stopOpacity="0.48" />
+          <stop offset="1" stopColor="#f3d7de" stopOpacity="0.1" />
         </linearGradient>
         <linearGradient id="ab-light-arc-rim" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#fffdf9" stopOpacity="0.4" />
           <stop offset="0.48" stopColor="#ffffff" stopOpacity="0.98" />
-          <stop offset="0.8" stopColor="#cdf1e5" stopOpacity="0.75" />
+          <stop offset="0.8" stopColor="#f7e4e9" stopOpacity="0.75" />
           <stop offset="1" stopColor="#fffaf5" stopOpacity="0.2" />
         </linearGradient>
         <linearGradient id="ab-light-wave-fill" x1="0.08" y1="0" x2="0.72" y2="0.95">
-          <stop offset="0" stopColor="#2fc895" stopOpacity="0.85" />
-          <stop offset="0.24" stopColor="#5cd9af" stopOpacity="0.8" />
-          <stop offset="0.56" stopColor="#cbf0e4" stopOpacity="0.9" />
+          <stop offset="0" stopColor="#e89dad" stopOpacity="0.85" />
+          <stop offset="0.24" stopColor="#eeb4c1" stopOpacity="0.8" />
+          <stop offset="0.56" stopColor="#f7e3e8" stopOpacity="0.9" />
           <stop offset="1" stopColor="#fff9f3" stopOpacity="0.96" />
         </linearGradient>
         <linearGradient id="ab-light-wave-rim" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#ecfaf5" stopOpacity="0.9" />
+          <stop offset="0" stopColor="#fcf5f7" stopOpacity="0.9" />
           <stop offset="0.18" stopColor="#ffffff" stopOpacity="1" />
-          <stop offset="0.55" stopColor="#b5ead8" stopOpacity="0.7" />
+          <stop offset="0.55" stopColor="#f4d8de" stopOpacity="0.7" />
           <stop offset="1" stopColor="#ffffff" stopOpacity="0.5" />
         </linearGradient>
         <radialGradient id="ab-light-right-glow" cx="85%" cy="84%" r="48%">
-          <stop offset="0" stopColor="#46d4a4" stopOpacity="0.34" />
-          <stop offset="0.5" stopColor="#abe7d3" stopOpacity="0.16" />
+          <stop offset="0" stopColor="#ecacba" stopOpacity="0.34" />
+          <stop offset="0.5" stopColor="#f2d3d9" stopOpacity="0.16" />
           <stop offset="1" stopColor="#fffaf5" stopOpacity="0" />
         </radialGradient>
       </defs>
@@ -168,7 +168,7 @@ export function AuthBackdrop() {
 
         {/* Bottom silk peach wave + soft bright ridge */}
         <path d={bottomWaveFill} fill="url(#ab-light-wave-fill)" />
-        <path d={bottomWaveEdge} fill="none" stroke="#30cb97" strokeWidth="32" filter="url(#ab-blur-xl)" opacity="0.4" />
+        <path d={bottomWaveEdge} fill="none" stroke="#e8a0b0" strokeWidth="32" filter="url(#ab-blur-xl)" opacity="0.4" />
         <path d={bottomWaveEdge} fill="none" stroke="url(#ab-light-wave-rim)" strokeWidth="2.6" filter="url(#ab-blur-sm)" />
         <path d={bottomWaveEdge} fill="none" stroke="url(#ab-light-wave-rim)" strokeWidth="1.4" />
       </g>

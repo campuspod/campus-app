@@ -89,6 +89,53 @@ export default async function MemberProfilePage({ params, searchParams }) {
   const headline = profileHeadline(profile);
   const base = `/profile/${profile.id}`;
 
+  // F33: admins have a staff profile — name, photo, Admin badge, designation, bio, LinkedIn. No student sections.
+  if (profile.admin) {
+    return (
+      <main id="main" className={styles.profilePage} data-themed="true">
+        <section className={styles.header} aria-labelledby="member-name">
+          <div className={styles.banner} aria-hidden="true" />
+          <div className={styles.headerBody}>
+            <div className={styles.bigAvatar}>
+              <Avatar name={profile.name} image={profile.image} size={180} />
+            </div>
+            <div className={styles.identity}>
+              <h1 id="member-name" className={styles.name}>
+                {profile.name} <span className={styles.adminBadge}>Admin</span>
+              </h1>
+              <p className={styles.headline}>{profile.title}</p>
+              <p className={styles.metaLine}>
+                <Icon name="shield" size={18} /> Campus Pod team
+              </p>
+            </div>
+            <div className={styles.headerAction}>
+              {own ? (
+                <Link href="/admin/profile" className="btn btn-outline">
+                  Edit profile
+                </Link>
+              ) : (
+                <Link href={`/messages?kind=direct&id=${profile.id}`} className="btn btn-outline">
+                  <Icon name="chat" size={20} /> Message
+                </Link>
+              )}
+            </div>
+          </div>
+        </section>
+        <section className={styles.panel} aria-labelledby="staff-about">
+          <h2 id="staff-about" className={styles.panelTitle}>
+            About
+          </h2>
+          {profile.about ? <p className={styles.about}>{profile.about}</p> : <Empty text="No bio added yet." />}
+          {profile.linkedin ? (
+            <p className={styles.metaLine}>
+              <Icon name="link" size={18} /> <ExternalLink href={profile.linkedin}>LinkedIn</ExternalLink>
+            </p>
+          ) : null}
+        </section>
+      </main>
+    );
+  }
+
   return (
     <main id="main" className={styles.profilePage} data-themed="true">
       <section className={styles.header} aria-labelledby="member-name">

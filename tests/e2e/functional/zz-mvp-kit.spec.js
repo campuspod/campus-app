@@ -213,7 +213,13 @@ test.describe.serial("MVP Kit sections", () => {
     await expect(page.getByText("E2E Test College A")).toBeVisible();
     await expect(page.getByRole("heading", { name: /Colleges on .* \(2\)/ })).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/community$/);
-    await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Community" })).toHaveAttribute("aria-current", "page");
+    // The centre nav is hidden below 900 px by design (links live in the page and footer there).
+    if (!test.info().project.name.startsWith("mobile")) {
+      await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Community" })).toHaveAttribute("aria-current", "page");
+    }
+    await page.goto("/about");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("real skills");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/about$/);
     for (const [path, title] of [["/terms", "Terms of Use"], ["/privacy", "Privacy Policy"]]) {
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();

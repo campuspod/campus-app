@@ -5,7 +5,8 @@ import { getBrand } from "@/lib/server/settings";
 import { getApprovedColleges } from "@/lib/server/loaders";
 import styles from "@/components/public/info.module.scss";
 
-export const revalidate = 300;
+// Always fresh: a newly approved college should appear right away (E2E 2026-12-01 found a 5-minute stale list).
+export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Community",
   description: "Campus Pod is a community of students from verified colleges: post, team up, join hackathons and events, and learn together. See the colleges on Campus Pod and the community guidelines.",

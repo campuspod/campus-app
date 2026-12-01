@@ -55,7 +55,7 @@ export function AccountMenu({ user, isAdmin, isFaculty }) {
         <p className={styles.menuName}>{user.name || "Your account"}</p>
         <p className={styles.menuEmail}>{user.email}</p>
         <Link href="/profile" className={styles.menuItem}><Icon name="user" size={18} /> My profile</Link>
-        <Link href="/profile/setup" className={styles.menuItem}><Icon name="doc" size={18} /> Edit profile</Link>
+        <Link href={isAdmin ? "/admin/profile" : "/profile/setup"} className={styles.menuItem}><Icon name="doc" size={18} /> Edit profile</Link>
         <Link href="/connections" className={styles.menuItem}><Icon name="people" size={18} /> Connections</Link>
         <Link href="/settings/data" className={styles.menuItem}><Icon name="lock" size={18} /> Your data</Link>
         {isAdmin ? <Link href="/admin" className={styles.menuItem}><Icon name="shield" size={18} /> Admin dashboard</Link> : null}
