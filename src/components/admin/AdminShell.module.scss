@@ -5,7 +5,8 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #fbf9f8;
+  background: $bg;
+  color: $ink;
 }
 
 .top {
@@ -18,7 +19,7 @@
   gap: 16px;
   min-height: 72px;
   padding: 0 clamp(16px, 2.5vw, 32px);
-  background: #fdfbf9;
+  background: $surface;
   border-bottom: 1px solid $line;
 }
 
@@ -49,7 +50,7 @@
 .memberLink {
   padding-right: 14px;
   border-right: 1px solid $line-strong;
-  color: $deep;
+  color: $ink;
   font-size: 15px;
   white-space: nowrap;
 }
@@ -107,7 +108,7 @@
   font-size: 15px;
   text-decoration: none;
 
-  svg { flex: none; color: $deep; }
+  svg { flex: none; color: $ink; }
 
   &:is(a) { @include hover-surface; }
 
@@ -119,9 +120,10 @@
   }
 
   &[aria-disabled="true"] {
-    color: #9a8b90;
+    color: $muted;
+    opacity: 0.7;
     cursor: default;
-    svg { color: #b9aaae; }
+    svg { color: $muted; }
   }
 }
 
@@ -129,7 +131,7 @@
   margin-left: auto;
   padding: 1px 8px;
   border-radius: 999px;
-  background: #f0eeed;
+  background: $hover-fill;
   color: $muted;
   font-size: 11px;
   font-weight: 600;
@@ -151,7 +153,7 @@
     padding: 8px 12px;
     border-right: 0;
     border-bottom: 1px solid $line;
-    background: #fbf9f8;
+    background: $bg;
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -181,4 +183,19 @@
   .signOut span { display: none; }
   .signOut { padding-inline: 10px; }
   .main { padding-top: 24px; }
+}
+
+// Light/dark switch (2026-12-01): role dashboards follow the saved theme like the member area.
+.themeBtn {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid $line-strong;
+  border-radius: 10px;
+  background: $surface;
+  color: $ink;
+  cursor: pointer;
+  @include hover-surface;
+  &:focus-visible { outline: 3px solid $primary; outline-offset: 2px; }
 }

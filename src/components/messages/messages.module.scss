@@ -111,7 +111,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 .textarea { flex: 1; min-height: 48px; max-height: 200px; resize: vertical; }
 .hint { color: var(--app-muted); font-size: 14px; }
 .notice { padding: 10px 12px; border-radius: $radius-sm; background: var(--app-accent-soft); color: var(--app-text); font-size: 15px; }
-.decide { display: grid; gap: 10px; padding: 12px; border: 1px solid var(--app-accent-line, #aee8d4); border-radius: $radius; background: var(--app-wash, #f7f2ef); }
+.decide { display: grid; gap: 10px; padding: 12px; border: 1px solid var(--app-accent-line, #aee8d4); border-radius: $radius; background: var(--app-wash, $bg); }
 .decideButtons { display: flex; flex-wrap: wrap; gap: 10px; }
 
 // Narrow page (phones, tablets, small laptops with the sidebar): one pane at a time.

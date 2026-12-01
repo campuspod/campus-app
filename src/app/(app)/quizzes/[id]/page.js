@@ -15,7 +15,7 @@ export default async function TakeQuizPage({ params }) {
   const user = await requireUser(`/quizzes/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -25,7 +25,7 @@ export default async function TakeQuizPage({ params }) {
     view = await getAttemptView(getDb(), user.id, id);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -34,7 +34,7 @@ export default async function TakeQuizPage({ params }) {
   if (view.attempt?.status === "submitted") redirect(`/quizzes/${id}/review`);
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/quizzes">Quiz hub</Link> <span aria-hidden="true">/</span> <span aria-current="page">{view.title}</span>
       </nav>

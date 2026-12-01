@@ -24,7 +24,7 @@
 .closedBanner {
   padding: 10px 14px;
   border-radius: $radius-sm;
-  background: var(--app-wash, #efedec);
+  background: var(--app-wash, $hover-fill);
   color: var(--app-text);
 }
 .actions { display: grid; gap: 10px; }
@@ -58,7 +58,7 @@
 .detailsForm { display: grid; gap: 12px; }
 .detailsGrid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
 .apps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.appRow { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: space-between; padding: 12px 14px; border: 1px solid var(--app-border, $line); border-radius: 12px; background: var(--app-surface, #fff); }
+.appRow { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: space-between; padding: 12px 14px; border: 1px solid var(--app-border, $line); border-radius: 12px; background: var(--app-surface, $surface); }
 .appRow a { font-weight: 700; color: var(--app-text); }
 .block { display: grid; gap: 10px; }
 .blockTitle { margin: 0; font-size: 18px; font-weight: 700; color: var(--app-text); }

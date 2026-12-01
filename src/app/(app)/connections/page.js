@@ -52,7 +52,7 @@ export default async function ConnectionsPage() {
     }
   }
   return (
-    <main id="main" className={styles.listPage}>
+    <main id="main" className={styles.listPage} data-themed="true">
       <h1 className={styles.pageTitle}>Connections</h1>
       {status !== "ok" ? (
         <StatePanel variant={status} />

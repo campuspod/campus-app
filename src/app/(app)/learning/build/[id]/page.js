@@ -16,7 +16,7 @@ export default async function BuildPage({ params }) {
   const user = await requireUser(`/learning/build/${id}`);
   if (!isReady("learning")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" body={SERVICE_MESSAGES.learning} />
       </main>
     );
@@ -30,7 +30,7 @@ export default async function BuildPage({ params }) {
     if (draft) [analysis, rechecks] = await Promise.all([getAnalysis(db, user.id, draft.analysisId), rechecksFor(db, user.id, id)]);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -39,7 +39,7 @@ export default async function BuildPage({ params }) {
   if (!draft) notFound();
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/learning">Personalized Learning</Link> <span aria-hidden="true">/</span>
         {analysis ? (

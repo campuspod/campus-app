@@ -21,7 +21,7 @@ export default async function DeliverablePage() {
   );
   if (!isReady("learning")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {head}
         <StatePanel variant="unconfigured" body={SERVICE_MESSAGES.learning} />
       </main>
@@ -32,14 +32,14 @@ export default async function DeliverablePage() {
     sprint = await latestSprintForDeliverable(getDb(), user.id);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {head}
         <StatePanel variant="error" />
       </main>
     );
   }
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       {head}
       {sprint ? (
         <>

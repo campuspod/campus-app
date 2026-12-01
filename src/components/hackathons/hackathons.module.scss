@@ -70,7 +70,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 
 .featuredTitle { @include serif(clamp(28px, 3.4vw, 42px)); color: #fff; }
 .featuredActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
-.ghostLight { border-color: #fff; color: #fff; background: transparent; @include hover { background: rgba(#fff, 0.14); } }
+.ghostLight { border-color: $surface; color: #fff; background: transparent; @include hover { background: rgba($surface, 0.14); } }
 .featuredPhoto { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.85) contrast(1.05); }
 
 .sectionTitle { margin-bottom: 12px; font-family: var(--font-display), system-ui, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; color: var(--app-text); }
@@ -164,7 +164,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   color: var(--app-text);
   font-weight: 600;
   &[data-status="approved"] { background: var(--st-ok-bg, #e3f3e8); color: var(--app-success, #2f7a4b); }
-  &[data-status="rejected"] { background: var(--app-wash, #efedec); color: var(--app-muted); }
+  &[data-status="rejected"] { background: var(--app-wash, $hover-fill); color: var(--app-muted); }
 }
 
 // ---------- My Hackathon (S07) ----------
@@ -217,7 +217,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   background: var(--app-surface);
   color: #fff;
   [data-status="published"] > & { background: $primary; border-color: var(--app-accent-text); }
-  [aria-current="step"] > & { border-color: var(--app-accent-text); box-shadow: inset 0 0 0 4px #fff; background: $primary; }
+  [aria-current="step"] > & { border-color: var(--app-accent-text); box-shadow: inset 0 0 0 4px $surface; background: $primary; }
 }
 
 .stepLabel { color: var(--app-muted); font-size: 14px; }
@@ -228,7 +228,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   display: grid;
   gap: 12px;
   padding: 20px 22px;
-  background: linear-gradient(180deg, var(--app-wash, #f7f2ef) 0, var(--app-surface) 120px);
+  background: linear-gradient(180deg, var(--app-wash, $bg) 0, var(--app-surface) 120px);
   border-color: var(--app-accent-line, #aee8d4);
 }
 
@@ -255,14 +255,14 @@ $pad: clamp(16px, 2.5vw, 28px);
 .scoreTable {
   width: 100%;
   border-collapse: collapse;
-  th { padding: 8px 12px; text-align: left; background: var(--app-wash, #f4f0ee); font-weight: 600; font-size: 15px; }
+  th { padding: 8px 12px; text-align: left; background: var(--app-wash, $hover-fill); font-weight: 600; font-size: 15px; }
   th:last-child, td:last-child { text-align: right; }
   td { padding: 10px 12px; border-bottom: 1px solid var(--app-line); }
   tr[data-mine] td { background: var(--app-warm, #cfe9e0); color: var(--app-text); font-weight: 700; }
 }
 
 .breakdown { list-style: none; margin: 0; padding: 0; li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--app-line); font-family: var(--font-editorial), Georgia, serif; font-size: 17px; } }
-.feedback { padding: 12px 16px; border-radius: $radius-sm; background: var(--app-wash, #f7f2ef); font-family: var(--font-editorial), Georgia, serif; font-style: italic; white-space: pre-line; overflow-wrap: anywhere; }
+.feedback { padding: 12px 16px; border-radius: $radius-sm; background: var(--app-wash, $bg); font-family: var(--font-editorial), Georgia, serif; font-style: italic; white-space: pre-line; overflow-wrap: anywhere; }
 
 // ---------- Responsive ----------
 @include below(md) {

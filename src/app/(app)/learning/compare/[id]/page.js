@@ -19,7 +19,7 @@ export default async function ComparePage({ params }) {
   const user = await requireUser(`/learning/compare/${id}`);
   if (!isReady("learning")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" body={SERVICE_MESSAGES.learning} />
       </main>
     );
@@ -30,13 +30,13 @@ export default async function ComparePage({ params }) {
   } catch (e) {
     if (e?.code === "different_job") {
       return (
-        <main id="main" className={styles.page}>
+        <main id="main" className={styles.page} data-themed="true">
           <StatePanel variant="empty" title="These reports can't be compared" body={e.message} action={{ href: `/learning/${id}`, label: "Open the report" }} />
         </main>
       );
     }
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -45,7 +45,7 @@ export default async function ComparePage({ params }) {
   if (!cmp) notFound();
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/learning">Personalized Learning</Link> <span aria-hidden="true">/</span> <Link href={`/learning/${cmp.before.id}`}>Original report</Link> <span aria-hidden="true">/</span> <span aria-current="page">Before and after</span>
       </nav>

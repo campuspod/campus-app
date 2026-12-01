@@ -15,7 +15,7 @@ export default async function EditTeamPage({ params }) {
   const user = await requireUser(`/teams/${id}/edit`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -26,14 +26,14 @@ export default async function EditTeamPage({ params }) {
   } catch (err) {
     if (err instanceof TeamError && err.status === 403) notFound();
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
   }
   if (!team) notFound();
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/teams">Find a team</Link> <span aria-hidden="true">/</span> <Link href={`/teams/${team.id}`}>{team.values.name}</Link>{" "}
         <span aria-hidden="true">/</span> <span aria-current="page">Edit</span>

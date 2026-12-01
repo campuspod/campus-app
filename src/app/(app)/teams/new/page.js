@@ -21,7 +21,7 @@ export default async function CreateTeamPage() {
     }
   }
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/teams">Find a team</Link> <span aria-hidden="true">/</span> <span aria-current="page">Create team</span>
       </nav>

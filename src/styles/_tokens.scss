@@ -3,33 +3,53 @@
 // luminance, so all contrast ratios are unchanged. Variable names like $orange are kept for now;
 // their values are emerald.
 
+// Theme-aware tokens (2026-12-01): each one is a CSS variable whose fallback is the light value,
+// so light pages look exactly as before. Dark values are set once in globals.scss on dark-themed
+// containers ([data-themed], [data-home], [data-shell-theme]). Use $<name>-hex inside Sass colour
+// functions (rgba(), mix()), which need a literal colour.
+
 // Surfaces
-$bg: #f6f5f3;            // page canvas — soft, low-glare neutral
-$surface: #ffffff;       // cards
-$surface-2: #f9f8f6;     // quiet panels inside cards, table heads
-$hover-fill: #f1efec;    // neutral hover for rows, menu and nav items
+$bg-hex: #f6f5f3;            // page canvas — soft, low-glare neutral
+$bg: var(--t-bg, #{$bg-hex});
+$surface-hex: #ffffff;       // cards
+$surface: var(--t-surface, #{$surface-hex});
+$surface-2-hex: #f9f8f6;     // quiet panels inside cards, table heads
+$surface-2: var(--t-surface-2, #{$surface-2-hex});
+$hover-fill-hex: #f1efec;    // neutral hover for rows, menu and nav items
+$hover-fill: var(--t-hover-fill, #{$hover-fill-hex});
 
 // Brand
 $orange: #29ae82;        // brand emerald — fills (with dark text) and icons on dark
 $orange-hover: #2cbe8d;
 $on-orange: #02130e;     // text on $orange (7.6:1); white on it is only 2.8:1 — never white
-$primary: #0e7d58;       // deep emerald — links, active text, icons, focus (5.2:1 on white; white text on it 5.2:1)
-$primary-hover: #0c6346;
+$primary-hex: #0e7d58;       // deep emerald — links, active text, icons, focus (5.2:1 on white; white text on it 5.2:1)
+$primary: var(--t-primary, #{$primary-hex});
+$primary-hover-hex: #0c6346;
+$primary-hover: var(--t-primary-hover, #{$primary-hover-hex});
 $deep: #1c1917;          // charcoal — strong text, selected segments, dark panels
-$brand-tint: #e5f7f1;    // selected states, soft emerald wash
+$brand-tint-hex: #e5f7f1;    // selected states, soft emerald wash
+$brand-tint: var(--t-brand-tint, #{$brand-tint-hex});
 $accent: #68dbb5;        // soft emerald fills (text on it: $deep)
-$accent-soft: #eefaf6;   // chips, notices, soft highlight areas
-$accent-line: #aee8d4;   // borders on orange areas
+$accent-soft-hex: #eefaf6;   // chips, notices, soft highlight areas
+$accent-soft: var(--t-accent-soft, #{$accent-soft-hex});
+$accent-line-hex: #aee8d4;   // borders on orange areas
+$accent-line: var(--t-accent-line, #{$accent-line-hex});
 
 // Text + lines
-$ink: #1c1917;
-$muted: #57534e;         // 7.2:1 on $bg
-$line: #e7e5e2;
-$line-strong: #d6d3cf;
+$ink-hex: #1c1917;
+$ink: var(--t-ink, #{$ink-hex});
+$muted-hex: #57534e;         // 7.2:1 on $bg
+$muted: var(--t-muted, #{$muted-hex});
+$line-hex: #e7e5e2;
+$line: var(--t-line, #{$line-hex});
+$line-strong-hex: #d6d3cf;
+$line-strong: var(--t-line-strong, #{$line-strong-hex});
 
 // Status
-$success: #2f7a4b;
-$danger: #b3261e;
+$success-hex: #2f7a4b;
+$success: var(--t-success, #{$success-hex});
+$danger-hex: #b3261e;
+$danger: var(--t-danger, #{$danger-hex});
 
 // Section accents — soft tile background / readable foreground pairs.
 // Each app section has one, so students can recognise where they are at a glance.

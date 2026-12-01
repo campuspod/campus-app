@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { AdminNav } from "./AdminNav";
 import { SignOutButton } from "./SignOutButton";
+import { ThemeToggle } from "@/components/landing/ThemeToggle";
 import styles from "./AdminShell.module.scss";
 
 /**
@@ -11,7 +12,7 @@ import styles from "./AdminShell.module.scss";
 export function AdminShell({ brand, user, children, roleLabel = "Platform admin", home = "/admin", nav, navLabel, badge = false }) {
   const display = user.name?.trim() || user.email;
   return (
-    <div className={styles.shell}>
+    <div className={styles.shell} data-shell-theme="true">
       <header className={styles.top}>
         <Logo wordmark={brand.wordmark} href={home} />
         <div className={styles.account}>
@@ -27,6 +28,7 @@ export function AdminShell({ brand, user, children, roleLabel = "Platform admin"
           <span className={styles.who} title={user.email}>
             {display}
           </span>
+          <ThemeToggle className={styles.themeBtn} />
           <SignOutButton />
         </div>
       </header>

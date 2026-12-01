@@ -139,7 +139,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   padding: 12px;
   border: 1.5px dashed #47cca0;
   border-radius: $radius-sm;
-  background: #f7f2f0;
+  background: $bg;
   color: $ink;
 
   &[aria-disabled="true"] { opacity: 0.7; }
@@ -157,9 +157,9 @@ $pad: clamp(16px, 2.5vw, 28px);
   padding: 7px 10px;
   border: 1px solid $line-strong;
   border-radius: $radius-sm;
-  background: #fff;
+  background: $surface;
 
-  &:focus-within { border-color: $primary; outline: 3px solid rgba($primary, 0.2); }
+  &:focus-within { border-color: $primary; outline: 3px solid rgba($primary-hex, 0.2); }
 }
 
 .chip {
@@ -286,7 +286,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 .banner {
   height: 90px;
   background:
-    radial-gradient(circle at 88% -30%, rgba(#fff, 0.7) 0 22%, transparent 23%),
+    radial-gradient(circle at 88% -30%, rgba($surface, 0.7) 0 22%, transparent 23%),
     radial-gradient(circle at 70% 140%, rgba($accent, 0.55) 0 30%, transparent 31%),
     linear-gradient(115deg, #efe4f6 0%, #f8e6ee 45%, #e0f6ef 100%);
 }
@@ -336,7 +336,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 .connectBox { display: grid; gap: 6px; justify-items: end; }
 .connectRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
 .connect { min-width: 180px; font-size: 17px; }
-.connState { display: inline-flex; align-items: center; gap: 6px; color: $deep; font-weight: 600; }
+.connState { display: inline-flex; align-items: center; gap: 6px; color: $ink; font-weight: 600; }
 
 .tabs {
   display: flex;
@@ -380,7 +380,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   margin-bottom: 14px;
   font-size: 21px;
   color: $ink;
-  svg { color: $deep; }
+  svg { color: $ink; }
 }
 
 .count {
@@ -401,7 +401,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   overflow: hidden;
   border: 1px solid $line;
   border-radius: $radius;
-  background: #fff;
+  background: $surface;
 }
 
 .projectCover {
@@ -409,7 +409,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   place-items: center;
   aspect-ratio: 16 / 7;
   background:
-    radial-gradient(circle at 80% 20%, rgba(#fff, 0.35) 0 18%, transparent 19%),
+    radial-gradient(circle at 80% 20%, rgba($surface, 0.35) 0 18%, transparent 19%),
     linear-gradient(135deg, $accent-soft, $accent);
   span {
     font-family: var(--font-display), system-ui, sans-serif;
@@ -458,7 +458,7 @@ $pad: clamp(16px, 2.5vw, 28px);
     padding: 10px 0;
     color: $ink;
     text-decoration: none;
-    svg { color: $deep; }
+    svg { color: $ink; }
     @include hover-link;
   }
 }
@@ -511,7 +511,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 }
 
 .personText { min-width: 0; }
-.personName { font-weight: 700; color: $deep; text-decoration: none; @include hover-link; }
+.personName { font-weight: 700; color: $ink; text-decoration: none; @include hover-link; }
 .personMeta, .personSkills { color: $muted; font-size: 14px; overflow-wrap: anywhere; }
 
 // ---------- Responsive ----------

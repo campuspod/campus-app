@@ -20,7 +20,7 @@ export default async function ProfileSetupPage() {
     }
   }
   return (
-    <main id="main" className={styles.setupPage}>
+    <main id="main" className={styles.setupPage} data-themed="true">
       <h1 className={styles.setupTitle}>
         Set up your <span className={styles.underline}>profile</span>
       </h1>

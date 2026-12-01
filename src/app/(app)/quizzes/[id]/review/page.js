@@ -14,7 +14,7 @@ export default async function ReviewPage({ params }) {
   const user = await requireUser(`/quizzes/${id}/review`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -24,14 +24,14 @@ export default async function ReviewPage({ params }) {
     r = await getReview(getDb(), user.id, id);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
   }
   if (!r) notFound();
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/quizzes">Quiz hub</Link> <span aria-hidden="true">/</span> <span aria-current="page">Review</span>
       </nav>

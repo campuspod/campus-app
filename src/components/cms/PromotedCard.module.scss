@@ -14,13 +14,13 @@
     background: $panel-dark;
     color: #fff;
     .title, .kind { color: #fff; }
-    .cta { background: #faf5f3; color: $deep; &:is(a) { @include hover { background: $accent; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); } } }
+    .cta { background: $surface-2; color: $deep; &:is(a) { @include hover { background: $accent; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); } } }
   }
 
   &[data-theme="peach"] {
     background: $accent-soft;
     color: $ink;
-    .title { color: $deep; }
+    .title { color: $ink; }
     .cta { background: $deep; color: #fff; &:is(a) { @include hover { background: $primary; box-shadow: 0 4px 12px rgba($deep, 0.2); } } }
   }
 }

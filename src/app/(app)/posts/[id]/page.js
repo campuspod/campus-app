@@ -15,7 +15,7 @@ export default async function PostPage({ params }) {
   const user = await requireUser(`/posts/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.postPage}>
+      <main id="main" className={styles.postPage} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -25,7 +25,7 @@ export default async function PostPage({ params }) {
     post = await getPost(getDb(), user, id);
   } catch {
     return (
-      <main id="main" className={styles.postPage}>
+      <main id="main" className={styles.postPage} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -33,7 +33,7 @@ export default async function PostPage({ params }) {
   // Not found and not visible look the same, so hidden posts don't leak.
   if (!post) notFound();
   return (
-    <main id="main" className={styles.postPage}>
+    <main id="main" className={styles.postPage} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/home">Home feed</Link> <span aria-hidden="true">/</span> <span aria-current="page">Post</span>
       </nav>

@@ -12,14 +12,14 @@ export async function FeatureGate({ feature, children }) {
     flags = await requestFlags();
   } catch {
     return (
-      <main id="main" className={h.page}>
+      <main id="main" className={h.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
   }
   if (flags[feature] !== false) return children;
   return (
-    <main id="main" className={h.page}>
+    <main id="main" className={h.page} data-themed="true">
       <StatePanel
         variant="empty"
         title="This section is turned off right now"

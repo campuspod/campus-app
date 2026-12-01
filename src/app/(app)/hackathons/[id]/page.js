@@ -22,7 +22,7 @@ export default async function HackathonDetailPage({ params }) {
   const user = await requireUser(`/hackathons/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -32,7 +32,7 @@ export default async function HackathonDetailPage({ params }) {
     h = await getHackathonView(getDb(), user, id);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -41,7 +41,7 @@ export default async function HackathonDetailPage({ params }) {
   const open = h.status === "published" && new Date(h.registrationClosesAt) > new Date();
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <HackathonTabs active="discover" />
       <section className={styles.detailHero} aria-labelledby="h-title">
         <p className={styles.kicker}>

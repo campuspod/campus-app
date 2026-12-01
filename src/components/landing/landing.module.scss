@@ -458,29 +458,97 @@ $o-btn-hover: #0d7553;
   color: $o;
 }
 
-// Laptop illustration
-.laptop { position: relative; padding-bottom: 10px; }
+// Laptop illustration (owner request 2026-12-01: a realistic laptop, not a tilted box).
+// Front view: graphite lid with a thin black bezel and camera, a hinge strip, a wider aluminium deck
+// with the opening notch, and a soft contact shadow. Everything scales with the column width.
+.laptop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0 7% 28px;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 4%;
+    right: 4%;
+    bottom: 8px;
+    height: 22px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.55), transparent 70%);
+    filter: blur(6px);
+    z-index: -1;
+  }
+}
+.lid {
+  position: relative;
+  width: 100%;
+  padding: 2.6% 2.6% 3.2%;
+  border-radius: 18px 18px 6px 6px;
+  background: linear-gradient(180deg, #2c2c30 0%, #1b1b1e 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 30px 60px -20px rgba(0, 0, 0, 0.55);
+}
+.camera {
+  position: absolute;
+  top: 1%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #3c4a5a, #0a0c0f 70%);
+  box-shadow: 0 0 0 1.5px #111214;
+}
 .screen {
+  position: relative;
   display: grid;
   grid-template-columns: 26% minmax(0, 1fr);
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border: 10px solid #2b2b2d;
-  border-bottom-width: 14px;
-  border-radius: 16px 16px 6px 6px;
+  border-radius: 4px;
   background: #111113;
-  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
-  transform: perspective(1400px) rotateY(-10deg) rotateX(3deg);
-  transform-origin: 30% 50%;
-  font-size: clamp(7px, 0.62vw, 10px);
+  font-size: clamp(7px, 0.66vw, 11px);
   color: #e9e4df;
+  // Glass: a faint diagonal sheen over the display.
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.02) 32%, transparent 33%);
+    pointer-events: none;
+  }
 }
-.base {
-  height: 12px;
-  margin: -2px 6% 0 2%;
-  border-radius: 0 0 14px 14px;
-  background: linear-gradient(180deg, #d7d4d0, #8d8a86);
-  transform: perspective(1400px) rotateY(-10deg);
+.hinge {
+  width: 92%;
+  height: 7px;
+  background: linear-gradient(180deg, #121214 0%, #3a3a3f 55%, #1a1a1d 100%);
+  border-radius: 0 0 3px 3px;
+}
+.deck {
+  position: relative;
+  width: 116%;
+  height: 16px;
+  margin-top: -1px;
+  border-radius: 2px 2px 18px 18px / 2px 2px 14px 14px;
+  background: linear-gradient(180deg, #f1f1f4 0%, #d4d4d9 30%, #a9a9b0 78%, #7c7c83 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -2px 3px rgba(0, 0, 0, 0.18);
+  // Opening notch at the front edge.
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 15%;
+    height: 6px;
+    transform: translateX(-50%);
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(180deg, #b9b9bf, #d9d9de);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2);
+  }
 }
 .appSide {
   padding: 1.2em 0.9em;
@@ -522,6 +590,17 @@ $o-btn-hover: #0d7553;
   small { color: #9d968f; font-size: 0.85em; }
 }
 .appNum { width: 45%; height: 0.9em; border-radius: 0.3em; background: rgba(255, 255, 255, 0.22); }
+.appList {
+  list-style: none;
+  margin: 0.7em 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55em;
+  li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0.9em; padding: 0.7em 0.9em; border-radius: 0.7em; background: #1a191c; border: 1px solid rgba(255, 255, 255, 0.05); }
+}
+.appDate { width: 2.6em; height: 2.6em; border-radius: 0.6em; background: rgba(41, 174, 130, 0.16); box-shadow: inset 0 0 0 1px rgba(41, 174, 130, 0.35); }
+.appRow { display: grid; gap: 0.45em; i { display: block; height: 0.55em; border-radius: 1em; background: rgba(255, 255, 255, 0.2); } i:first-child { width: 55%; } i:last-child { width: 35%; background: rgba(255, 255, 255, 0.1); } }
+.appChip { width: 4.5em; height: 1.6em; border-radius: 1em; background: rgba(41, 174, 130, 0.22); }
 
 // ---------- Closing CTA ----------
 .cta {
@@ -602,7 +681,7 @@ $o-btn-hover: #0d7553;
 @media (max-width: 1100px) {
   .how { grid-template-columns: minmax(0, 1fr); }
   .why { grid-template-columns: minmax(0, 1fr); }
-  .laptop { max-width: 620px; justify-self: center; width: 100%; }
+  .laptop { max-width: 640px; justify-self: center; }
   .cta { grid-template-columns: minmax(0, 1fr); gap: 14px; &::before { display: none; } }
   .ctaTitle, .ctaText, .cta .ctaPrimary { grid-column: 1; grid-row: auto; justify-self: start; }
 }

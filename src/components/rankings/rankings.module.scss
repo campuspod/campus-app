@@ -15,7 +15,7 @@
   a {
     padding: 10px 28px;
     border-radius: $radius;
-    background: var(--app-wash, #efebe8);
+    background: var(--app-wash, $hover-fill);
     color: var(--app-text);
     font-size: 18px;
     font-weight: 600;
@@ -33,7 +33,7 @@
   display: inline-flex;
   padding: 4px;
   border-radius: $radius;
-  background: var(--app-wash, #efebe8);
+  background: var(--app-wash, $hover-fill);
   a, span {
     padding: 8px 18px;
     border-radius: $radius-sm;
@@ -75,10 +75,10 @@
   height: 36px;
   padding: 0 8px;
   border-radius: $radius-sm;
-  background: var(--app-wash, #efedec);
+  background: var(--app-wash, $hover-fill);
   font-weight: 800;
   &[data-rank="1"] { background: linear-gradient(180deg, #ffd889, #f2b84b); color: #5b3b00; }
-  &[data-rank="2"] { background: linear-gradient(180deg, #eceaea, #cfcaca); color: #3d3638; }
+  &[data-rank="2"] { background: linear-gradient(180deg, $hover-fill, $line-strong); color: #3d3638; }
   &[data-rank="3"] { background: linear-gradient(180deg, #57d8ad, #39a883); color: #0b3427; }
 }
 

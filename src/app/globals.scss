@@ -39,7 +39,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-::selection { background: rgba($primary, 0.16); }
+::selection { background: rgba($primary-hex, 0.16); }
 
 h1, h2, h3, h4 {
   margin: 0;
@@ -105,8 +105,8 @@ img, svg { display: block; max-width: 100%; }
   &:active:not(:disabled):not([aria-disabled="true"]) { transform: translateY(1px); box-shadow: none; }
 
   &:disabled, &[aria-disabled="true"] {
-    background: #e9e7e4;
-    border-color: #e9e7e4;
+    background: $line;
+    border-color: $line;
     color: #8a8386;
     cursor: not-allowed;
   }
@@ -153,14 +153,14 @@ img, svg { display: block; max-width: 100%; }
   padding: 10px 14px;
   border: 1px solid $line-strong;
   border-radius: $radius-sm;
-  background: #fff;
+  background: $surface;
   font: inherit;
   color: $ink;
   box-shadow: $shadow-xs;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
   &::placeholder { color: #6b757a; }
   &:hover:not(:focus-visible):is(select, :not(:read-only)) { border-color: #c6c0ba; }
-  &:focus-visible { border-color: $primary; outline: none; box-shadow: 0 0 0 4px rgba($primary, 0.12); }
+  &:focus-visible { border-color: $primary; outline: none; box-shadow: 0 0 0 4px rgba($primary-hex, 0.12); }
   &[aria-invalid="true"] { border-color: $danger; }
   // <select> matches :read-only in browsers; only real read-only text fields get the muted fill.
   // :where() keeps this at .input's own weight, so page/module styles (dark auth pages, themed
@@ -197,7 +197,7 @@ select.input:not([multiple]) {
   border: 1px solid;
   &[data-tone="error"] { background: #fdf0ef; border-color: #f2cfcb; color: #7d1d17; }
   &[data-tone="info"] { background: #eef3fb; border-color: #d3e0f3; color: #24466f; }
-  &[data-tone="success"] { background: #edf6f0; border-color: #cbe3d3; color: #1f5434; }
+  &[data-tone="success"] { background: $hover-fill; border-color: #cbe3d3; color: #1f5434; }
 }
 
 .chip {
@@ -269,7 +269,27 @@ select.input:not([multiple]) {
   }
 }
 
-html[data-theme="dark"] :is([data-themed="true"], [data-home="true"]) {
+// Dark values for the theme-aware tokens ($bg, $surface, $ink…; see src/styles/_tokens.scss). Same palette
+// as the member AppShell. [data-shell-theme] is the admin / faculty / organizer / judge shell.
+html[data-theme="dark"] :is([data-themed="true"], [data-home="true"], [data-shell-theme="true"]) {
+  --t-bg: #0c0c0c;
+  --t-surface: #151413;
+  --t-surface-2: #1c1a18;
+  --t-hover-fill: rgba(255, 255, 255, 0.05);
+  --t-ink: #f5f5f4;
+  --t-muted: #a8a29e;
+  --t-line: rgba(255, 255, 255, 0.09);
+  --t-line-strong: rgba(255, 255, 255, 0.16);
+  --t-primary: #2ec391;
+  --t-primary-hover: #5fd4ab;
+  --t-brand-tint: rgba(41, 174, 130, 0.14);
+  --t-accent-soft: rgba(41, 174, 130, 0.12);
+  --t-accent-line: rgba(41, 174, 130, 0.35);
+  --t-success: #4ade80;
+  --t-danger: #f87171;
+}
+
+html[data-theme="dark"] :is([data-themed="true"], [data-home="true"], [data-shell-theme="true"]) {
   color-scheme: dark;
   select.input:not([multiple]) { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23a8a29e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
   .form-alert {

@@ -28,7 +28,7 @@
   padding: 9px 14px;
   border-radius: 10px;
   border-color: var(--app-border, $line-strong);
-  background: var(--app-input-bg, #fff);
+  background: var(--app-input-bg, $surface);
   color: var(--app-text, $ink);
   font-size: 14px;
   line-height: 1.45;
@@ -66,7 +66,7 @@
   padding: 4px 11px;
   border: 1px solid var(--app-border, $line);
   border-radius: 8px;
-  background: var(--app-pill-bg, #fff);
+  background: var(--app-pill-bg, $surface);
   color: var(--app-text, $ink);
   font: inherit;
   font-size: 12.5px;
@@ -95,7 +95,7 @@
 
   @media (hover: hover) { &:hover:not(:disabled) { filter: brightness(1.06); } }
   &:disabled {
-    background: var(--app-disabled-bg, #dbe9e5);
+    background: var(--app-disabled-bg, $line);
     color: var(--app-disabled-text, #827b75);
     cursor: not-allowed;
   }
@@ -125,7 +125,7 @@
   img { display: block; width: 100%; height: auto; max-height: 640px; object-fit: contain; border-radius: 12px; background: var(--app-code-bg, $line); }
 }
 .extraGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
-.langSelect { width: auto; justify-self: start; min-height: 36px; padding-block: 4px; background: var(--app-input-bg, #fff); color: var(--app-text, $ink); border-color: var(--app-border, $line-strong); }
+.langSelect { width: auto; justify-self: start; min-height: 36px; padding-block: 4px; background: var(--app-input-bg, $surface); color: var(--app-text, $ink); border-color: var(--app-border, $line-strong); }
 
 .codeInput {
   width: 100%;
@@ -187,7 +187,7 @@
   border: 1px solid var(--app-border, $line);
   background: var(--app-accent-soft, $accent-soft);
 }
-.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, #fff); color: var(--app-accent, #229b72); }
+.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, $surface); color: var(--app-accent, #229b72); }
 .achLabel { color: var(--app-accent-text, $primary); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
 .achTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: 17px; color: var(--app-text, $deep); overflow-wrap: anywhere; }
 .achLink { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; color: var(--app-accent-text, $primary); font-size: 13px; font-weight: 600; }
@@ -211,7 +211,7 @@
   padding: 8px 14px;
   border: 1px solid var(--app-border, $primary);
   border-radius: $radius-sm;
-  background: var(--app-input-bg, #fff);
+  background: var(--app-input-bg, $surface);
   color: var(--app-text, $deep);
   font: inherit;
   font-size: 14px;
@@ -236,7 +236,7 @@
     border: 1px solid var(--app-border, $line);
     border-radius: $radius-sm;
     overflow: hidden;
-    background: var(--app-surface-2, #fff);
+    background: var(--app-surface-2, $surface);
     color: var(--app-text, $ink);
     &[data-mine] { border-color: var(--app-accent, $primary); }
   }
@@ -296,7 +296,7 @@
   padding: 6px;
   border: 1px solid var(--app-border, $line);
   border-radius: 12px;
-  background: var(--app-surface, #fff);
+  background: var(--app-surface, $surface);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
   button {
     display: flex;
@@ -329,7 +329,7 @@
   padding: 14px;
   border: 1px solid var(--app-border, $line);
   border-radius: 12px;
-  background: var(--app-surface, #fff);
+  background: var(--app-surface, $surface);
   color: var(--app-text, $ink);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
   fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 4px; }
@@ -360,12 +360,12 @@
   &[aria-pressed="true"] { color: var(--app-accent, $primary); font-weight: 600; }
 }
 
-.count { padding: 0 7px; border-radius: 999px; background: var(--app-surface-2, #f1eeec); font-size: 12px; color: var(--app-text, $ink); }
+.count { padding: 0 7px; border-radius: 999px; background: var(--app-surface-2, $hover-fill); font-size: 12px; color: var(--app-text, $ink); }
 .commentForm { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
 
 .comments { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .comment { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
-.commentBody { padding: 8px 12px; border-radius: 10px; background: var(--app-comment-bg, #f6f3f2); min-width: 0; }
+.commentBody { padding: 8px 12px; border-radius: 10px; background: var(--app-comment-bg, $bg); min-width: 0; }
 .commentName { font-weight: 700; font-size: 13.5px; color: var(--app-text, $ink); text-decoration: none; }
 .commentText { font-size: 13.5px; white-space: pre-line; overflow-wrap: anywhere; a { color: var(--app-accent-text, $primary); } }
 .viewAll { color: var(--app-accent-text, $primary); font-weight: 600; font-size: 13.5px; padding-bottom: 4px; }

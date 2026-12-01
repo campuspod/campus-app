@@ -20,7 +20,7 @@ export default async function TeamPage({ params }) {
   const user = await requireUser(`/teams/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -32,7 +32,7 @@ export default async function TeamPage({ params }) {
     [team, profileDone] = await Promise.all([getTeamView(db, user.id, id), isProfileComplete(db, user.id)]);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -47,7 +47,7 @@ export default async function TeamPage({ params }) {
   else if (!profileDone) blockedReason = "Set up your profile to request to join.";
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/teams">Find a team</Link> <span aria-hidden="true">/</span> <span aria-current="page">{team.name}</span>
       </nav>

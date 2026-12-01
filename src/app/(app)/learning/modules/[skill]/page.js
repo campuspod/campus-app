@@ -33,7 +33,7 @@ export default async function ModulePage({ params, searchParams }) {
   );
   if (!isReady("learning")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {crumbs}
         <StatePanel variant="unconfigured" body={SERVICE_MESSAGES.learning} />
       </main>
@@ -42,7 +42,7 @@ export default async function ModulePage({ params, searchParams }) {
   const m = meta ? moduleFor(skill) : null;
   if (!m) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {crumbs}
         <h1 className={styles.title}>{label}</h1>
         <StatePanel variant="empty" title={`No lesson for ${label} yet`} body="Campus Pod hasn't published a learning module for this skill. Published practice questions may still exist." action={{ href: `/practice?skill=${encodeURIComponent(skill)}`, label: "See practice questions" }} />
@@ -61,7 +61,7 @@ export default async function ModulePage({ params, searchParams }) {
     ]);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {crumbs}
         <StatePanel variant="error" />
       </main>
@@ -74,7 +74,7 @@ export default async function ModulePage({ params, searchParams }) {
     : `Many entry-level roles ask for ${label}. Open this from a report to see exactly what your target job says.`;
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       {crumbs}
       <h1 className={styles.title}>{label}</h1>
       <p className={styles.lead}>A Campus Pod lesson: about 15–25 minutes, then a short checkpoint. Your progress is saved.</p>

@@ -56,7 +56,7 @@
 }
 
 @mixin focus-ring {
-  outline: 3px solid rgba($primary, 0.4);
+  outline: 3px solid rgba($primary-hex, 0.4);
   outline-offset: 2px;
 }
 

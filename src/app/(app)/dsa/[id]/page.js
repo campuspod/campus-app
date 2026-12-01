@@ -19,7 +19,7 @@ export default async function SolvePage({ params }) {
   const user = await requireUser(`/dsa/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.solvePage}>
+      <main id="main" className={styles.solvePage} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -30,7 +30,7 @@ export default async function SolvePage({ params }) {
     [p, attempt] = await Promise.all([getProblemView(getDb(), user.id, id), openAttempt(getDb(), user.id, id)]);
   } catch {
     return (
-      <main id="main" className={styles.solvePage}>
+      <main id="main" className={styles.solvePage} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -38,7 +38,7 @@ export default async function SolvePage({ params }) {
   if (!p) notFound();
 
   return (
-    <main id="main" className={styles.solvePage}>
+    <main id="main" className={styles.solvePage} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/dsa">Company DSA</Link> <span aria-hidden="true">/</span> <span aria-current="page">{p.title}</span>
       </nav>

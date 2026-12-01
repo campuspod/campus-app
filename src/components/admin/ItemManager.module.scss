@@ -85,7 +85,7 @@
 
   &[data-state="Live"] { background: #e3f3e8; color: $success; }
   &[data-state="Scheduled"] { background: $accent-soft; color: $deep; }
-  &[data-state="Ended"] { background: #efedec; color: $muted; }
+  &[data-state="Ended"] { background: $hover-fill; color: $muted; }
 }
 
 .actions {

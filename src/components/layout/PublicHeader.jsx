@@ -32,7 +32,7 @@ export function PublicHeader({ wordmark, tone, current = "home" }) {
             </a>
           </nav>
           <div className={styles.actions}>
-            {current === "home" ? <ThemeToggle className={styles.themeBtn} /> : null}
+            {current === "home" || current === "explore" ? <ThemeToggle className={styles.themeBtn} /> : null}
             <Link className={styles.loginBtn} href="/login">
               Log In
             </Link>
@@ -69,7 +69,7 @@ export function PublicHeader({ wordmark, tone, current = "home" }) {
 
 export function PublicFooter({ wordmark }) {
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} data-shell-theme="true">
       <div className={styles.bar}>
         <Logo wordmark={wordmark} size="sm" />
         <nav aria-label="Footer" className={styles.nav}>

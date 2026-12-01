@@ -29,7 +29,7 @@ export default async function ReportPage({ params }) {
   const user = await requireUser(`/learning/${id}`);
   if (!isReady("learning")) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="unconfigured" body={SERVICE_MESSAGES.learning} />
       </main>
     );
@@ -43,7 +43,7 @@ export default async function ReportPage({ params }) {
     if (a?.status === "completed") [draft, progress] = await Promise.all([latestDraftFor(db, user.id, id), progressMap(db, user.id)]);
   } catch {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -81,7 +81,7 @@ export default async function ReportPage({ params }) {
 
   if (a.status !== "completed") {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {head}
         <div className={styles.failed} role="alert">
           <p>
@@ -97,7 +97,7 @@ export default async function ReportPage({ params }) {
 
   if (!a.score) {
     return (
-      <main id="main" className={styles.page}>
+      <main id="main" className={styles.page} data-themed="true">
         {head}
         <StatePanel variant="empty" title="Analyzed before ATS scoring" body="This report was made before the Estimated ATS match existed. Analyze again with the job description to get a score, evidence and recommendations." action={{ href: `/learning?from=${a.id}`, label: "Analyze again" }} />
       </main>
@@ -113,7 +113,7 @@ export default async function ReportPage({ params }) {
   const appliedIds = (draft?.applied || []).filter((x) => x.analysisId === a.id).map((x) => x.refId);
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       {head}
 
       <section className={styles.scoreCard} aria-labelledby="score-title">

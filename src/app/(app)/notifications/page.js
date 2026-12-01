@@ -70,7 +70,7 @@ export default async function NotificationsPage({ searchParams }) {
   }
 
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} data-themed="true">
       <h1 className={styles.title}>
         <span className={styles.titleIcon}>
           <Icon name="shield" size={26} />

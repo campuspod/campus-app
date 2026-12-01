@@ -53,7 +53,7 @@
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
-  background: #efedec;
+  background: $hover-fill;
   color: $muted;
   &[data-state="draft"] { background: #cae7dd; color: $deep; }
   &[data-state="submitted"] { background: #e3f3e8; color: $success; }
@@ -68,10 +68,10 @@
   flex-wrap: wrap;
   gap: 8px 18px;
   margin-top: 8px;
-  a { display: inline-flex; align-items: center; gap: 6px; color: $deep; font-weight: 500; }
+  a { display: inline-flex; align-items: center; gap: 6px; color: $ink; font-weight: 500; }
 }
 
-.notes { margin-top: 8px; padding: 8px 12px; border-radius: $radius-sm; background: #f6f3f2; white-space: pre-line; overflow-wrap: anywhere; }
+.notes { margin-top: 8px; padding: 8px 12px; border-radius: $radius-sm; background: $bg; white-space: pre-line; overflow-wrap: anywhere; }
 .subTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 20px; color: $ink; }
 
 .scorecard { border: 1px solid $line; border-radius: $radius; overflow: hidden; }

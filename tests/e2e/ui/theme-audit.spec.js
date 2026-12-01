@@ -8,6 +8,8 @@ import { readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { test, expect, readyPage } from "../fixtures.js";
 import { setTheme, settle } from "../helpers/ui.js";
+import { findOne } from "../helpers/db.js";
+import { fixtures } from "../helpers/env.js";
 
 function discover(dir = "src/app", segs = []) {
   const out = [];
@@ -82,26 +84,59 @@ function audit() {
   };
 }
 
+async function runAudit(browser, path, role) {
+  const out = {};
+  for (const theme of ["dark", "light"]) {
+    const ctx = await browser.newContext({ storageState: role ? `tests/.e2e-state/${role}.json` : undefined, viewport: { width: 1280, height: 800 } });
+    await setTheme(ctx, theme);
+    const page = readyPage(await ctx.newPage());
+    const res = await page.goto(path);
+    await settle(page);
+    out[theme] = { status: res?.status() ?? 0, url: new URL(page.url()).pathname, ...(await page.evaluate(audit)) };
+    await ctx.close();
+  }
+  await test.info().attach("theme-audit", { body: JSON.stringify(out, null, 2), contentType: "application/json" });
+  const d = out.dark;
+  expect.soft(d.surface, `${path}: page stays light in dark theme (surface luminance ${d.surface})`).toBeLessThan(0.2);
+  expect.soft(d.islands, `${path}: light blocks left in dark theme`).toEqual([]);
+  expect.soft(d.controls, `${path}: native dropdown/date controls not dark in dark theme`).toEqual([]);
+  expect.soft(d.lightFields, `${path}: form fields with a light fill in dark theme`).toEqual([]);
+  expect.soft(d.toggle, `${path}: no light/dark toggle on this page`).toBe(true);
+  expect.soft(out.light.surface, `${path}: page stays dark in light theme (surface luminance ${out.light.surface})`).toBeGreaterThan(0.5);
+}
+
+// Detail pages: ids of records the earlier specs created in this isolated run (read-only lookups).
+const DETAIL = [
+  ["/opportunities/:id", "opportunities", { status: "published" }, "studentA"],
+  ["/events/:id", "events", { status: "published" }, "studentA"],
+  ["/teams/:id", "teams", {}, "studentA"],
+  ["/hackathons/:id", "hackathons", { status: { $ne: "draft" } }, "studentA"],
+  ["/quizzes/:id", "quizzes", { status: "published" }, "studentA"],
+  ["/dsa/:id", "dsaProblems", { status: "published" }, "studentA"],
+  ["/posts/:id", "posts", { status: { $ne: "removed" } }, "studentA"],
+  ["/admin/quizzes/:id", "quizzes", {}, "admin"],
+  ["/admin/dsa/:id", "dsaProblems", {}, "admin"],
+  ["/organizer/:id", "hackathons", {}, "organizer"],
+];
+test.describe("theme audit detail pages", () => {
+  test("theme audit /profile/:id (studentA)", async ({ browser }) => {
+    await runAudit(browser, `/profile/${fixtures().users.studentA.id}`, "studentA");
+  });
+  test("theme audit /learning/modules/:skill (studentA)", async ({ browser }) => {
+    await runAudit(browser, "/learning/modules/sql", "studentA");
+  });
+  for (const [pattern, collection, filter, role] of DETAIL) {
+    test(`theme audit ${pattern} (${role})`, async ({ browser }) => {
+      const doc = await findOne(collection, filter, { _id: 1 });
+      test.skip(!doc, `no ${collection} record in this run`);
+      await runAudit(browser, pattern.replace(":id", String(doc._id)), role);
+    });
+  }
+});
+
 for (const path of ROUTES) {
   const role = roleFor(path);
   test(`theme audit ${path}${role ? ` (${role})` : ""}`, async ({ browser }) => {
-    const out = {};
-    for (const theme of ["dark", "light"]) {
-      const ctx = await browser.newContext({ storageState: role ? `tests/.e2e-state/${role}.json` : undefined, viewport: { width: 1280, height: 800 } });
-      await setTheme(ctx, theme);
-      const page = readyPage(await ctx.newPage());
-      const res = await page.goto(path);
-      await settle(page);
-      out[theme] = { status: res?.status() ?? 0, url: new URL(page.url()).pathname, ...(await page.evaluate(audit)) };
-      await ctx.close();
-    }
-    await test.info().attach("theme-audit", { body: JSON.stringify(out, null, 2), contentType: "application/json" });
-    const d = out.dark;
-    expect.soft(d.surface, `${path}: page stays light in dark theme (surface luminance ${d.surface})`).toBeLessThan(0.2);
-    expect.soft(d.islands, `${path}: light blocks left in dark theme`).toEqual([]);
-    expect.soft(d.controls, `${path}: native dropdown/date controls not dark in dark theme`).toEqual([]);
-    expect.soft(d.lightFields, `${path}: form fields with a light fill in dark theme`).toEqual([]);
-    expect.soft(d.toggle, `${path}: no light/dark toggle on this page`).toBe(true);
-    expect.soft(out.light.surface, `${path}: page stays dark in light theme (surface luminance ${out.light.surface})`).toBeGreaterThan(0.5);
+    await runAudit(browser, path, role);
   });
 }

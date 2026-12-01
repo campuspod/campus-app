@@ -22,7 +22,7 @@
   background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #cae7dd));
   color: var(--app-accent-text);
 
-  &[data-category="technology"], &[data-category="career"] { background: linear-gradient(135deg, var(--app-wash, #efe9e7), #9ddcc7); }
+  &[data-category="technology"], &[data-category="career"] { background: linear-gradient(135deg, var(--app-wash, $hover-fill), #9ddcc7); }
   &[data-category="environment"], &[data-category="sports"] { background: linear-gradient(135deg, #efe9e3, #9de3cc); }
   &[data-category="culture"], &[data-category="social"] { background: linear-gradient(135deg, #dbeee8, #5fdab1); }
 
@@ -46,7 +46,7 @@
   width: 70%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: rgba(#fff, 0.35);
+  background: rgba($surface, 0.35);
 }
 
 .grid {
@@ -76,7 +76,7 @@
   justify-self: start;
   padding: 2px 10px;
   border-radius: 999px;
-  background: var(--app-wash, #efedec);
+  background: var(--app-wash, $hover-fill);
   color: var(--app-muted);
   font-size: 13px;
   font-weight: 700;

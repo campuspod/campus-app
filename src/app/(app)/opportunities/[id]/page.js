@@ -36,7 +36,7 @@ export default async function OpportunityPage({ params }) {
   const user = await requireUser(`/opportunities/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={h.page}>
+      <main id="main" className={h.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -57,7 +57,7 @@ export default async function OpportunityPage({ params }) {
     }
   } catch {
     return (
-      <main id="main" className={h.page}>
+      <main id="main" className={h.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -65,7 +65,7 @@ export default async function OpportunityPage({ params }) {
   if (!o) notFound();
 
   return (
-    <main id="main" className={h.page}>
+    <main id="main" className={h.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={ev.crumbs}>
         <Link href="/opportunities">Opportunities</Link> <span aria-hidden="true">/</span> <span aria-current="page">{o.title}</span>
       </nav>

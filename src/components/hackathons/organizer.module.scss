@@ -52,7 +52,7 @@
   border-radius: 999px;
   font-size: 14px;
   font-weight: 700;
-  background: #efedec;
+  background: $hover-fill;
   color: $muted;
   &[data-status="published"] { background: #e3f3e8; color: $success; }
   &[data-status="draft"] { background: $accent-soft; color: $deep; }
@@ -139,7 +139,7 @@
   width: 100%;
   border-collapse: collapse;
   font-size: 15px;
-  th { padding: 8px 10px; text-align: left; background: #f7f2ef; font-weight: 600; }
+  th { padding: 8px 10px; text-align: left; background: $bg; font-weight: 600; }
   th:first-child { border-radius: $radius-sm 0 0 $radius-sm; }
   th:last-child { border-radius: 0 $radius-sm $radius-sm 0; }
   td { padding: 10px; border-bottom: 1px solid $line; vertical-align: middle; }
@@ -219,7 +219,7 @@
   padding: 14px;
   border: 1px solid $accent-line;
   border-radius: $radius;
-  background: #f7f2ef;
+  background: $bg;
 }
 
 .roundNo {

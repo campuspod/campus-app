@@ -104,7 +104,9 @@ function LaptopMockup() {
   const nav = ["Home", "Explore", "Hackathons", "Quizzes", "Find Team", "Rankings", "Rewards"];
   return (
     <div className={styles.laptop} aria-hidden="true">
-      <div className={styles.screen}>
+      <div className={styles.lid}>
+        <span className={styles.camera} />
+        <div className={styles.screen}>
         <div className={styles.appSide}>
           <span className={styles.appLogo}>
             <LogoMark size={14} /> Campus Pod
@@ -151,9 +153,24 @@ function LaptopMockup() {
               </div>
             ))}
           </div>
+          <p className={styles.appLabel}>Upcoming events</p>
+          <ul className={styles.appList}>
+            {[0, 1].map((i) => (
+              <li key={i}>
+                <span className={styles.appDate} />
+                <span className={styles.appRow}>
+                  <i />
+                  <i />
+                </span>
+                <span className={styles.appChip} />
+              </li>
+            ))}
+          </ul>
+        </div>
         </div>
       </div>
-      <div className={styles.base} />
+      <div className={styles.hinge} />
+      <div className={styles.deck} />
     </div>
   );
 }

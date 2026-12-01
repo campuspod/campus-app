@@ -67,7 +67,7 @@ export default async function MemberProfilePage({ params, searchParams }) {
 
   if (!isReady("database")) {
     return (
-      <main id="main" className={styles.profilePage}>
+      <main id="main" className={styles.profilePage} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -79,7 +79,7 @@ export default async function MemberProfilePage({ params, searchParams }) {
     if (profile) [state, mutual] = await Promise.all([connectionState(db, viewer.id, id), mutualCount(db, viewer.id, id)]);
   } catch {
     return (
-      <main id="main" className={styles.profilePage}>
+      <main id="main" className={styles.profilePage} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -90,7 +90,7 @@ export default async function MemberProfilePage({ params, searchParams }) {
   const base = `/profile/${profile.id}`;
 
   return (
-    <main id="main" className={styles.profilePage}>
+    <main id="main" className={styles.profilePage} data-themed="true">
       <section className={styles.header} aria-labelledby="member-name">
         <div className={styles.banner} aria-hidden="true" />
         <div className={styles.headerBody}>

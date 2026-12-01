@@ -183,7 +183,7 @@
   padding: 20px;
   scroll-margin-top: 96px;
 
-  &:target { border-color: $primary; box-shadow: 0 0 0 3px rgba($primary, 0.12); }
+  &:target { border-color: $primary; box-shadow: 0 0 0 3px rgba($primary-hex, 0.12); }
 }
 
 .requestHead {
@@ -210,7 +210,7 @@
 .reason {
   padding: 10px 14px;
   border-radius: $radius-sm;
-  background: #f5f3f1;
+  background: $bg;
   color: $ink;
   font-size: 15px;
   overflow-wrap: anywhere;
@@ -237,7 +237,7 @@
   .meta { grid-column: 1 / -1; text-align: left; }
 }
 
-.rewardRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: $radius; background: #f7f2ef; }
+.rewardRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: $radius; background: $bg; }
 
 .inlineLink {
   color: $primary;

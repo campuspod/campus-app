@@ -22,7 +22,7 @@ export default async function EventDetailPage({ params }) {
   const user = await requireUser(`/events/${id}`);
   if (!isReady("database")) {
     return (
-      <main id="main" className={h.page}>
+      <main id="main" className={h.page} data-themed="true">
         <StatePanel variant="unconfigured" />
       </main>
     );
@@ -32,7 +32,7 @@ export default async function EventDetailPage({ params }) {
     e = await getEventView(getDb(), user, id);
   } catch {
     return (
-      <main id="main" className={h.page}>
+      <main id="main" className={h.page} data-themed="true">
         <StatePanel variant="error" />
       </main>
     );
@@ -46,7 +46,7 @@ export default async function EventDetailPage({ params }) {
   else if (e.seatsLeft === 0) reason = "This event is full.";
 
   return (
-    <main id="main" className={h.page}>
+    <main id="main" className={h.page} data-themed="true">
       <nav aria-label="Breadcrumb" className={styles.crumbs}>
         <Link href="/events">Events</Link> <span aria-hidden="true">/</span> <span aria-current="page">{e.title}</span>
       </nav>

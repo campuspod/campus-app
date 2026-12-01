@@ -128,11 +128,11 @@ $pad: clamp(16px, 2.5vw, 28px);
 
 .typeTag { background: var(--app-accent-soft); color: var(--app-accent-text); border-radius: 7px; }
 .openTag { background: var(--st-ok-bg, #e3f3e8); color: var(--st-ok-fg, #256b3e); border-radius: 7px; }
-.skillTag { background: var(--app-wash, #faf5f3); border: 1px solid var(--app-line); color: var(--app-text); font-weight: 500; }
+.skillTag { background: var(--app-wash, $surface-2); border: 1px solid var(--app-line); color: var(--app-text); font-weight: 500; }
 .roleTag { background: var(--app-accent-soft); color: var(--app-text); font-weight: 500; }
 .leadTag { background: $primary; color: #fff; }
 .pendingTag { background: $accent; color: $deep; }
-.closedTag { background: var(--app-wash, #efedec); color: var(--app-muted); }
+.closedTag { background: var(--app-wash, $hover-fill); color: var(--app-muted); }
 
 .cardSummary { color: var(--app-muted); font-size: 14px; overflow-wrap: anywhere; }
 
@@ -176,7 +176,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: var(--app-wash, #f0eeed);
+  background: var(--app-wash, $hover-fill);
   color: var(--app-muted);
   font-size: 14px;
   font-weight: 700;
@@ -202,7 +202,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   border-radius: 999px;
   font-size: 14px;
   font-weight: 600;
-  background: var(--app-wash, #efedec);
+  background: var(--app-wash, $hover-fill);
   color: var(--app-muted);
   &[data-status="pending"] { background: var(--app-accent-soft); color: var(--app-text); }
   &[data-status="accepted"] { background: var(--st-ok-bg, #e3f3e8); color: var(--app-success, #2f7a4b); }
@@ -264,7 +264,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   & + & { border-left: 1px solid var(--app-border); }
   @include hover-surface;
   &[data-checked] { background: $primary; color: #fff; }
-  &:focus-within { outline: 3px solid rgba($primary, 0.4); outline-offset: -3px; }
+  &:focus-within { outline: 3px solid rgba($primary-hex, 0.4); outline-offset: -3px; }
 }
 
 .rolesBlock { padding-top: 18px; border-top: 1px solid var(--app-line); display: grid; gap: 12px; }
@@ -279,7 +279,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   padding: 14px;
   border: 1px solid var(--app-accent-line, #aee8d4);
   border-radius: $radius;
-  background: var(--app-wash, #f7f2ef);
+  background: var(--app-wash, $bg);
 }
 
 .roleWide { grid-column: 1 / 4; }
@@ -309,7 +309,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   border: 1px solid var(--app-border);
   border-radius: $radius-sm;
   background: var(--app-surface);
-  &:focus-within { border-color: var(--app-accent-text); outline: 3px solid rgba($primary, 0.2); }
+  &:focus-within { border-color: var(--app-accent-text); outline: 3px solid rgba($primary-hex, 0.2); }
   &[data-invalid] { border-color: var(--app-danger, #b3261e); }
 }
 
@@ -353,7 +353,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   top: 88px;
   @include card;
   border-radius: $radius-lg;
-  background: var(--app-wash, #fbf8f6);
+  background: var(--app-wash, $surface-2);
   padding: 18px;
   display: grid;
   gap: 10px;
@@ -446,7 +446,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   border-radius: 999px;
   background: var(--app-accent-soft);
   font-weight: 600;
-  &[data-full] { background: var(--app-wash, #efedec); color: var(--app-muted); }
+  &[data-full] { background: var(--app-wash, $hover-fill); color: var(--app-muted); }
 }
 
 .skillRow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -495,7 +495,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 }
 
 .requestText { min-width: 0; }
-.requestMsg { margin-top: 4px; padding: 8px 10px; border-radius: $radius-sm; background: var(--app-wash, #f6f3f2); font-size: 15px; overflow-wrap: anywhere; white-space: pre-line; }
+.requestMsg { margin-top: 4px; padding: 8px 10px; border-radius: $radius-sm; background: var(--app-wash, $bg); font-size: 15px; overflow-wrap: anywhere; white-space: pre-line; }
 
 // ---------- Responsive ----------
 @include below(md) {
