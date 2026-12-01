@@ -272,19 +272,19 @@ select.input:not([multiple]) {
 // Dark values for the theme-aware tokens ($bg, $surface, $ink…; see src/styles/_tokens.scss). Same palette
 // as the member AppShell. [data-shell-theme] is the admin / faculty / organizer / judge shell.
 html[data-theme="dark"] :is([data-themed="true"], [data-home="true"], [data-shell-theme="true"]) {
-  --t-bg: #0c0c0c;
-  --t-surface: #151413;
-  --t-surface-2: #1c1a18;
+  --t-bg: #16100d;
+  --t-surface: #1f1814;
+  --t-surface-2: #261e19;
   --t-hover-fill: rgba(255, 255, 255, 0.05);
   --t-ink: #f5f5f4;
   --t-muted: #a8a29e;
   --t-line: rgba(255, 255, 255, 0.09);
   --t-line-strong: rgba(255, 255, 255, 0.16);
-  --t-primary: #fb7185;
-  --t-primary-hover: #fda4af;
-  --t-brand-tint: rgba(224, 125, 146, 0.14);
-  --t-accent-soft: rgba(224, 125, 146, 0.12);
-  --t-accent-line: rgba(224, 125, 146, 0.35);
+  --t-primary: #ee9a80;
+  --t-primary-hover: #f3b39f;
+  --t-brand-tint: rgba(220, 132, 107, 0.14);
+  --t-accent-soft: rgba(220, 132, 107, 0.12);
+  --t-accent-line: rgba(220, 132, 107, 0.35);
   --t-success: #4ade80;
   --t-danger: #f87171;
 }

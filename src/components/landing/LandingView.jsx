@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/admin/icons";
 import { Logo, LogoMark } from "@/components/brand/Logo";
-import heroPhoto from "../../../public/images/hero-students-crimson.jpg";
+import heroPhoto from "../../../public/images/hero-students-brick.jpg";
 import styles from "./landing.module.scss";
 
 // Landing page — owner designs (2026-11-30), one layout in a light and a dark theme.

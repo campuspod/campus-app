@@ -37,7 +37,7 @@
   box-shadow: none;
 
   &::placeholder { color: var(--app-muted, #6b757a); }
-  &:focus-visible { border-color: var(--app-accent, $primary); outline: none; box-shadow: 0 0 0 3px rgba(224, 125, 146, 0.14); }
+  &:focus-visible { border-color: var(--app-accent, $primary); outline: none; box-shadow: 0 0 0 3px rgba(220, 132, 107, 0.14); }
 }
 
 .composerFoot {
@@ -75,7 +75,7 @@
   transition: border-color 0.15s ease, background-color 0.15s ease;
 
   svg { color: var(--app-accent, $primary); }
-  @media (hover: hover) { &:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--app-hover, $hover-fill); border-color: rgba(224, 125, 146, 0.35); } }
+  @media (hover: hover) { &:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--app-hover, $hover-fill); border-color: rgba(220, 132, 107, 0.35); } }
   &[aria-pressed="true"] { background: var(--app-accent, $primary); border-color: var(--app-accent, $primary); color: var(--app-on-orange, #fff); svg { color: var(--app-on-orange, #fff); } }
   &[aria-disabled="true"], &:disabled { opacity: 0.55; cursor: not-allowed; }
 }
@@ -187,7 +187,7 @@
   border: 1px solid var(--app-border, $line);
   background: var(--app-accent-soft, $accent-soft);
 }
-.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, $surface); color: var(--app-accent, #dc607a); }
+.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, $surface); color: var(--app-accent, #d7694a); }
 .achLabel { color: var(--app-accent-text, $primary); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
 .achTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: 17px; color: var(--app-text, $deep); overflow-wrap: anywhere; }
 .achLink { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; color: var(--app-accent-text, $primary); font-size: 13px; font-weight: 600; }

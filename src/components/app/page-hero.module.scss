@@ -3,15 +3,15 @@
 
 // Quiz-Hub-style hero for the F17 member sections (light defaults, dark override below).
 .hero {
-  --ph-bg: linear-gradient(112deg, #ffffff 10%, #fff5f7 62%, #f8e7eb 100%);
-  --ph-border: #eed7dc;
-  --ph-glow-core: rgba(220, 108, 132, 0.16);
-  --ph-glow-mid: rgba(230, 151, 168, 0.06);
-  --ph-grid: rgba(227, 26, 69, 0.1);
-  --ph-ring: rgba(227, 26, 69, 0.16);
-  --ph-glyph: #eb4e70;
-  --ph-glyph-fill: rgba(220, 108, 132, 0.07);
-  --ph-spark: rgba(227, 26, 69, 0.45);
+  --ph-bg: linear-gradient(112deg, #ffffff 10%, #fff5f7 62%, #f7e8e4 100%);
+  --ph-border: #ecd8d3;
+  --ph-glow-core: rgba(215, 115, 88, 0.16);
+  --ph-glow-mid: rgba(227, 156, 136, 0.06);
+  --ph-grid: rgba(210, 64, 24, 0.1);
+  --ph-ring: rgba(210, 64, 24, 0.16);
+  --ph-glyph: #e85730;
+  --ph-glyph-fill: rgba(215, 115, 88, 0.07);
+  --ph-spark: rgba(210, 64, 24, 0.45);
 
   position: relative;
   display: grid;
@@ -29,15 +29,15 @@
 }
 
 :global(html[data-theme="dark"]) [data-themed="true"] .hero {
-  --ph-bg: linear-gradient(112deg, #131110 8%, #290e14 65%, #450b17 100%);
-  --ph-border: rgba(224, 125, 146, 0.24);
-  --ph-glow-core: rgba(224, 125, 146, 0.3);
-  --ph-glow-mid: rgba(224, 125, 146, 0.09);
-  --ph-grid: rgba(224, 125, 146, 0.13);
-  --ph-ring: rgba(224, 125, 146, 0.2);
-  --ph-glyph: #eebac5;
-  --ph-glyph-fill: rgba(224, 125, 146, 0.12);
-  --ph-spark: rgba(238, 186, 197, 0.6);
+  --ph-bg: linear-gradient(112deg, #131110 8%, #24120c 65%, #3e150a 100%);
+  --ph-border: rgba(220, 132, 107, 0.24);
+  --ph-glow-core: rgba(220, 132, 107, 0.3);
+  --ph-glow-mid: rgba(220, 132, 107, 0.09);
+  --ph-grid: rgba(220, 132, 107, 0.13);
+  --ph-ring: rgba(220, 132, 107, 0.2);
+  --ph-glyph: #ecbdb0;
+  --ph-glyph-fill: rgba(220, 132, 107, 0.12);
+  --ph-spark: rgba(236, 189, 176, 0.6);
 }
 
 .copy {
@@ -165,7 +165,7 @@
   border: 0;
   background: var(--app-accent);
   color: var(--app-on-orange);
-  box-shadow: 0 6px 18px rgba(220, 108, 132, 0.22);
+  box-shadow: 0 6px 18px rgba(215, 115, 88, 0.22);
 
   @media (hover: hover) { &:hover { filter: brightness(1.06); } }
 }

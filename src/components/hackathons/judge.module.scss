@@ -13,7 +13,7 @@
   font-size: 18px;
 }
 
-.trophy { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: $accent-soft; color: #dc607a; }
+.trophy { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: $accent-soft; color: #d7694a; }
 .sep { padding-left: 14px; border-left: 1px solid $line-strong; font-size: 16px; }
 
 .layout { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 18px; align-items: start; }
@@ -55,7 +55,7 @@
   white-space: nowrap;
   background: $hover-fill;
   color: $muted;
-  &[data-state="draft"] { background: #efdce0; color: $deep; }
+  &[data-state="draft"] { background: #eeded9; color: $deep; }
   &[data-state="submitted"] { background: #e3f3e8; color: $success; }
 }
 
@@ -95,7 +95,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 12px 18px;
-  background: #f0dfe3;
+  background: #efe0dc;
   font-family: var(--font-display), system-ui, sans-serif;
   font-size: 21px;
   font-weight: 700;

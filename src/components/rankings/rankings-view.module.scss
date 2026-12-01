@@ -3,26 +3,26 @@
 
 .page {
   --rk-banner-bg: linear-gradient(112deg, #ffffff 10%, #fff5f7 62%, #f8e9ec 100%);
-  --rk-banner-border: #eed7dc;
-  --rk-glow-core: rgba(220, 108, 132, 0.2);
-  --rk-glow-mid: rgba(230, 151, 168, 0.08);
-  --rk-wave-a: rgba(220, 108, 132, 0.25);
-  --rk-wave-b: rgba(230, 151, 168, 0.45);
-  --rk-ring: rgba(227, 26, 69, 0.14);
-  --rk-laurel: rgba(227, 26, 69, 0.42);
-  --rk-trophy-hi: #dc6c84;
-  --rk-trophy-lo: #d91842;
-  --rk-trophy-fill: rgba(220, 108, 132, 0.09);
+  --rk-banner-border: #ecd8d3;
+  --rk-glow-core: rgba(215, 115, 88, 0.2);
+  --rk-glow-mid: rgba(227, 156, 136, 0.08);
+  --rk-wave-a: rgba(215, 115, 88, 0.25);
+  --rk-wave-b: rgba(227, 156, 136, 0.45);
+  --rk-ring: rgba(210, 64, 24, 0.14);
+  --rk-laurel: rgba(210, 64, 24, 0.42);
+  --rk-trophy-hi: #d77358;
+  --rk-trophy-lo: #c93d16;
+  --rk-trophy-fill: rgba(215, 115, 88, 0.09);
 
   --rk-table-head: #faf7f3;
   --rk-row-me: #fff5f7;
-  --rk-how-bg: #fff1f2;
-  --rk-how-border: #efbbc7;
-  --rk-how-text: #c7163d;
+  --rk-how-bg: #fbf2f0;
+  --rk-how-border: #edbeb2;
+  --rk-how-text: #b83814;
   --rk-medal-default-bg: #f1ede8;
   --rk-medal-default-fg: #57534e;
   --rk-medal-1-bg: linear-gradient(145deg, #fde68a, #f59e0b);
-  --rk-medal-1-fg: #510918;
+  --rk-medal-1-fg: #4a1608;
   --rk-medal-2-bg: linear-gradient(145deg, #f3f4f6, #cbd5e1);
   --rk-medal-2-fg: #1c1917;
   --rk-medal-3-bg: linear-gradient(145deg, #f3dcc6, #d39a69); // bronze (semantic, not brand)
@@ -37,27 +37,27 @@
 }
 
 :global(html[data-theme="dark"]) .page {
-  --rk-banner-bg: linear-gradient(112deg, #131110 8%, #2c0f15 65%, #4f0b19 100%);
-  --rk-banner-border: rgba(224, 125, 146, 0.28);
-  --rk-glow-core: rgba(224, 125, 146, 0.28);
-  --rk-glow-mid: rgba(224, 125, 146, 0.09);
-  --rk-wave-a: rgba(224, 125, 146, 0.34);
-  --rk-wave-b: rgba(238, 186, 197, 0.52);
-  --rk-ring: rgba(224, 125, 146, 0.16);
-  --rk-laurel: rgba(230, 151, 168, 0.48);
-  --rk-trophy-hi: #eebac5;
-  --rk-trophy-lo: #e07d92;
-  --rk-trophy-fill: rgba(224, 125, 146, 0.14);
+  --rk-banner-bg: linear-gradient(112deg, #131110 8%, #28130d 65%, #47170a 100%);
+  --rk-banner-border: rgba(220, 132, 107, 0.28);
+  --rk-glow-core: rgba(220, 132, 107, 0.28);
+  --rk-glow-mid: rgba(220, 132, 107, 0.09);
+  --rk-wave-a: rgba(220, 132, 107, 0.34);
+  --rk-wave-b: rgba(236, 189, 176, 0.52);
+  --rk-ring: rgba(220, 132, 107, 0.16);
+  --rk-laurel: rgba(227, 156, 136, 0.48);
+  --rk-trophy-hi: #ecbdb0;
+  --rk-trophy-lo: #dc846b;
+  --rk-trophy-fill: rgba(220, 132, 107, 0.14);
 
   --rk-table-head: #1b1917;
-  --rk-row-me: rgba(224, 125, 146, 0.08);
-  --rk-how-bg: rgba(224, 125, 146, 0.09);
-  --rk-how-border: rgba(224, 125, 146, 0.42);
-  --rk-how-text: #e697a8;
+  --rk-row-me: rgba(220, 132, 107, 0.08);
+  --rk-how-bg: rgba(220, 132, 107, 0.09);
+  --rk-how-border: rgba(220, 132, 107, 0.42);
+  --rk-how-text: #e39c88;
   --rk-medal-default-bg: #22201e;
   --rk-medal-default-fg: #a8a29e;
-  --rk-medal-1-bg: linear-gradient(145deg, #facc15, #dd6d85);
-  --rk-medal-1-fg: #2a050d;
+  --rk-medal-1-bg: linear-gradient(145deg, #facc15, #d87559);
+  --rk-medal-1-fg: #240b04;
   --rk-medal-2-bg: linear-gradient(145deg, #e5e7eb, #9ca3af);
   --rk-medal-2-fg: #111827;
   --rk-medal-3-bg: linear-gradient(145deg, #e8c39f, #b8743c);
@@ -235,7 +235,7 @@
 
   &:focus-within {
     border-color: var(--app-accent);
-    box-shadow: 0 0 0 3px rgba(224, 125, 146, 0.14);
+    box-shadow: 0 0 0 3px rgba(220, 132, 107, 0.14);
   }
 }
 

@@ -9,22 +9,22 @@ export function HeroArt({ className }) {
       <title id="hero-art-title">Illustration of students building a small robot together at a workbench</title>
       <defs>
         <linearGradient id="ha-desk" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#f3d5dc" />
-          <stop offset="1" stopColor="#ecc1cb" />
+          <stop offset="0" stopColor="#f1d7cf" />
+          <stop offset="1" stopColor="#eac3b9" />
         </linearGradient>
         <linearGradient id="ha-screen" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stopColor="#3a2329" />
+          <stop offset="0" stopColor="#362521" />
           <stop offset="1" stopColor="#1c1917" />
         </linearGradient>
       </defs>
-      <circle cx="330" cy="190" r="190" fill="#d71841" />
-      <circle cx="330" cy="190" r="150" fill="#8c2347" opacity="0.6" />
+      <circle cx="330" cy="190" r="190" fill="#c73c16" />
+      <circle cx="330" cy="190" r="150" fill="#7f3520" opacity="0.6" />
       {/* abstract figures */}
       <g>
-        <circle cx="200" cy="150" r="42" fill="#3a2329" />
+        <circle cx="200" cy="150" r="42" fill="#362521" />
         <path d="M128 300 C130 230 160 205 200 205 C240 205 270 230 272 300 Z" fill="#40363a" />
-        <circle cx="330" cy="128" r="40" fill="#2f1d22" />
-        <path d="M262 300 C264 225 292 190 330 190 C368 190 396 225 398 300 Z" fill="#f5dfe4" />
+        <circle cx="330" cy="128" r="40" fill="#2d1f1b" />
+        <path d="M262 300 C264 225 292 190 330 190 C368 190 396 225 398 300 Z" fill="#f4e0db" />
         <circle cx="455" cy="140" r="40" fill="#2a1a1f" />
         <path d="M388 300 C390 230 418 198 455 198 C492 198 520 230 522 300 Z" fill="#5d6f8a" />
         <path d="M400 230 L510 230 M400 255 L512 255 M400 280 L515 280 M425 205 L425 300 M455 200 L455 300 M485 205 L485 300" stroke="#3f4f68" strokeWidth="3" opacity="0.6" />
@@ -34,17 +34,17 @@ export function HeroArt({ className }) {
       {/* laptop */}
       <g transform="translate(20 236) skewX(-6)">
         <rect x="20" y="0" width="150" height="96" rx="6" fill="url(#ha-screen)" />
-        <path d="M70 34 l-16 14 16 14 M120 34 l16 14 -16 14 M104 28 l-16 40" stroke="#eebac5" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M70 34 l-16 14 16 14 M120 34 l16 14 -16 14 M104 28 l-16 40" stroke="#ecbdb0" strokeWidth="5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
       </g>
-      <path d="M20 334 L210 334 L196 350 L6 350 Z" fill="#d3aeb6" />
+      <path d="M20 334 L210 334 L196 350 L6 350 Z" fill="#d0b0a8" />
       {/* robot car */}
       <g transform="translate(270 268)">
         <rect x="0" y="22" width="150" height="40" rx="8" fill="#2b1b20" />
         <rect x="18" y="4" width="96" height="26" rx="5" fill="#3e6b4f" />
         <circle cx="38" cy="17" r="7" fill="#c9d4cf" />
         <circle cx="58" cy="17" r="7" fill="#c9d4cf" />
-        <path d="M80 6 C 90 -18, 120 -10, 128 4" stroke="#eebac5" strokeWidth="3" fill="none" />
-        <path d="M92 8 C 100 -10, 116 -6, 120 6" stroke="#e07d92" strokeWidth="3" fill="none" />
+        <path d="M80 6 C 90 -18, 120 -10, 128 4" stroke="#ecbdb0" strokeWidth="3" fill="none" />
+        <path d="M92 8 C 100 -10, 116 -6, 120 6" stroke="#dc846b" strokeWidth="3" fill="none" />
         {[14, 136].map((cx) => (
           <g key={cx}>
             <circle cx={cx} cy="66" r="22" fill="#2b1b20" />
@@ -76,7 +76,7 @@ export function CubeArt({ className }) {
   }
   return (
     <svg className={className} viewBox="0 0 180 180" aria-hidden="true" focusable="false">
-      <g fill="none" stroke="#eaa4b4" strokeWidth="2.5" strokeLinejoin="round">
+      <g fill="none" stroke="#e7a997" strokeWidth="2.5" strokeLinejoin="round">
         <path d="M20 60 L60 20 L160 20 L160 120 L120 160 L20 160 Z" />
         <path d="M20 60 L120 60 L160 20 M120 60 L120 160" />
         <g strokeWidth="1.6">{cells}</g>
@@ -89,13 +89,13 @@ export function CubeArt({ className }) {
 export function TeamArt({ className }) {
   return (
     <svg className={className} viewBox="0 0 240 170" aria-hidden="true" focusable="false">
-      <circle cx="70" cy="62" r="54" fill="#e07d92" />
+      <circle cx="70" cy="62" r="54" fill="#dc846b" />
       <circle cx="182" cy="58" r="50" fill="#fcf3f5" />
-      <circle cx="128" cy="112" r="54" fill="#d71841" />
+      <circle cx="128" cy="112" r="54" fill="#c73c16" />
       {[
-        [70, 62, "#eebac5", "#1c1917"],
-        [182, 58, "#e07d92", "#eebac5"],
-        [128, 112, "#eebac5", "#f7e5e9"],
+        [70, 62, "#ecbdb0", "#1c1917"],
+        [182, 58, "#dc846b", "#ecbdb0"],
+        [128, 112, "#ecbdb0", "#f6e7e2"],
       ].map(([cx, cy, head, body]) => (
         <g key={`${cx}-${cy}`}>
           <circle cx={cx} cy={cy - 12} r="16" fill={head} />
@@ -111,19 +111,19 @@ export function StarArt({ className }) {
     <svg className={className} viewBox="0 0 220 210" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="star-a" x1="0" x2="1" y1="0" y2="1">
-          <stop offset="0" stopColor="#f6e1e6" />
-          <stop offset="0.55" stopColor="#ecafbc" />
-          <stop offset="1" stopColor="#d26b81" />
+          <stop offset="0" stopColor="#f5e3dd" />
+          <stop offset="0.55" stopColor="#e9b2a3" />
+          <stop offset="1" stopColor="#cd735a" />
         </linearGradient>
         <linearGradient id="star-b" x1="1" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#f1d0d8" />
-          <stop offset="1" stopColor="#be415d" />
+          <stop offset="0" stopColor="#efd3cb" />
+          <stop offset="1" stopColor="#ad543b" />
         </linearGradient>
       </defs>
-      <ellipse cx="112" cy="196" rx="78" ry="10" fill="#3b0718" opacity="0.35" />
+      <ellipse cx="112" cy="196" rx="78" ry="10" fill="#351106" opacity="0.35" />
       <path d="M110 6 L138 72 L210 78 L155 126 L172 196 L110 158 L48 196 L65 126 L10 78 L82 72 Z" fill="url(#star-a)" />
       <path d="M110 6 L110 112 L210 78 L138 72 Z M110 112 L172 196 L155 126 Z M110 112 L10 78 L65 126 Z" fill="url(#star-b)" opacity="0.55" />
-      <g stroke="#eebac5" strokeWidth="5" strokeLinecap="round">
+      <g stroke="#ecbdb0" strokeWidth="5" strokeLinecap="round">
         <line x1="186" y1="20" x2="196" y2="6" />
         <line x1="196" y1="36" x2="212" y2="28" />
       </g>

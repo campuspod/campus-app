@@ -14,13 +14,13 @@
   overflow: hidden;
   padding: clamp(96px, 12vw, 140px) clamp(16px, 4vw, 60px) clamp(40px, 6vw, 64px);
   background:
-    radial-gradient(ellipse 50% 90% at 85% 0%, rgba(224, 125, 146, 0.18), transparent 70%),
-    #0f0f11;
+    radial-gradient(ellipse 50% 90% at 85% 0%, rgba(220, 132, 107, 0.18), transparent 70%),
+    #16100d;
   color: #fff;
 }
 .heroInner { max-width: 1120px; margin: 0 auto; display: grid; gap: 12px; }
-.kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #e697a8; }
-.h1 { margin: 0; font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -0.03em; }
+.kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #e39c88; }
+.h1 { margin: 0; color: #fff; font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -0.03em; }
 .lead { margin: 0; max-width: 64ch; font-size: clamp(15px, 1.4vw, 17.5px); line-height: 1.6; color: #d6d1cc; }
 .updated { margin: 4px 0 0; font-size: 13.5px; color: #a8a29e; }
 
@@ -58,20 +58,20 @@
 
 .list { margin: 0; padding-left: 20px; display: grid; gap: 8px; max-width: 72ch; font-size: 15.5px; line-height: 1.6; color: $muted; strong { color: $ink; } }
 
-.cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 22px 24px; border-radius: 18px; background: #0f0f11; color: #fff; }
-.ctaTitle { margin: 0; font-size: 19px; font-weight: 800; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 22px 24px; border-radius: 18px; background: #16100d; color: #fff; }
+.ctaTitle { margin: 0; font-size: 19px; font-weight: 800; color: #fff; } // dark band in both themes (axe 2026-12-01)
 .ctaBtn {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   padding: 0 20px;
   border-radius: 10px;
-  background: #be123c;
+  background: #c2553a;
   color: #fff;
   font-weight: 700;
   text-decoration: none;
-  @media (hover: hover) { &:hover { background: #ca163d; } }
-  &:focus-visible { outline: 3px solid #e697a8; outline-offset: 3px; }
+  @media (hover: hover) { &:hover { background: #ba3915; } }
+  &:focus-visible { outline: 3px solid #e39c88; outline-offset: 3px; }
 }
 
 // Legal pages: table of contents beside the text on wide screens.

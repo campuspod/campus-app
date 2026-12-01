@@ -22,7 +22,7 @@
   border-radius: $radius-lg;
   overflow: hidden;
   &[data-tone="dark"] { background: $panel-dark; color: #fff; .hubTitle, .hubTopic { color: #fff; } }
-  &[data-tone="light"] { background: linear-gradient(135deg, #f0dfe3, $accent); color: $ink; .hubArt { color: $ink; } }
+  &[data-tone="light"] { background: linear-gradient(135deg, #efe0dc, $accent); color: $ink; .hubArt { color: $ink; } }
 }
 
 .hubCopy { display: grid; gap: 8px; align-content: center; justify-items: start; p { font-size: 18px; } :global(.btn) { margin-top: 14px; min-height: 50px; padding-inline: 26px; font-size: 18px; } }
@@ -39,11 +39,11 @@
     position: absolute;
     inset: 0;
     border-radius: 14px;
-    background: #eec6ce;
+    background: #ecc8bf;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
   }
-  span:nth-child(1) { transform: rotate(10deg) translate(16px, 6px); background: #eaa4b4; }
-  span:nth-child(2) { transform: rotate(4deg) translate(8px, 3px); background: #edb4c0; }
+  span:nth-child(1) { transform: rotate(10deg) translate(16px, 6px); background: #e7a997; }
+  span:nth-child(2) { transform: rotate(4deg) translate(8px, 3px); background: #eab8a9; }
   span:nth-child(3) { display: grid; place-content: center; justify-items: center; gap: 6px; padding: 12px; background: #f5e9ec; color: $deep; transform: rotate(-8deg); small { font-weight: 700; font-size: 13px; text-align: center; } }
 }
 

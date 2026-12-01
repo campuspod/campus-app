@@ -1,4 +1,22 @@
-# Design tokens — "Crimson & Charcoal" (owner decision 2026-12-01, palette option 8)
+# Design tokens — "Brick & Sand" (owner decision 2026-12-01, palette 43)
+
+**2026-12-01 (final): the owner chose palette 43, "Brick & Sand".**
+
+The crimson brand values were converted to brick at the same luminance. Danger reds, semantic greens and the bronze medal stay as they were.
+
+| Use | Light theme | Dark theme |
+|---|---|---|
+| Buttons | `#C2553A`, with white text (4.8:1); hover `#A8452B` | `#E07A5F`, with dark text `#1A0F0B` |
+| Links and accent text | `#9A3412` (7.3:1) | `#EE9A80` |
+| Sand (soft fills and borders) | `#E9D8C0` | `#E9D8C0` |
+| Background | warm cream `#FBF7F1` | warm brown-black `#16100D` |
+| Surfaces | — | `#1F1814` and `#261E19` |
+
+Images:
+- The logo, mark and icons were recoloured to brick from the original orange files. The crimson versions are in `public/brand/original/crimson-2026-12/`.
+- The landing photo is now `hero-students-brick.jpg`.
+
+# (previous) "Crimson & Charcoal" (owner decision 2026-12-01, palette option 8)
 
 **2026-12-01 (later the same day): the owner chose palette 8, "Crimson & Charcoal".**
 

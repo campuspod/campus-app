@@ -97,7 +97,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   place-items: center;
   aspect-ratio: 16 / 10;
   border-radius: $radius;
-  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #efdce0));
+  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #eeded9));
   svg { width: 82%; }
 }
 
@@ -277,7 +277,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   gap: 10px 14px;
   align-items: start;
   padding: 14px;
-  border: 1px solid var(--app-accent-line, #f3d4db);
+  border: 1px solid var(--app-accent-line, #f1d6ce);
   border-radius: $radius;
   background: var(--app-wash, $bg);
 }
@@ -360,7 +360,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 }
 
 .previewTitle { font-size: 21px; color: var(--app-text); }
-.previewArt { display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: $radius; background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #efdce0)); svg { width: 80%; } }
+.previewArt { display: grid; place-items: center; aspect-ratio: 16 / 10; border-radius: $radius; background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #eeded9)); svg { width: 80%; } }
 .previewName { @include display(28px); color: var(--app-text); overflow-wrap: anywhere; }
 .previewSummary { color: var(--app-text); overflow-wrap: anywhere; padding-bottom: 12px; border-bottom: 1px solid var(--app-line); }
 
@@ -382,7 +382,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   gap: 20px;
   padding: 26px 30px;
   border-radius: $radius-lg;
-  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #f0dfe3));
+  background: linear-gradient(135deg, var(--app-accent-soft), var(--app-warm, #efe0dc));
   overflow: hidden;
 }
 
@@ -428,7 +428,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 .about { font-size: 17px; white-space: pre-line; overflow-wrap: anywhere; }
 
 .rolesPanel { @include card; background: var(--app-surface); overflow: hidden; scroll-margin-top: 88px; }
-.rolesHead { padding: 12px 22px; background: var(--app-warm, #f0dfe3); font-size: clamp(22px, 2.2vw, 26px); }
+.rolesHead { padding: 12px 22px; background: var(--app-warm, #efe0dc); font-size: clamp(22px, 2.2vw, 26px); }
 
 .roleCard {
   display: grid;

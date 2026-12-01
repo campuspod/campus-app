@@ -2,27 +2,27 @@
 @use "mixins" as *;
 
 .page {
-  --qh-hero-bg: linear-gradient(112deg, #ffffff 10%, #fff5f7 62%, #f8e7eb 100%);
-  --qh-hero-border: #eed7dc;
-  --qh-glow-core: rgba(220, 108, 132, 0.18);
-  --qh-glow-mid: rgba(230, 151, 168, 0.07);
-  --qh-grid: rgba(227, 26, 69, 0.08);
-  --qh-ring: rgba(227, 26, 69, 0.15);
-  --qh-trophy-hi: #dc6c84;
-  --qh-trophy-lo: #d91842;
-  --qh-trophy-fill: rgba(220, 108, 132, 0.08);
+  --qh-hero-bg: linear-gradient(112deg, #ffffff 10%, #fff5f7 62%, #f7e8e4 100%);
+  --qh-hero-border: #ecd8d3;
+  --qh-glow-core: rgba(215, 115, 88, 0.18);
+  --qh-glow-mid: rgba(227, 156, 136, 0.07);
+  --qh-grid: rgba(210, 64, 24, 0.08);
+  --qh-ring: rgba(210, 64, 24, 0.15);
+  --qh-trophy-hi: #d77358;
+  --qh-trophy-lo: #c93d16;
+  --qh-trophy-fill: rgba(215, 115, 88, 0.08);
 
   --qh-daily-bg: linear-gradient(125deg, #ffffff 30%, #fbf1f4 100%);
-  --qh-daily-border: #eec3cd;
-  --qh-daily-wave: rgba(220, 108, 132, 0.18);
+  --qh-daily-border: #ebc5bb;
+  --qh-daily-wave: rgba(215, 115, 88, 0.18);
 
   --qh-badge-daily-bg: #fbf1f3;
-  --qh-badge-daily-fg: #c7163d;
+  --qh-badge-daily-fg: #b83814;
   --qh-badge-weekly-bg: #f3ecff;
   --qh-badge-weekly-fg: #5b21b6;
 
   --qh-medal-1-bg: linear-gradient(145deg, #fde68a, #f59e0b);
-  --qh-medal-1-fg: #510918;
+  --qh-medal-1-fg: #4a1608;
   --qh-medal-2-bg: linear-gradient(145deg, #f3f4f6, #cbd5e1);
   --qh-medal-2-fg: #1c1917;
   --qh-medal-3-bg: linear-gradient(145deg, #f3dcc6, #d39a69); // bronze (semantic, not brand)
@@ -37,27 +37,27 @@
 }
 
 :global(html[data-theme="dark"]) .page {
-  --qh-hero-bg: linear-gradient(112deg, #131110 8%, #290e14 65%, #450b17 100%);
-  --qh-hero-border: rgba(224, 125, 146, 0.24);
-  --qh-glow-core: rgba(224, 125, 146, 0.28);
-  --qh-glow-mid: rgba(224, 125, 146, 0.09);
-  --qh-grid: rgba(224, 125, 146, 0.11);
-  --qh-ring: rgba(224, 125, 146, 0.18);
-  --qh-trophy-hi: #eebac5;
-  --qh-trophy-lo: #e07d92;
-  --qh-trophy-fill: rgba(224, 125, 146, 0.14);
+  --qh-hero-bg: linear-gradient(112deg, #131110 8%, #24120c 65%, #3e150a 100%);
+  --qh-hero-border: rgba(220, 132, 107, 0.24);
+  --qh-glow-core: rgba(220, 132, 107, 0.28);
+  --qh-glow-mid: rgba(220, 132, 107, 0.09);
+  --qh-grid: rgba(220, 132, 107, 0.11);
+  --qh-ring: rgba(220, 132, 107, 0.18);
+  --qh-trophy-hi: #ecbdb0;
+  --qh-trophy-lo: #dc846b;
+  --qh-trophy-fill: rgba(220, 132, 107, 0.14);
 
-  --qh-daily-bg: linear-gradient(125deg, #151413 28%, #330d15 100%);
-  --qh-daily-border: rgba(224, 125, 146, 0.24);
-  --qh-daily-wave: rgba(224, 125, 146, 0.25);
+  --qh-daily-bg: linear-gradient(125deg, #151413 28%, #2c130b 100%);
+  --qh-daily-border: rgba(220, 132, 107, 0.24);
+  --qh-daily-wave: rgba(220, 132, 107, 0.25);
 
-  --qh-badge-daily-bg: rgba(224, 125, 146, 0.16);
-  --qh-badge-daily-fg: #e697a8;
+  --qh-badge-daily-bg: rgba(220, 132, 107, 0.16);
+  --qh-badge-daily-fg: #e39c88;
   --qh-badge-weekly-bg: rgba(139, 92, 246, 0.18);
   --qh-badge-weekly-fg: #c4b5fd;
 
-  --qh-medal-1-bg: linear-gradient(145deg, #facc15, #dd6d85);
-  --qh-medal-1-fg: #2a050d;
+  --qh-medal-1-bg: linear-gradient(145deg, #facc15, #d87559);
+  --qh-medal-1-fg: #240b04;
   --qh-medal-2-bg: linear-gradient(145deg, #e5e7eb, #9ca3af);
   --qh-medal-2-fg: #111827;
   --qh-medal-3-bg: linear-gradient(145deg, #e8c39f, #b8743c);

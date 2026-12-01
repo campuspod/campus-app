@@ -1,4 +1,4 @@
-// Design tokens (see docs/DESIGN.md — "Crimson & Charcoal", owner decision 2026-12-01 (after "Black, White & Emerald", which replaced
+// Design tokens (see docs/DESIGN.md — "Brick & Sand" (palette 43), owner decision 2026-12-01 (after crimson, after "Black, White & Emerald", which replaced
 // "Charcoal & Orange"). Every former orange was moved to emerald (hue 160°) at the SAME relative
 // luminance, so all contrast ratios are unchanged. Variable names like $orange are kept for now;
 // their values are emerald.
@@ -9,7 +9,7 @@
 // functions (rgba(), mix()), which need a literal colour.
 
 // Surfaces
-$bg-hex: #f6f5f3;            // page canvas — soft, low-glare neutral
+$bg-hex: #fbf7f1;            // page canvas — warm cream (Brick & Sand)
 $bg: var(--t-bg, #{$bg-hex});
 $surface-hex: #ffffff;       // cards
 $surface: var(--t-surface, #{$surface-hex});
@@ -19,20 +19,20 @@ $hover-fill-hex: #f1efec;    // neutral hover for rows, menu and nav items
 $hover-fill: var(--t-hover-fill, #{$hover-fill-hex});
 
 // Brand
-$orange: #be123c;        // brand crimson — button fills (white text 6.3:1) and accents
-$orange-hover: #9f1239;
-$on-orange: #ffffff;     // text on $orange (6.3:1)
-$primary-hex: #be123c;       // crimson — links, active text, icons, focus (5.2:1 on white; white text on it 5.2:1)
+$orange: #c2553a;        // brand brick — button fills (white text 4.8:1) and accents
+$orange-hover: #a8452b;
+$on-orange: #ffffff;     // text on $orange (4.8:1)
+$primary-hex: #9a3412;       // deep brick — links, active text, icons, focus (7.3:1 on white)
 $primary: var(--t-primary, #{$primary-hex});
-$primary-hover-hex: #9f1239;
+$primary-hover-hex: #7c2d12;
 $primary-hover: var(--t-primary-hover, #{$primary-hover-hex});
 $deep: #1c1917;          // charcoal — strong text, selected segments, dark panels
-$brand-tint-hex: #fbf1f3;    // selected states, soft crimson wash
+$brand-tint-hex: #f8ece5;    // selected states, soft brick wash
 $brand-tint: var(--t-brand-tint, #{$brand-tint-hex});
-$accent: #eebac5;        // soft crimson fills (text on it: $deep)
-$accent-soft-hex: #fff1f2;   // chips, notices, soft highlight areas
+$accent: #e9d8c0;        // sand — soft fills (text on it: $deep)
+$accent-soft-hex: #f7efe6;   // chips, notices, soft highlight areas
 $accent-soft: var(--t-accent-soft, #{$accent-soft-hex});
-$accent-line-hex: #f3d4db;   // borders on orange areas
+$accent-line-hex: #e9d8c0;   // sand borders
 $accent-line: var(--t-accent-line, #{$accent-line-hex});
 
 // Text + lines
@@ -54,8 +54,8 @@ $danger: var(--t-danger, #{$danger-hex});
 // Section accents — soft tile background / readable foreground pairs.
 // Each app section has one, so students can recognise where they are at a glance.
 $accents: (
-  "coral": (#faecef, #b72343),
-  "apricot": (#faeef1, #c4163c),
+  "coral": (#faecef, #a83d20),
+  "apricot": (#faeef1, #b63714),
   "amber": (#fbf3da, #835c00),
   "sage": (#e7f3ec, #2c6a47),
   "teal": (#e2f2f0, #1b6460),
@@ -66,7 +66,7 @@ $accents: (
 );
 
 // Dark brand panel (promos, hero bands): charcoal with a warm orange glow, like the landing page.
-$panel-dark: radial-gradient(ellipse 70% 90% at 90% 10%, rgba(224, 125, 146, 0.28), transparent 60%), linear-gradient(160deg, #1c1917 0%, #0f0f10 100%);
+$panel-dark: radial-gradient(ellipse 70% 90% at 90% 10%, rgba(220, 132, 107, 0.28), transparent 60%), linear-gradient(160deg, #1c1917 0%, #0f0f10 100%);
 
 // Shape + depth
 $radius-sm: 10px;
