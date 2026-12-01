@@ -1,65 +1,67 @@
-# Test report (2026-12-01)
+# Test report (2026-12-01, after the emerald colour change and MVP Kit F23–F30)
 
-**Excel workbook:** [`Campus-Pod-Test-Report.xlsx`](Campus-Pod-Test-Report.xlsx). It's generated from the real result files by `npm run test:report`.
+**Excel workbook:** [`Campus-Pod-Test-Report.xlsx`](Campus-Pod-Test-Report.xlsx). It is generated from the real result files by `npm run test:report`.
 
-| Sheet | Contents |
+| Sheet | What's in it |
 |---|---|
-| Summary | Counts by layer, browser and area, as formulas |
-| Test Cases | One row per executed test, 638 in total |
-| Bugs | Defects found in this pass |
+| Summary | Counts by layer, browser and area (formulas) |
+| Test Cases | 817 rows |
+| Bugs | Bugs found and their status |
 | Test Corrections | Places where the test was wrong, not the app |
-| Blocked & Not Covered | What couldn't be tested, and why |
+| Blocked & Not Covered | What couldn't be tested |
 | Environment | Where and how the run happened |
+| **Theme Audit** | One row per page: does dark work, does light work, is there a theme switch, which light blocks remain |
 
-## Final run (all numbers from executed tests)
+## Final run
 
 | Layer | Executed | Passed | Failed |
 |---|---|---|---|
-| Unit/integration, Vitest (26 files) | 207 | 207 | 0 |
-| E2E Chromium (every suite + setup) | 291 | 289 | 2 |
-| E2E Firefox (@smoke) | 35 | 35 | 0 |
-| E2E Mobile Chrome, Pixel 7 emulated (@smoke) | 35 | 35 | 0 |
-| E2E WebKit / Safari engine, over the local HTTPS proxy (@smoke) | 35 | 35 | 0 |
-| E2E Mobile Safari, iPhone 14 emulated, HTTPS (@smoke) | 35 | 35 | 0 |
-| **Total** | **638** | **636** | **2** |
+| Unit/integration (Vitest, 34 files) | 282 | 282 | 0 |
+| Chromium: every suite, including the new MVP Kit flows and the 55-page theme audit | 375 | 344 | 31 |
+| Firefox (@smoke) | 47 | 47 | 0 |
+| Mobile Chrome (@smoke) | 47 | 47 | 0 |
+| WebKit / Safari engine, HTTPS (@smoke) | 47 | 47 | 0 |
+| Mobile Safari, HTTPS (@smoke) | 47 | 47 | 0 |
+| **Total** | **817** | **786** | **31** |
 
-Nothing was skipped. Each browser ran against its own fresh isolated database. Mobile results are emulation, not physical devices.
+**All functional, security and accessibility tests pass.** The 31 failures are all theme-audit findings: pages that have no dark theme at all.
 
-## Bugs
-12 found, 11 fixed, 1 open:
+## Bugs fixed today
+- **Composer language dropdown (owner report):** white field and white option list in dark theme.
+- **Every dropdown (owner report):** the native arrow sat flush against the edge. It's now one inset chevron that follows the theme.
+- **Email-code boxes on `/register` and `/forgot-password`:** they stayed white in dark theme. This was the same global `:read-only` rule, which now uses `:where()`.
+- **`/register` heading accent contrast:** 2.99:1, now 4.6:1.
+- **"Eligible" badge contrast:** 4.28:1 in light and 3.09:1 in dark. Both now pass.
+- **`/settings/data`:** the light/dark switch was missing.
 
-| Bug | Severity | Fix |
-|---|---|---|
-| UI-01 | Medium | Landing header overflowed at 320 px |
-| UI-02 | Medium | Public footer overflowed at 320 px |
-| UI-03 | Medium | `/teams` page overflowed at 320 px |
-| A11Y-01 | Medium | Account-menu accessible name didn't match its visible text |
-| A11Y-02 | Low | Team faces: aria-label on a plain div |
-| A11Y-03 | Medium | Dark avatar contrast on light pages |
-| A11Y-04 | Low | Landing and login accent contrast |
-| A11Y-05 | Low | Register kicker and label contrast |
-| RANK-01 | High | The running month's standings could be frozen, which then blocked the real month-end publish |
-| API-01 | Low | DSA 503 didn't name the judge service |
-| SEC-09 | Medium | Guard order on admin and member APIs (fixed earlier the same day) |
-
-**Open: BUG-E2E-A11Y-06.** White text on the brand orange `#fd7300` (landing "Get Started" / "Practice" CTAs and the active carousel dot) has 2.75:1 contrast, and WCAG needs 4.5:1. This is the only cause of the 2 failing tests (axe on `/`, light and dark). It needs an owner decision:
-- (a) dark text `#1c1917` on the same orange, 6.35:1; or
-- (b) a darker orange behind the white text.
+## Where dark theme is missing (open)
+- **Student pages:**
+  - `/connections`
+  - `/notifications`
+  - `/profile/setup`
+  - `/teams/new`
+  - `/learning/sprint/deliverable`
+  - Detail pages weren't audited.
+- **Role dashboards:** all `/admin/*` pages, `/college/*`, `/organizer/*` and `/judge`.
+- **Public:** `/explore`, which has its own fixed light design.
 
 ## Not testable here
-- **Email-code registration and password reset:** needs SMTP.
-- **Image upload:** Cloudinary is off in E2E. The live round trip was verified separately in F18.
-- **Ranked DSA verdicts:** needs the judge.
-- **Not built in the app:** student ID verification, recruiter flows, reward claims, suspension and account deletion.
-- **Not yet run:**
-  - visual-regression baselines (they need owner review)
+- **Email codes:** needs SMTP.
+- **Cloudinary upload:** turned off during E2E.
+- **Judge verdicts:** needs the judge.
+- **AI hints and feedback:** no AI provider is configured.
+- **Not built:**
+  - ID verification
+  - recruiter accounts
+  - automatic full account erasure
+- **Not run:**
+  - visual baselines (they need owner review)
   - Lighthouse
 - **Physical devices:** not available.
 
 ## Re-run
 ```powershell
 npm run e2e:build
-npx vitest run --no-file-parallelism --reporter=default --reporter=json --outputFile.json=test-reports/vitest-results.json
 npm run e2e:all
 npm run test:report
 ```
