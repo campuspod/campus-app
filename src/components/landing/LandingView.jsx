@@ -45,7 +45,7 @@ const FOOTER_LINKS = [
   { href: "/community", label: "Community" },
   { href: "/terms", label: "Terms" },
   { href: "/privacy", label: "Privacy" },
-  { href: "/#why", label: "About" },
+  { href: "/about", label: "About" },
 ];
 
 function Arrow({ size = 18 }) {

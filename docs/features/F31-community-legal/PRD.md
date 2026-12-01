@@ -42,6 +42,19 @@
    - **Retention, security and your rights:** self-serve export and deletion at **Settings › Your data**, plus account-deletion requests. These follow India's DPDP Act. The page also covers children, changes and contact.
    - **Contact:** the address comes from the `CONTACT_EMAIL` environment variable. If it isn't set, the page tells signed-in users to use **Settings › Your data**. It never shows a made-up address.
 
+4. **`/about`** is a page of its own; the owner asked on 2026-12-01 for About to be separate.
+   - **Problem:** why Campus Pod exists.
+   - **What it does:** the community, hackathons and events, adaptive learning, and placement preparation.
+   - **Principles:**
+     - real data only
+     - verified colleges and sources
+     - learning signals rather than labels
+     - your data stays yours
+   - **For colleges.**
+   - **Call to action.**
+
+   Founder names aren't shown; publishing them is the owner's choice.
+
 ## Navigation
 - The header's **Community** link goes to `/community`, and that page gets a theme switch.
 - The public and landing footers link to Community, Terms and Privacy.
