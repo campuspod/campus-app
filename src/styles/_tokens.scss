@@ -1,0 +1,64 @@
+// Design tokens (see docs/DESIGN.md — "Black, White & Emerald", owner decision 2026-12-01; replaces
+// "Charcoal & Orange"). Every former orange was moved to emerald (hue 160°) at the SAME relative
+// luminance, so all contrast ratios are unchanged. Variable names like $orange are kept for now;
+// their values are emerald.
+
+// Surfaces
+$bg: #f6f5f3;            // page canvas — soft, low-glare neutral
+$surface: #ffffff;       // cards
+$surface-2: #f9f8f6;     // quiet panels inside cards, table heads
+$hover-fill: #f1efec;    // neutral hover for rows, menu and nav items
+
+// Brand
+$orange: #29ae82;        // brand emerald — fills (with dark text) and icons on dark
+$orange-hover: #2cbe8d;
+$on-orange: #02130e;     // text on $orange (7.6:1); white on it is only 2.8:1 — never white
+$primary: #0e7d58;       // deep emerald — links, active text, icons, focus (5.2:1 on white; white text on it 5.2:1)
+$primary-hover: #0c6346;
+$deep: #1c1917;          // charcoal — strong text, selected segments, dark panels
+$brand-tint: #e5f7f1;    // selected states, soft emerald wash
+$accent: #68dbb5;        // soft emerald fills (text on it: $deep)
+$accent-soft: #eefaf6;   // chips, notices, soft highlight areas
+$accent-line: #aee8d4;   // borders on orange areas
+
+// Text + lines
+$ink: #1c1917;
+$muted: #57534e;         // 7.2:1 on $bg
+$line: #e7e5e2;
+$line-strong: #d6d3cf;
+
+// Status
+$success: #2f7a4b;
+$danger: #b3261e;
+
+// Section accents — soft tile background / readable foreground pairs.
+// Each app section has one, so students can recognise where they are at a glance.
+$accents: (
+  "coral": (#dcf5ed, #156d4f),
+  "apricot": (#e2f6f0, #0d7251),
+  "amber": (#fbf3da, #835c00),
+  "sage": (#e7f3ec, #2c6a47),
+  "teal": (#e2f2f0, #1b6460),
+  "sky": (#e5eefa, #2b5a92),
+  "indigo": (#ecebfa, #4744a0),
+  "lilac": (#f2eaf8, #6c3d96),
+  "slate": (#eef0f3, #475467),
+);
+
+// Dark brand panel (promos, hero bands): charcoal with a warm orange glow, like the landing page.
+$panel-dark: radial-gradient(ellipse 70% 90% at 90% 10%, rgba(41, 174, 130, 0.28), transparent 60%), linear-gradient(160deg, #1c1917 0%, #0f0f10 100%);
+
+// Shape + depth
+$radius-sm: 10px;
+$radius: 14px;
+$radius-lg: 20px;
+
+$shadow-xs: 0 1px 2px rgba(31, 27, 29, 0.05);
+$shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.04), 0 2px 10px rgba(28, 25, 23, 0.04);
+$shadow-md: 0 2px 6px rgba(31, 27, 29, 0.05), 0 12px 28px rgba(31, 27, 29, 0.07);
+$shadow-lg: 0 24px 56px rgba(31, 27, 29, 0.16);
+
+// Layout
+$container: 1200px;
+$bp-sm: 600px;
+$bp-md: 900px;

@@ -1,0 +1,2252 @@
+[
+ {
+  "key": "two-sum",
+  "title": "Two Sum",
+  "difficulty": "easy",
+  "reportedBy": 114,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "HCL",
+   "Infosys",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/two-sum/"
+ },
+ {
+  "key": "lru-cache",
+  "title": "LRU Cache",
+  "difficulty": "medium",
+  "reportedBy": 103,
+  "companies": [
+   "Apple",
+   "TikTok",
+   "Amazon",
+   "Microsoft",
+   "Nutanix",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/lru-cache/"
+ },
+ {
+  "key": "merge-intervals",
+  "title": "Merge Intervals",
+  "difficulty": "medium",
+  "reportedBy": 100,
+  "companies": [
+   "eBay",
+   "Apple",
+   "Amazon",
+   "General Motors",
+   "Google",
+   "Tesla"
+  ],
+  "source": "https://leetcode.com/problems/merge-intervals/"
+ },
+ {
+  "key": "longest-substring-without-repeating-characters",
+  "title": "Longest Substring Without Repeating Characters",
+  "difficulty": "medium",
+  "reportedBy": 96,
+  "companies": [
+   "Ola Cabs",
+   "Oracle",
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Apple"
+  ],
+  "source": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+ },
+ {
+  "key": "valid-parentheses",
+  "title": "Valid Parentheses",
+  "difficulty": "easy",
+  "reportedBy": 90,
+  "companies": [
+   "BlackRock",
+   "Bloomberg",
+   "LinkedIn",
+   "Meta",
+   "Amazon",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/valid-parentheses/"
+ },
+ {
+  "key": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock",
+  "difficulty": "easy",
+  "reportedBy": 82,
+  "companies": [
+   "HCL",
+   "Meta",
+   "Amazon",
+   "Bloomberg",
+   "Apple",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+ },
+ {
+  "key": "number-of-islands",
+  "title": "Number of Islands",
+  "difficulty": "medium",
+  "reportedBy": 82,
+  "companies": [
+   "Amazon",
+   "Oracle",
+   "Ola Cabs",
+   "Google",
+   "Anduril",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/number-of-islands/"
+ },
+ {
+  "key": "group-anagrams",
+  "title": "Group Anagrams",
+  "difficulty": "medium",
+  "reportedBy": 76,
+  "companies": [
+   "Amazon",
+   "Ola Cabs",
+   "Microsoft",
+   "Google",
+   "EPAM Systems",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/group-anagrams/"
+ },
+ {
+  "key": "trapping-rain-water",
+  "title": "Trapping Rain Water",
+  "difficulty": "hard",
+  "reportedBy": 71,
+  "companies": [
+   "Goldman Sachs",
+   "Ola Cabs",
+   "Amazon",
+   "Microsoft",
+   "Media.net",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/trapping-rain-water/"
+ },
+ {
+  "key": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "difficulty": "medium",
+  "reportedBy": 66,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "IBM",
+   "Google",
+   "Ola Cabs",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/longest-palindromic-substring/"
+ },
+ {
+  "key": "maximum-subarray",
+  "title": "Maximum Subarray",
+  "difficulty": "medium",
+  "reportedBy": 56,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Upstart",
+   "LinkedIn",
+   "Infosys",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/maximum-subarray/"
+ },
+ {
+  "key": "longest-common-prefix",
+  "title": "Longest Common Prefix",
+  "difficulty": "easy",
+  "reportedBy": 52,
+  "companies": [
+   "CME Group",
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "Bloomberg",
+   "Apple"
+  ],
+  "source": "https://leetcode.com/problems/longest-common-prefix/"
+ },
+ {
+  "key": "3sum",
+  "title": "3Sum",
+  "difficulty": "medium",
+  "reportedBy": 49,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Ola Cabs",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/3sum/"
+ },
+ {
+  "key": "top-k-frequent-elements",
+  "title": "Top K Frequent Elements",
+  "difficulty": "medium",
+  "reportedBy": 49,
+  "companies": [
+   "Walmart Labs",
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Meta",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/top-k-frequent-elements/"
+ },
+ {
+  "key": "container-with-most-water",
+  "title": "Container With Most Water",
+  "difficulty": "medium",
+  "reportedBy": 48,
+  "companies": [
+   "Flipkart",
+   "TCS",
+   "Amazon",
+   "Google",
+   "Ola Cabs",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/container-with-most-water/"
+ },
+ {
+  "key": "sliding-window-maximum",
+  "title": "Sliding Window Maximum",
+  "difficulty": "hard",
+  "reportedBy": 48,
+  "companies": [
+   "Google",
+   "Bloomberg",
+   "Nutanix",
+   "Verily",
+   "DE Shaw",
+   "Juspay"
+  ],
+  "source": "https://leetcode.com/problems/sliding-window-maximum/"
+ },
+ {
+  "key": "rotting-oranges",
+  "title": "Rotting Oranges",
+  "difficulty": "medium",
+  "reportedBy": 47,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Roblox",
+   "OpenAI",
+   "Anduril",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/rotting-oranges/"
+ },
+ {
+  "key": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists",
+  "difficulty": "hard",
+  "reportedBy": 46,
+  "companies": [
+   "Amazon",
+   "Nvidia",
+   "Oracle",
+   "Bloomberg",
+   "Google",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/merge-k-sorted-lists/"
+ },
+ {
+  "key": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array",
+  "difficulty": "medium",
+  "reportedBy": 45,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Oracle",
+   "Bloomberg",
+   "TCS",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+ },
+ {
+  "key": "course-schedule",
+  "title": "Course Schedule",
+  "difficulty": "medium",
+  "reportedBy": 43,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Meta",
+   "Salesforce",
+   "Microsoft",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/course-schedule/"
+ },
+ {
+  "key": "spiral-matrix",
+  "title": "Spiral Matrix",
+  "difficulty": "medium",
+  "reportedBy": 42,
+  "companies": [
+   "Amazon",
+   "Meta",
+   "Epic Systems",
+   "TikTok",
+   "Microsoft",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/spiral-matrix/"
+ },
+ {
+  "key": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays",
+  "difficulty": "hard",
+  "reportedBy": 41,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Rippling",
+   "Goldman Sachs"
+  ],
+  "source": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+ },
+ {
+  "key": "decode-string",
+  "title": "Decode String",
+  "difficulty": "medium",
+  "reportedBy": 41,
+  "companies": [
+   "Ola Cabs",
+   "Oracle",
+   "Nvidia",
+   "Google",
+   "Compass",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/decode-string/"
+ },
+ {
+  "key": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream",
+  "difficulty": "hard",
+  "reportedBy": 41,
+  "companies": [
+   "Amazon",
+   "IXL",
+   "Adobe",
+   "Spotify",
+   "Intuit",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/find-median-from-data-stream/"
+ },
+ {
+  "key": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K",
+  "difficulty": "medium",
+  "reportedBy": 40,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Meta",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/subarray-sum-equals-k/"
+ },
+ {
+  "key": "koko-eating-bananas",
+  "title": "Koko Eating Bananas",
+  "difficulty": "medium",
+  "reportedBy": 40,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Infosys",
+   "Microsoft",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/koko-eating-bananas/"
+ },
+ {
+  "key": "meeting-rooms-ii",
+  "title": "Meeting Rooms II",
+  "difficulty": "medium",
+  "reportedBy": 40,
+  "companies": [
+   "Google",
+   "Snap",
+   "TikTok",
+   "Oracle",
+   "Amazon",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/meeting-rooms-ii/"
+ },
+ {
+  "key": "valid-palindrome",
+  "title": "Valid Palindrome",
+  "difficulty": "easy",
+  "reportedBy": 39,
+  "companies": [
+   "Meta",
+   "TCS",
+   "Microsoft",
+   "Amazon",
+   "Google",
+   "Apple"
+  ],
+  "source": "https://leetcode.com/problems/valid-palindrome/"
+ },
+ {
+  "key": "string-compression",
+  "title": "String Compression",
+  "difficulty": "medium",
+  "reportedBy": 38,
+  "companies": [
+   "Salesforce",
+   "Yandex",
+   "Apple",
+   "Bloomberg",
+   "Amazon",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/string-compression/"
+ },
+ {
+  "key": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence",
+  "difficulty": "medium",
+  "reportedBy": 38,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Microsoft",
+   "TCS",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/longest-consecutive-sequence/"
+ },
+ {
+  "key": "move-zeroes",
+  "title": "Move Zeroes",
+  "difficulty": "easy",
+  "reportedBy": 37,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Google",
+   "EPAM Systems",
+   "Cognizant",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/move-zeroes/"
+ },
+ {
+  "key": "kth-largest-element-in-an-array",
+  "title": "Kth Largest Element in an Array",
+  "difficulty": "medium",
+  "reportedBy": 37,
+  "companies": [
+   "Bloomberg",
+   "Meta",
+   "Amazon",
+   "Microsoft",
+   "LinkedIn",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+ },
+ {
+  "key": "sort-colors",
+  "title": "Sort Colors",
+  "difficulty": "medium",
+  "reportedBy": 37,
+  "companies": [
+   "Microsoft",
+   "Agoda",
+   "Amazon",
+   "Bloomberg",
+   "Meta",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/sort-colors/"
+ },
+ {
+  "key": "min-stack",
+  "title": "Min Stack",
+  "difficulty": "medium",
+  "reportedBy": 36,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Microsoft",
+   "Bloomberg",
+   "UiPath",
+   "Snowflake"
+  ],
+  "source": "https://leetcode.com/problems/min-stack/"
+ },
+ {
+  "key": "house-robber",
+  "title": "House Robber",
+  "difficulty": "medium",
+  "reportedBy": 36,
+  "companies": [
+   "Amazon",
+   "Ola Cabs",
+   "Google",
+   "Infosys",
+   "Bloomberg",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/house-robber/"
+ },
+ {
+  "key": "course-schedule-ii",
+  "title": "Course Schedule II",
+  "difficulty": "medium",
+  "reportedBy": 36,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Anduril",
+   "Apple",
+   "Citadel",
+   "Salesforce"
+  ],
+  "source": "https://leetcode.com/problems/course-schedule-ii/"
+ },
+ {
+  "key": "asteroid-collision",
+  "title": "Asteroid Collision",
+  "difficulty": "medium",
+  "reportedBy": 35,
+  "companies": [
+   "Amazon",
+   "DE Shaw",
+   "Salesforce",
+   "Infosys",
+   "Meta",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/asteroid-collision/"
+ },
+ {
+  "key": "coin-change",
+  "title": "Coin Change",
+  "difficulty": "medium",
+  "reportedBy": 35,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Meta",
+   "Google",
+   "Grab",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/coin-change/"
+ },
+ {
+  "key": "generate-parentheses",
+  "title": "Generate Parentheses",
+  "difficulty": "medium",
+  "reportedBy": 35,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Microsoft",
+   "Meta",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/generate-parentheses/"
+ },
+ {
+  "key": "word-ladder",
+  "title": "Word Ladder",
+  "difficulty": "hard",
+  "reportedBy": 35,
+  "companies": [
+   "Ola Cabs",
+   "Amazon",
+   "Apple",
+   "Google",
+   "Meta",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/word-ladder/"
+ },
+ {
+  "key": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "difficulty": "easy",
+  "reportedBy": 34,
+  "companies": [
+   "Microsoft",
+   "Ola Cabs",
+   "Google",
+   "Bloomberg",
+   "Infosys",
+   "Amazon"
+  ],
+  "source": "https://leetcode.com/problems/climbing-stairs/"
+ },
+ {
+  "key": "valid-anagram",
+  "title": "Valid Anagram",
+  "difficulty": "easy",
+  "reportedBy": 34,
+  "companies": [
+   "Amazon",
+   "Google",
+   "TCS",
+   "Bloomberg",
+   "IBM",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/valid-anagram/"
+ },
+ {
+  "key": "merge-sorted-array",
+  "title": "Merge Sorted Array",
+  "difficulty": "easy",
+  "reportedBy": 34,
+  "companies": [
+   "Meta",
+   "Bloomberg",
+   "Google",
+   "TCS",
+   "Microsoft",
+   "Amazon"
+  ],
+  "source": "https://leetcode.com/problems/merge-sorted-array/"
+ },
+ {
+  "key": "roman-to-integer",
+  "title": "Roman to Integer",
+  "difficulty": "easy",
+  "reportedBy": 34,
+  "companies": [
+   "Google",
+   "TCS",
+   "Bloomberg",
+   "Microsoft",
+   "Meta",
+   "Amazon"
+  ],
+  "source": "https://leetcode.com/problems/roman-to-integer/"
+ },
+ {
+  "key": "add-two-numbers",
+  "title": "Add Two Numbers",
+  "difficulty": "medium",
+  "reportedBy": 34,
+  "companies": [
+   "Ola Cabs",
+   "Amazon",
+   "Google",
+   "Meta",
+   "Bloomberg",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/add-two-numbers/"
+ },
+ {
+  "key": "text-justification",
+  "title": "Text Justification",
+  "difficulty": "hard",
+  "reportedBy": 34,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Airbnb",
+   "Capital One",
+   "Robinhood",
+   "Hive"
+  ],
+  "source": "https://leetcode.com/problems/text-justification/"
+ },
+ {
+  "key": "reverse-linked-list",
+  "title": "Reverse Linked List",
+  "difficulty": "easy",
+  "reportedBy": 33,
+  "companies": [
+   "Google",
+   "Apple",
+   "Microsoft",
+   "Amazon",
+   "TCS",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/reverse-linked-list/"
+ },
+ {
+  "key": "letter-combinations-of-a-phone-number",
+  "title": "Letter Combinations of a Phone Number",
+  "difficulty": "medium",
+  "reportedBy": 32,
+  "companies": [
+   "LinkedIn",
+   "Google",
+   "Amazon",
+   "Microsoft",
+   "Bloomberg",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+ },
+ {
+  "key": "rotate-image",
+  "title": "Rotate Image",
+  "difficulty": "medium",
+  "reportedBy": 32,
+  "companies": [
+   "Bloomberg",
+   "Amazon",
+   "Google",
+   "Meta",
+   "Microsoft",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/rotate-image/"
+ },
+ {
+  "key": "word-search",
+  "title": "Word Search",
+  "difficulty": "medium",
+  "reportedBy": 32,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Faire",
+   "Uber",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/word-search/"
+ },
+ {
+  "key": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists",
+  "difficulty": "easy",
+  "reportedBy": 32,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Meta",
+   "Bloomberg",
+   "Google",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/merge-two-sorted-lists/"
+ },
+ {
+  "key": "minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "difficulty": "hard",
+  "reportedBy": 32,
+  "companies": [
+   "Lyft",
+   "Meta",
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/minimum-window-substring/"
+ },
+ {
+  "key": "time-based-key-value-store",
+  "title": "Time Based Key-Value Store",
+  "difficulty": "medium",
+  "reportedBy": 32,
+  "companies": [
+   "Google",
+   "Compass",
+   "Lyft",
+   "Citadel",
+   "Apple",
+   "Amazon"
+  ],
+  "source": "https://leetcode.com/problems/time-based-key-value-store/"
+ },
+ {
+  "key": "jump-game",
+  "title": "Jump Game",
+  "difficulty": "medium",
+  "reportedBy": 31,
+  "companies": [
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Amazon",
+   "Bloomberg",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/jump-game/"
+ },
+ {
+  "key": "first-missing-positive",
+  "title": "First Missing Positive",
+  "difficulty": "hard",
+  "reportedBy": 31,
+  "companies": [
+   "Ola Cabs",
+   "TCS",
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/first-missing-positive/"
+ },
+ {
+  "key": "palindrome-number",
+  "title": "Palindrome Number",
+  "difficulty": "easy",
+  "reportedBy": 30,
+  "companies": [
+   "Google",
+   "Bloomberg",
+   "Amazon",
+   "Meta",
+   "TCS",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/palindrome-number/"
+ },
+ {
+  "key": "next-permutation",
+  "title": "Next Permutation",
+  "difficulty": "medium",
+  "reportedBy": 30,
+  "companies": [
+   "Meta",
+   "Bloomberg",
+   "Microsoft",
+   "Amazon",
+   "Google",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/next-permutation/"
+ },
+ {
+  "key": "find-first-and-last-position-of-element-in-sorted-array",
+  "title": "Find First and Last Position of Element in Sorted Array",
+  "difficulty": "medium",
+  "reportedBy": 30,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Meta",
+   "Bloomberg",
+   "Microsoft",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+ },
+ {
+  "key": "product-of-array-except-self",
+  "title": "Product of Array Except Self",
+  "difficulty": "medium",
+  "reportedBy": 30,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Bloomberg",
+   "Meta",
+   "Google",
+   "Asana"
+  ],
+  "source": "https://leetcode.com/problems/product-of-array-except-self/"
+ },
+ {
+  "key": "find-peak-element",
+  "title": "Find Peak Element",
+  "difficulty": "medium",
+  "reportedBy": 29,
+  "companies": [
+   "Google",
+   "Adobe",
+   "Meta",
+   "Bloomberg",
+   "Amazon",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/find-peak-element/"
+ },
+ {
+  "key": "integer-to-roman",
+  "title": "Integer to Roman",
+  "difficulty": "medium",
+  "reportedBy": 29,
+  "companies": [
+   "Amazon",
+   "IBM",
+   "TCS",
+   "Google",
+   "Meta",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/integer-to-roman/"
+ },
+ {
+  "key": "lfu-cache",
+  "title": "LFU Cache",
+  "difficulty": "hard",
+  "reportedBy": 29,
+  "companies": [
+   "Amazon",
+   "Salesforce",
+   "BNY Mellon",
+   "Arista Networks",
+   "Google",
+   "Goldman Sachs"
+  ],
+  "source": "https://leetcode.com/problems/lfu-cache/"
+ },
+ {
+  "key": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram",
+  "difficulty": "hard",
+  "reportedBy": 28,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Microsoft",
+   "TCS",
+   "Accenture"
+  ],
+  "source": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+ },
+ {
+  "key": "jump-game-ii",
+  "title": "Jump Game II",
+  "difficulty": "medium",
+  "reportedBy": 28,
+  "companies": [
+   "Meesho",
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "Flipkart",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/jump-game-ii/"
+ },
+ {
+  "key": "gas-station",
+  "title": "Gas Station",
+  "difficulty": "medium",
+  "reportedBy": 27,
+  "companies": [
+   "Infosys",
+   "Bloomberg",
+   "Amazon",
+   "Google",
+   "Sprinklr",
+   "Adobe"
+  ],
+  "source": "https://leetcode.com/problems/gas-station/"
+ },
+ {
+  "key": "best-time-to-buy-and-sell-stock-ii",
+  "title": "Best Time to Buy and Sell Stock II",
+  "difficulty": "medium",
+  "reportedBy": 26,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Infosys",
+   "Bloomberg",
+   "Meta",
+   "Apple"
+  ],
+  "source": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+ },
+ {
+  "key": "basic-calculator-ii",
+  "title": "Basic Calculator II",
+  "difficulty": "medium",
+  "reportedBy": 26,
+  "companies": [
+   "Amazon",
+   "TikTok",
+   "Bloomberg",
+   "Microsoft",
+   "Google",
+   "Snap"
+  ],
+  "source": "https://leetcode.com/problems/basic-calculator-ii/"
+ },
+ {
+  "key": "combination-sum",
+  "title": "Combination Sum",
+  "difficulty": "medium",
+  "reportedBy": 26,
+  "companies": [
+   "Google",
+   "Bloomberg",
+   "Amazon",
+   "Meta",
+   "Microsoft",
+   "HPE"
+  ],
+  "source": "https://leetcode.com/problems/combination-sum/"
+ },
+ {
+  "key": "word-break",
+  "title": "Word Break",
+  "difficulty": "medium",
+  "reportedBy": 26,
+  "companies": [
+   "Amazon",
+   "Grammarly",
+   "Microsoft",
+   "Google",
+   "Walmart Labs",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/word-break/"
+ },
+ {
+  "key": "rotate-array",
+  "title": "Rotate Array",
+  "difficulty": "medium",
+  "reportedBy": 25,
+  "companies": [
+   "Google",
+   "Apple",
+   "Bloomberg",
+   "Microsoft",
+   "Amazon",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/rotate-array/"
+ },
+ {
+  "key": "happy-number",
+  "title": "Happy Number",
+  "difficulty": "easy",
+  "reportedBy": 25,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Bloomberg",
+   "Meta",
+   "Snowflake",
+   "Audible"
+  ],
+  "source": "https://leetcode.com/problems/happy-number/"
+ },
+ {
+  "key": "reverse-words-in-a-string",
+  "title": "Reverse Words in a String",
+  "difficulty": "medium",
+  "reportedBy": 25,
+  "companies": [
+   "Infosys",
+   "Amazon",
+   "Google",
+   "Meta",
+   "Deutsche Bank",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/reverse-words-in-a-string/"
+ },
+ {
+  "key": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence",
+  "difficulty": "medium",
+  "reportedBy": 25,
+  "companies": [
+   "Microsoft",
+   "Infosys",
+   "Google",
+   "Amazon",
+   "Meta",
+   "PayPal"
+  ],
+  "source": "https://leetcode.com/problems/longest-increasing-subsequence/"
+ },
+ {
+  "key": "longest-valid-parentheses",
+  "title": "Longest Valid Parentheses",
+  "difficulty": "hard",
+  "reportedBy": 25,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Meta",
+   "Bloomberg",
+   "Google",
+   "Visa"
+  ],
+  "source": "https://leetcode.com/problems/longest-valid-parentheses/"
+ },
+ {
+  "key": "binary-tree-maximum-path-sum",
+  "title": "Binary Tree Maximum Path Sum",
+  "difficulty": "hard",
+  "reportedBy": 25,
+  "companies": [
+   "Ola Cabs",
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Goldman Sachs",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+ },
+ {
+  "key": "daily-temperatures",
+  "title": "Daily Temperatures",
+  "difficulty": "medium",
+  "reportedBy": 25,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Bloomberg",
+   "Meta",
+   "Anduril",
+   "Chime"
+  ],
+  "source": "https://leetcode.com/problems/daily-temperatures/"
+ },
+ {
+  "key": "maximal-square",
+  "title": "Maximal Square",
+  "difficulty": "medium",
+  "reportedBy": 25,
+  "companies": [
+   "Google",
+   "eBay",
+   "Amazon",
+   "GSA Capital",
+   "Wise",
+   "PayPal"
+  ],
+  "source": "https://leetcode.com/problems/maximal-square/"
+ },
+ {
+  "key": "regular-expression-matching",
+  "title": "Regular Expression Matching",
+  "difficulty": "hard",
+  "reportedBy": 24,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Meta",
+   "Microsoft",
+   "Netskope"
+  ],
+  "source": "https://leetcode.com/problems/regular-expression-matching/"
+ },
+ {
+  "key": "palindromic-substrings",
+  "title": "Palindromic Substrings",
+  "difficulty": "medium",
+  "reportedBy": 24,
+  "companies": [
+   "IBM",
+   "Goldman Sachs",
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Netskope"
+  ],
+  "source": "https://leetcode.com/problems/palindromic-substrings/"
+ },
+ {
+  "key": "permutations",
+  "title": "Permutations",
+  "difficulty": "medium",
+  "reportedBy": 24,
+  "companies": [
+   "Amazon",
+   "Microsoft",
+   "Bloomberg",
+   "Google",
+   "Workday",
+   "Infosys"
+  ],
+  "source": "https://leetcode.com/problems/permutations/"
+ },
+ {
+  "key": "reverse-nodes-in-k-group",
+  "title": "Reverse Nodes in k-Group",
+  "difficulty": "hard",
+  "reportedBy": 24,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Qualcomm",
+   "TikTok"
+  ],
+  "source": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+ },
+ {
+  "key": "remove-duplicates-from-sorted-array",
+  "title": "Remove Duplicates from Sorted Array",
+  "difficulty": "easy",
+  "reportedBy": 23,
+  "companies": [
+   "Microsoft",
+   "Meta",
+   "Google",
+   "Amazon",
+   "Bloomberg",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+ },
+ {
+  "key": "maximum-profit-in-job-scheduling",
+  "title": "Maximum Profit in Job Scheduling",
+  "difficulty": "hard",
+  "reportedBy": 23,
+  "companies": [
+   "Google",
+   "Airbnb",
+   "Meta",
+   "Amazon",
+   "Bloomberg",
+   "Verkada"
+  ],
+  "source": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/"
+ },
+ {
+  "key": "task-scheduler",
+  "title": "Task Scheduler",
+  "difficulty": "medium",
+  "reportedBy": 23,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Meta",
+   "Apple",
+   "Microsoft",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/task-scheduler/"
+ },
+ {
+  "key": "valid-sudoku",
+  "title": "Valid Sudoku",
+  "difficulty": "medium",
+  "reportedBy": 23,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Meta",
+   "Apple",
+   "Bloomberg",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/valid-sudoku/"
+ },
+ {
+  "key": "linked-list-cycle",
+  "title": "Linked List Cycle",
+  "difficulty": "easy",
+  "reportedBy": 23,
+  "companies": [
+   "Amazon",
+   "Infosys",
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Nvidia"
+  ],
+  "source": "https://leetcode.com/problems/linked-list-cycle/"
+ },
+ {
+  "key": "maximum-product-subarray",
+  "title": "Maximum Product Subarray",
+  "difficulty": "medium",
+  "reportedBy": 22,
+  "companies": [
+   "Amazon",
+   "LinkedIn",
+   "Google",
+   "Infosys",
+   "TCS",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/maximum-product-subarray/"
+ },
+ {
+  "key": "reconstruct-itinerary",
+  "title": "Reconstruct Itinerary",
+  "difficulty": "hard",
+  "reportedBy": 22,
+  "companies": [
+   "Pinterest",
+   "PhonePe",
+   "Google",
+   "Netflix",
+   "Compass",
+   "Booking.com"
+  ],
+  "source": "https://leetcode.com/problems/reconstruct-itinerary/"
+ },
+ {
+  "key": "basic-calculator",
+  "title": "Basic Calculator",
+  "difficulty": "hard",
+  "reportedBy": 22,
+  "companies": [
+   "Google",
+   "Microsoft",
+   "Amazon",
+   "Meta",
+   "Bloomberg",
+   "Rokt"
+  ],
+  "source": "https://leetcode.com/problems/basic-calculator/"
+ },
+ {
+  "key": "design-hit-counter",
+  "title": "Design Hit Counter",
+  "difficulty": "medium",
+  "reportedBy": 22,
+  "companies": [
+   "Databricks",
+   "Microsoft",
+   "Apple",
+   "Roblox",
+   "Bloomberg",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/design-hit-counter/"
+ },
+ {
+  "key": "first-unique-character-in-a-string",
+  "title": "First Unique Character in a String",
+  "difficulty": "easy",
+  "reportedBy": 22,
+  "companies": [
+   "Google",
+   "Goldman Sachs",
+   "Amazon",
+   "Meta",
+   "EPAM Systems",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/first-unique-character-in-a-string/"
+ },
+ {
+  "key": "split-array-largest-sum",
+  "title": "Split Array Largest Sum",
+  "difficulty": "hard",
+  "reportedBy": 22,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Microsoft",
+   "Pinterest",
+   "Snap",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/split-array-largest-sum/"
+ },
+ {
+  "key": "edit-distance",
+  "title": "Edit Distance",
+  "difficulty": "medium",
+  "reportedBy": 22,
+  "companies": [
+   "Infosys",
+   "Microsoft",
+   "Google",
+   "Amazon",
+   "Apple",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/edit-distance/"
+ },
+ {
+  "key": "remove-k-digits",
+  "title": "Remove K Digits",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Coupang",
+   "Microsoft",
+   "EPAM Systems",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/remove-k-digits/"
+ },
+ {
+  "key": "lowest-common-ancestor-of-a-binary-tree",
+  "title": "Lowest Common Ancestor of a Binary Tree",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Amazon",
+   "BlackRock",
+   "Microsoft",
+   "Google",
+   "Bloomberg",
+   "Airwallex"
+  ],
+  "source": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+ },
+ {
+  "key": "top-k-frequent-words",
+  "title": "Top K Frequent Words",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Robinhood",
+   "TCS",
+   "Box",
+   "Zynga"
+  ],
+  "source": "https://leetcode.com/problems/top-k-frequent-words/"
+ },
+ {
+  "key": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Meta",
+   "EPAM Systems",
+   "Infosys",
+   "Yandex"
+  ],
+  "source": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+ },
+ {
+  "key": "powx-n",
+  "title": "Pow(x, n)",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Meta",
+   "Bloomberg",
+   "Microsoft",
+   "eBay"
+  ],
+  "source": "https://leetcode.com/problems/powx-n/"
+ },
+ {
+  "key": "subarray-product-less-than-k",
+  "title": "Subarray Product Less Than K",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Google",
+   "Apple",
+   "Wells Fargo",
+   "Amazon",
+   "Meta",
+   "Squarepoint Capital"
+  ],
+  "source": "https://leetcode.com/problems/subarray-product-less-than-k/"
+ },
+ {
+  "key": "simplify-path",
+  "title": "Simplify Path",
+  "difficulty": "medium",
+  "reportedBy": 21,
+  "companies": [
+   "Roblox",
+   "Amazon",
+   "Bloomberg",
+   "Snowflake",
+   "Microsoft",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/simplify-path/"
+ },
+ {
+  "key": "logger-rate-limiter",
+  "title": "Logger Rate Limiter",
+  "difficulty": "easy",
+  "reportedBy": 21,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Waymo",
+   "Palo Alto Networks",
+   "Autodesk",
+   "Verily"
+  ],
+  "source": "https://leetcode.com/problems/logger-rate-limiter/"
+ },
+ {
+  "key": "majority-element",
+  "title": "Majority Element",
+  "difficulty": "easy",
+  "reportedBy": 20,
+  "companies": [
+   "Microsoft",
+   "Google",
+   "Infosys",
+   "Accenture",
+   "Bloomberg",
+   "Amazon"
+  ],
+  "source": "https://leetcode.com/problems/majority-element/"
+ },
+ {
+  "key": "decode-ways",
+  "title": "Decode Ways",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Infosys",
+   "Microsoft",
+   "Google",
+   "EPAM Systems",
+   "Lyft",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/decode-ways/"
+ },
+ {
+  "key": "capacity-to-ship-packages-within-d-days",
+  "title": "Capacity To Ship Packages Within D Days",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Amazon",
+   "Snap",
+   "Agoda",
+   "Bloomberg",
+   "Microsoft",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+ },
+ {
+  "key": "alien-dictionary",
+  "title": "Alien Dictionary",
+  "difficulty": "hard",
+  "reportedBy": 20,
+  "companies": [
+   "Ola Cabs",
+   "Uber",
+   "Intuit",
+   "Amazon",
+   "Google",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/alien-dictionary/"
+ },
+ {
+  "key": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Ola Cabs",
+   "Google",
+   "Bloomberg",
+   "Microsoft",
+   "Amazon",
+   "Lyft"
+  ],
+  "source": "https://leetcode.com/problems/validate-binary-search-tree/"
+ },
+ {
+  "key": "evaluate-division",
+  "title": "Evaluate Division",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Microsoft",
+   "Tower Research Capital",
+   "Urban Company"
+  ],
+  "source": "https://leetcode.com/problems/evaluate-division/"
+ },
+ {
+  "key": "design-circular-queue",
+  "title": "Design Circular Queue",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Optiver",
+   "Nvidia",
+   "Amazon",
+   "Microsoft",
+   "Bloomberg",
+   "Cloudflare"
+  ],
+  "source": "https://leetcode.com/problems/design-circular-queue/"
+ },
+ {
+  "key": "implement-trie-prefix-tree",
+  "title": "Implement Trie (Prefix Tree)",
+  "difficulty": "medium",
+  "reportedBy": 20,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Google",
+   "Meta",
+   "MongoDB",
+   "Docusign"
+  ],
+  "source": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+ },
+ {
+  "key": "4sum",
+  "title": "4Sum",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Microsoft",
+   "Oracle",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/4sum/"
+ },
+ {
+  "key": "contains-duplicate",
+  "title": "Contains Duplicate",
+  "difficulty": "easy",
+  "reportedBy": 19,
+  "companies": [
+   "Bloomberg",
+   "Amazon",
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Netflix"
+  ],
+  "source": "https://leetcode.com/problems/contains-duplicate/"
+ },
+ {
+  "key": "string-to-integer-atoi",
+  "title": "String to Integer (atoi)",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Meta",
+   "Microsoft",
+   "Apple"
+  ],
+  "source": "https://leetcode.com/problems/string-to-integer-atoi/"
+ },
+ {
+  "key": "restore-ip-addresses",
+  "title": "Restore IP Addresses",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Nvidia",
+   "Zopsmart",
+   "Google",
+   "Arista Networks"
+  ],
+  "source": "https://leetcode.com/problems/restore-ip-addresses/"
+ },
+ {
+  "key": "longest-increasing-path-in-a-matrix",
+  "title": "Longest Increasing Path in a Matrix",
+  "difficulty": "hard",
+  "reportedBy": 19,
+  "companies": [
+   "Infosys",
+   "Visa",
+   "Google",
+   "EPAM Systems",
+   "Amazon",
+   "DoorDash"
+  ],
+  "source": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/"
+ },
+ {
+  "key": "subsets",
+  "title": "Subsets",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Meta",
+   "Microsoft",
+   "Google",
+   "Bloomberg",
+   "Amazon",
+   "Agoda"
+  ],
+  "source": "https://leetcode.com/problems/subsets/"
+ },
+ {
+  "key": "word-search-ii",
+  "title": "Word Search II",
+  "difficulty": "hard",
+  "reportedBy": 19,
+  "companies": [
+   "Amazon",
+   "Uber",
+   "Google",
+   "Snowflake",
+   "Cisco",
+   "Two Sigma"
+  ],
+  "source": "https://leetcode.com/problems/word-search-ii/"
+ },
+ {
+  "key": "unique-paths",
+  "title": "Unique Paths",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Ola Cabs",
+   "Amazon",
+   "Bloomberg",
+   "Microsoft",
+   "Google",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/unique-paths/"
+ },
+ {
+  "key": "set-matrix-zeroes",
+  "title": "Set Matrix Zeroes",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Meta",
+   "Microsoft",
+   "Google",
+   "TCS"
+  ],
+  "source": "https://leetcode.com/problems/set-matrix-zeroes/"
+ },
+ {
+  "key": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree",
+  "difficulty": "easy",
+  "reportedBy": 19,
+  "companies": [
+   "Meta",
+   "Google",
+   "Roblox",
+   "Amazon",
+   "Bloomberg",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/diameter-of-binary-tree/"
+ },
+ {
+  "key": "integer-to-english-words",
+  "title": "Integer to English Words",
+  "difficulty": "hard",
+  "reportedBy": 19,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Gusto",
+   "Faire",
+   "ZScaler",
+   "Roblox"
+  ],
+  "source": "https://leetcode.com/problems/integer-to-english-words/"
+ },
+ {
+  "key": "evaluate-reverse-polish-notation",
+  "title": "Evaluate Reverse Polish Notation",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Citadel",
+   "Google",
+   "Amazon",
+   "TCS",
+   "Meta",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+ },
+ {
+  "key": "multiply-strings",
+  "title": "Multiply Strings",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Pinterest",
+   "Bloomberg",
+   "Amazon",
+   "Nielsen",
+   "Two Sigma",
+   "Roku"
+  ],
+  "source": "https://leetcode.com/problems/multiply-strings/"
+ },
+ {
+  "key": "longest-common-subsequence",
+  "title": "Longest Common Subsequence",
+  "difficulty": "medium",
+  "reportedBy": 19,
+  "companies": [
+   "Apple",
+   "Google",
+   "Microsoft",
+   "Visa",
+   "Amazon",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/longest-common-subsequence/"
+ },
+ {
+  "key": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree",
+  "difficulty": "easy",
+  "reportedBy": 18,
+  "companies": [
+   "LinkedIn",
+   "Microsoft",
+   "Bloomberg",
+   "Amazon",
+   "Google",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+ },
+ {
+  "key": "binary-tree-zigzag-level-order-traversal",
+  "title": "Binary Tree Zigzag Level Order Traversal",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Microsoft",
+   "Google",
+   "Meta",
+   "Amazon",
+   "Bloomberg",
+   "Sigmoid"
+  ],
+  "source": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+ },
+ {
+  "key": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Microsoft",
+   "Zoho",
+   "Yandex",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+ },
+ {
+  "key": "max-area-of-island",
+  "title": "Max Area of Island",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Grubhub",
+   "Roku",
+   "Snowflake"
+  ],
+  "source": "https://leetcode.com/problems/max-area-of-island/"
+ },
+ {
+  "key": "remove-all-adjacent-duplicates-in-string-ii",
+  "title": "Remove All Adjacent Duplicates in String II",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Twilio",
+   "Amazon",
+   "Agoda",
+   "Oracle",
+   "Salesforce",
+   "Google"
+  ],
+  "source": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/"
+ },
+ {
+  "key": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Google",
+   "Amazon",
+   "Bloomberg",
+   "Microsoft",
+   "Meta",
+   "Goldman Sachs"
+  ],
+  "source": "https://leetcode.com/problems/find-the-duplicate-number/"
+ },
+ {
+  "key": "all-nodes-distance-k-in-binary-tree",
+  "title": "All Nodes Distance K in Binary Tree",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "Ola Cabs",
+   "TikTok",
+   "Amazon",
+   "Microsoft",
+   "Zepto",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/"
+ },
+ {
+  "key": "design-memory-allocator",
+  "title": "Design Memory Allocator",
+  "difficulty": "medium",
+  "reportedBy": 18,
+  "companies": [
+   "OpenAI",
+   "Capital One",
+   "Roblox",
+   "Apple",
+   "Amazon",
+   "SIG"
+  ],
+  "source": "https://leetcode.com/problems/design-memory-allocator/"
+ },
+ {
+  "key": "largest-number",
+  "title": "Largest Number",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Google",
+   "josh technology",
+   "Infosys",
+   "Amazon",
+   "Microsoft",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/largest-number/"
+ },
+ {
+  "key": "candy",
+  "title": "Candy",
+  "difficulty": "hard",
+  "reportedBy": 17,
+  "companies": [
+   "Bloomberg",
+   "Amazon",
+   "Infosys",
+   "Google",
+   "Meta",
+   "Dropbox"
+  ],
+  "source": "https://leetcode.com/problems/candy/"
+ },
+ {
+  "key": "single-number",
+  "title": "Single Number",
+  "difficulty": "easy",
+  "reportedBy": 17,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Meta",
+   "Bloomberg",
+   "Microsoft",
+   "Amdocs"
+  ],
+  "source": "https://leetcode.com/problems/single-number/"
+ },
+ {
+  "key": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Goldman Sachs",
+   "Google",
+   "Meta",
+   "Wissen Technology"
+  ],
+  "source": "https://leetcode.com/problems/search-a-2d-matrix/"
+ },
+ {
+  "key": "reorganize-string",
+  "title": "Reorganize String",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Amazon",
+   "Tesla",
+   "DE Shaw",
+   "Google",
+   "Bloomberg",
+   "Roblox"
+  ],
+  "source": "https://leetcode.com/problems/reorganize-string/"
+ },
+ {
+  "key": "cheapest-flights-within-k-stops",
+  "title": "Cheapest Flights Within K Stops",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "TikTok",
+   "Amazon",
+   "Google",
+   "Oracle",
+   "Flipkart",
+   "Bloomberg"
+  ],
+  "source": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+ },
+ {
+  "key": "accounts-merge",
+  "title": "Accounts Merge",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Bloomberg",
+   "Google",
+   "Amazon",
+   "Microsoft",
+   "Goldman Sachs",
+   "Oracle"
+  ],
+  "source": "https://leetcode.com/problems/accounts-merge/"
+ },
+ {
+  "key": "next-greater-element-ii",
+  "title": "Next Greater Element II",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Amazon",
+   "Bloomberg",
+   "Microsoft",
+   "Google",
+   "KLA",
+   "Meta"
+  ],
+  "source": "https://leetcode.com/problems/next-greater-element-ii/"
+ },
+ {
+  "key": "find-k-closest-elements",
+  "title": "Find K Closest Elements",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Yandex",
+   "Amazon",
+   "Google",
+   "Meta",
+   "Bloomberg",
+   "Coupang"
+  ],
+  "source": "https://leetcode.com/problems/find-k-closest-elements/"
+ },
+ {
+  "key": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Grammarly",
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "Verkada",
+   "Zoho"
+  ],
+  "source": "https://leetcode.com/problems/non-overlapping-intervals/"
+ },
+ {
+  "key": "search-suggestions-system",
+  "title": "Search Suggestions System",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "Amazon",
+   "Squarepoint Capital",
+   "DoorDash",
+   "UBS",
+   "Docusign",
+   "Anduril"
+  ],
+  "source": "https://leetcode.com/problems/search-suggestions-system/"
+ },
+ {
+  "key": "wildcard-matching",
+  "title": "Wildcard Matching",
+  "difficulty": "hard",
+  "reportedBy": 17,
+  "companies": [
+   "Microsoft",
+   "Amazon",
+   "Bloomberg",
+   "Google",
+   "Zoho",
+   "Coupang"
+  ],
+  "source": "https://leetcode.com/problems/wildcard-matching/"
+ },
+ {
+  "key": "snapshot-array",
+  "title": "Snapshot Array",
+  "difficulty": "medium",
+  "reportedBy": 17,
+  "companies": [
+   "MongoDB",
+   "Apple",
+   "Google",
+   "Microsoft",
+   "Verkada",
+   "Coupang"
+  ],
+  "source": "https://leetcode.com/problems/snapshot-array/"
+ },
+ {
+  "key": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List",
+  "difficulty": "medium",
+  "reportedBy": 16,
+  "companies": [
+   "Amazon",
+   "Meta",
+   "Google",
+   "Microsoft",
+   "Bloomberg",
+   "Tinkoff"
+  ],
+  "source": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+ },
+ {
+  "key": "squares-of-a-sorted-array",
+  "title": "Squares of a Sorted Array",
+  "difficulty": "easy",
+  "reportedBy": 16,
+  "companies": [
+   "Meta",
+   "Bloomberg",
+   "Google",
+   "Microsoft",
+   "Instacart",
+   "Uber"
+  ],
+  "source": "https://leetcode.com/problems/squares-of-a-sorted-array/"
+ },
+ {
+  "key": "find-pivot-index",
+  "title": "Find Pivot Index",
+  "difficulty": "easy",
+  "reportedBy": 16,
+  "companies": [
+   "Ola Cabs",
+   "Google",
+   "Amazon",
+   "Meta",
+   "Bloomberg",
+   "Myntra"
+  ],
+  "source": "https://leetcode.com/problems/find-pivot-index/"
+ },
+ {
+  "key": "n-queens",
+  "title": "N-Queens",
+  "difficulty": "hard",
+  "reportedBy": 16,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "Bloomberg",
+   "Meta",
+   "Mastercard"
+  ],
+  "source": "https://leetcode.com/problems/n-queens/"
+ },
+ {
+  "key": "permutation-in-string",
+  "title": "Permutation in String",
+  "difficulty": "medium",
+  "reportedBy": 16,
+  "companies": [
+   "Yandex",
+   "Amazon",
+   "Bloomberg",
+   "Meta",
+   "Google",
+   "Microsoft"
+  ],
+  "source": "https://leetcode.com/problems/permutation-in-string/"
+ },
+ {
+  "key": "sqrtx",
+  "title": "Sqrt(x)",
+  "difficulty": "easy",
+  "reportedBy": 16,
+  "companies": [
+   "Amazon",
+   "Google",
+   "Bloomberg",
+   "Microsoft",
+   "Meta",
+   "Grammarly"
+  ],
+  "source": "https://leetcode.com/problems/sqrtx/"
+ }
+]

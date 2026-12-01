@@ -1,0 +1,51 @@
+{
+  "name": "campus-pod",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/runtimes.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/runtimes.mjs",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "owner:setup": "node --env-file-if-exists=.env.local scripts/owner-setup.mjs",
+    "user:invite": "node --env-file-if-exists=.env.local scripts/invite-user.mjs",
+    "db:indexes": "node --conditions=react-server --env-file-if-exists=.env.local scripts/ensure-indexes.mjs",
+    "a11y": "node scripts/a11y-audit.mjs",
+    "colleges:verify": "node scripts/verify-colleges.mjs",
+    "colleges:import": "node --env-file-if-exists=.env.local scripts/import-colleges.mjs",
+    "runtimes:check": "node scripts/runtimes.mjs",
+    "dsa:verify": "node scripts/dsa/build.mjs --check",
+    "dsa:import": "node --env-file-if-exists=.env.local scripts/dsa/import.mjs",
+    "e2e:build": "node tests/e2e-env/build.mjs",
+    "e2e": "playwright test --project=setup --project=chromium",
+    "e2e:smoke": "playwright test --grep @smoke",
+    "e2e:report": "playwright show-report",
+    "e2e:all": "node tests/e2e-env/run-all.mjs",
+    "test:report": "python scripts/test-report-xlsx.py test-reports/results-all.json test-reports/vitest-results.json docs/testing/Campus-Pod-Test-Report.xlsx"
+  },
+  "dependencies": {
+    "better-auth": "^1.7.27",
+    "mammoth": "^1.13.0",
+    "mongodb": "^7.9.1",
+    "next": "^16.4.6",
+    "nodemailer": "^10.6.1",
+    "pyodide": "314.0.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "unpdf": "^1.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "axe-core": "^4.14.1",
+    "jsdom": "^26.1.0",
+    "jszip": "^3.10.2",
+    "mongodb-memory-server": "^11.3.0",
+    "sass": "^1.108.2",
+    "vitest": "^5.1.1"
+  }
+}

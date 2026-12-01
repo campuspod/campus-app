@@ -1,0 +1,393 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.muted { color: var(--app-muted, $muted); font-size: 13px; }
+.inline { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.composer {
+  display: grid;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--app-border, $line);
+  border-radius: 14px;
+  background: var(--app-surface, $surface);
+  box-shadow: var(--app-shadow, $shadow-sm);
+}
+
+.composerTop {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.composerBody { display: grid; gap: 8px; min-width: 0; }
+
+.composerInput {
+  min-height: 44px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border-color: var(--app-border, $line-strong);
+  background: var(--app-input-bg, #fff);
+  color: var(--app-text, $ink);
+  font-size: 14px;
+  line-height: 1.45;
+  field-sizing: content;
+  resize: vertical;
+  box-shadow: none;
+
+  &::placeholder { color: var(--app-muted, #6b757a); }
+  &:focus-visible { border-color: var(--app-accent, $primary); outline: none; box-shadow: 0 0 0 3px rgba(41, 174, 130, 0.14); }
+}
+
+.composerFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-left: 52px;
+}
+
+.composerActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.types { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.typeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 4px 11px;
+  border: 1px solid var(--app-border, $line);
+  border-radius: 8px;
+  background: var(--app-pill-bg, #fff);
+  color: var(--app-text, $ink);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+
+  svg { color: var(--app-accent, $primary); }
+  @media (hover: hover) { &:hover:not(:disabled):not([aria-disabled="true"]) { background: var(--app-hover, $hover-fill); border-color: rgba(41, 174, 130, 0.35); } }
+  &[aria-pressed="true"] { background: var(--app-accent, $primary); border-color: var(--app-accent, $primary); color: var(--app-on-orange, #fff); svg { color: var(--app-on-orange, #fff); } }
+  &[aria-disabled="true"], &:disabled { opacity: 0.55; cursor: not-allowed; }
+}
+
+.postBtn {
+  min-height: 34px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--app-accent, $orange);
+  color: var(--app-on-orange, $on-orange);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+
+  @media (hover: hover) { &:hover:not(:disabled) { filter: brightness(1.06); } }
+  &:disabled {
+    background: var(--app-disabled-bg, #dbe9e5);
+    color: var(--app-disabled-text, #827b75);
+    cursor: not-allowed;
+  }
+}
+
+.extra { display: grid; gap: 8px; }
+
+// F18 photo posts
+.photoPick {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 22px 16px;
+  border: 1.5px dashed var(--app-border, $line-strong);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--app-text, $ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  &:hover { border-color: var(--app-accent, $accent); }
+  &:focus-visible { outline: 2px solid var(--app-accent, $accent); outline-offset: 2px; }
+}
+.photoPreview { max-width: 100%; max-height: 360px; justify-self: start; border-radius: 12px; object-fit: contain; }
+.photo {
+  margin: 0;
+  img { display: block; width: 100%; height: auto; max-height: 640px; object-fit: contain; border-radius: 12px; background: var(--app-code-bg, $line); }
+}
+.extraGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.langSelect { width: auto; justify-self: start; min-height: 36px; padding-block: 4px; background: var(--app-input-bg, #fff); color: var(--app-text, $ink); border-color: var(--app-border, $line-strong); }
+
+.codeInput {
+  width: 100%;
+  min-height: 150px;
+  padding: 12px;
+  border: 1px solid var(--app-border, #3a2a30);
+  border-radius: $radius-sm;
+  background: var(--app-code-bg, #1c1917);
+  color: var(--app-code-text, #f6f1ee);
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre;
+  overflow: auto;
+  resize: vertical;
+  &:focus-visible { outline: 3px solid rgba($accent, 0.6); outline-offset: 1px; }
+}
+
+.optionRow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; }
+
+.iconBtn {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  border: 0;
+  border-radius: $radius-sm;
+  background: transparent;
+  color: var(--app-muted, $muted);
+  cursor: pointer;
+  &:hover { background: var(--app-hover, $hover-fill); color: var(--app-text, $ink); }
+}
+
+.addOption {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1.5px dashed var(--app-accent, $primary);
+  border-radius: $radius-sm;
+  background: transparent;
+  color: var(--app-accent-text, $primary);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  &:hover { background: var(--app-accent-soft, $brand-tint); }
+}
+
+// ---- post types ----
+.question { font-size: 17px; font-weight: 700; color: var(--app-text, $ink); overflow-wrap: anywhere; }
+
+.achievement {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--app-border, $line);
+  background: var(--app-accent-soft, $accent-soft);
+}
+.achIcon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--app-surface, #fff); color: var(--app-accent, #229b72); }
+.achLabel { color: var(--app-accent-text, $primary); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.achTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: 17px; color: var(--app-text, $deep); overflow-wrap: anywhere; }
+.achLink { display: inline-flex; align-items: center; gap: 4px; margin-top: 2px; color: var(--app-accent-text, $primary); font-size: 13px; font-weight: 600; }
+
+.code {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--app-border, transparent);
+  background: var(--app-code-bg, #1c1917);
+  figcaption { padding: 6px 12px; background: var(--app-code-head, #2b2622); color: #d4e6e0; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+  pre { margin: 0; padding: 12px; max-height: 420px; overflow: auto; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: var(--app-code-text, #f6f1ee); white-space: pre; }
+}
+
+.poll { display: grid; gap: 8px; }
+.pollOptions { display: grid; gap: 8px; }
+
+.pollOption {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid var(--app-border, $primary);
+  border-radius: $radius-sm;
+  background: var(--app-input-bg, #fff);
+  color: var(--app-text, $deep);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  &:hover { border-color: var(--app-accent, $primary); background: var(--app-accent-soft, $accent-soft); }
+}
+
+.pollResults {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  li {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 14px;
+    border: 1px solid var(--app-border, $line);
+    border-radius: $radius-sm;
+    overflow: hidden;
+    background: var(--app-surface-2, #fff);
+    color: var(--app-text, $ink);
+    &[data-mine] { border-color: var(--app-accent, $primary); }
+  }
+  strong { position: relative; color: var(--app-text, $deep); }
+}
+.pollBar { position: absolute; inset: 0 auto 0 0; background: var(--app-accent-soft, $accent-soft); }
+.pollText { position: relative; overflow-wrap: anywhere; }
+.youVoted { color: var(--app-accent-text, $primary); font-size: 12.5px; font-weight: 600; }
+
+.card {
+  display: grid;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border: 1px solid var(--app-border, $line);
+  border-radius: 14px;
+  background: var(--app-surface, $surface);
+  box-shadow: var(--app-shadow, $shadow-sm);
+  color: var(--app-text, $ink);
+}
+
+.head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.who { min-width: 0; }
+.name { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 15.5px; color: var(--app-text, $ink); text-decoration: none; &:hover { color: var(--app-accent-text, $primary); text-decoration: underline; text-underline-offset: 3px; } }
+.meta { color: var(--app-muted, $muted); font-size: 13px; }
+.time { color: inherit; text-decoration: none; &:hover { text-decoration: underline; } }
+
+.text {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--app-text, $ink);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  a { color: var(--app-accent-text, $primary); }
+}
+
+.menuWrap { position: relative; display: grid; justify-items: end; gap: 6px; }
+.menu { position: relative; }
+.menu summary {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--app-muted, $ink);
+  cursor: pointer;
+  list-style: none;
+  &::-webkit-details-marker { display: none; }
+  &:hover { background: var(--app-hover, $hover-fill); color: var(--app-text, $ink); }
+}
+
+.menuPanel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 15;
+  min-width: 190px;
+  padding: 6px;
+  border: 1px solid var(--app-border, $line);
+  border-radius: 12px;
+  background: var(--app-surface, #fff);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 38px;
+    padding: 7px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: none;
+    color: var(--app-text, $ink);
+    font: inherit;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    &:hover { background: var(--app-hover, $hover-fill); }
+    svg { color: var(--app-accent, $primary); }
+  }
+}
+
+.reportForm {
+  position: absolute;
+  right: 0;
+  top: 42px;
+  z-index: 16;
+  width: min(320px, 86vw);
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid var(--app-border, $line);
+  border-radius: 12px;
+  background: var(--app-surface, #fff);
+  color: var(--app-text, $ink);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 4px; }
+}
+
+.radio { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.reported { position: absolute; right: 0; top: 42px; width: max-content; max-width: 260px; padding: 8px 12px; border-radius: $radius-sm; background: rgba(47, 122, 75, 0.16); color: #3d9a61; font-size: 13.5px; z-index: 16; }
+
+.actionsWrap { display: grid; gap: 8px; border-top: 1px solid var(--app-line, $line); padding-top: 8px; }
+.actions { display: flex; align-items: center; gap: 20px; }
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--app-muted, $ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+  &:hover { background: var(--app-hover, $hover-fill); color: var(--app-text, $ink); }
+  &[aria-pressed="true"] { color: var(--app-accent, $primary); font-weight: 600; }
+}
+
+.count { padding: 0 7px; border-radius: 999px; background: var(--app-surface-2, #f1eeec); font-size: 12px; color: var(--app-text, $ink); }
+.commentForm { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+
+.comments { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.comment { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; }
+.commentBody { padding: 8px 12px; border-radius: 10px; background: var(--app-comment-bg, #f6f3f2); min-width: 0; }
+.commentName { font-weight: 700; font-size: 13.5px; color: var(--app-text, $ink); text-decoration: none; }
+.commentText { font-size: 13.5px; white-space: pre-line; overflow-wrap: anywhere; a { color: var(--app-accent-text, $primary); } }
+.viewAll { color: var(--app-accent-text, $primary); font-weight: 600; font-size: 13.5px; padding-bottom: 4px; }
+
+.textBtn {
+  border: 0;
+  background: none;
+  padding: 2px 0;
+  color: var(--app-muted, $muted);
+  font: inherit;
+  font-size: 12.5px;
+  cursor: pointer;
+  &:hover { color: $danger; text-decoration: underline; text-underline-offset: 3px; }
+}
+
+.postPage { max-width: 760px; padding: 24px clamp(16px, 2.5vw, 28px) 64px; display: grid; gap: 16px; }
+.crumbs { font-size: 15px; a { color: $primary; text-decoration: none; @include hover-link; } span[aria-hidden] { margin: 0 6px; color: $muted; } }
+
+@include below(sm) {
+  .extraGrid { grid-template-columns: minmax(0, 1fr); }
+  .composerInput { min-height: 58px; }
+  .composerFoot { padding-left: 0; }
+  .card { padding: 14px 14px 10px; }
+  .actions { gap: 10px; }
+}

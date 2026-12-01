@@ -1,0 +1,89 @@
+import Link from "next/link";
+import { Logo } from "@/components/brand/Logo";
+import { ThemeToggle } from "@/components/landing/ThemeToggle";
+import styles from "./PublicChrome.module.scss";
+
+/**
+ * Public header. `tone="overlay"` (landing page) sits transparently on the dark hero:
+ * the owner's logo (recoloured orange, 2026-11-30), centred links (Features, Community and About jump to sections of this page) with an orange
+ * underline on the current one, and Log in / Get Started on the right.
+ */
+export function PublicHeader({ wordmark, tone, current = "home" }) {
+  if (tone === "overlay") {
+    return (
+      <header className={styles.header} data-tone="overlay">
+        <div className={styles.bar}>
+          <Logo wordmark={wordmark} />
+          <nav aria-label="Main" className={styles.centerNav}>
+            <Link className={styles.link} href="/" aria-current={current === "home" ? "page" : undefined}>
+              Home
+            </Link>
+            <a className={styles.link} href="/#features">
+              Features
+            </a>
+            <Link className={styles.link} href="/explore" aria-current={current === "explore" ? "page" : undefined}>
+              Explore
+            </Link>
+            <a className={styles.link} href="/#community">
+              Community
+            </a>
+            <a className={styles.link} href="/#why">
+              About
+            </a>
+          </nav>
+          <div className={styles.actions}>
+            {current === "home" ? <ThemeToggle className={styles.themeBtn} /> : null}
+            <Link className={styles.loginBtn} href="/login">
+              Log In
+            </Link>
+            <Link className={styles.startBtn} href="/register">
+              Get Started
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </Link>
+          </div>
+        </div>
+      </header>
+    );
+  }
+  return (
+    <header className={styles.header}>
+      <div className={styles.bar}>
+        <Logo wordmark={wordmark} />
+        <nav aria-label="Main" className={styles.nav}>
+          <Link className={styles.link} href="/explore">
+            Explore
+          </Link>
+          <Link className={styles.link} href="/login">
+            Log in
+          </Link>
+          <Link className={`btn btn-primary btn-sm ${styles.cta}`} href="/register">
+            Register
+          </Link>
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+export function PublicFooter({ wordmark }) {
+  return (
+    <footer className={styles.footer}>
+      <div className={styles.bar}>
+        <Logo wordmark={wordmark} size="sm" />
+        <nav aria-label="Footer" className={styles.nav}>
+          <Link className={styles.link} href="/explore">
+            Explore
+          </Link>
+          <Link className={styles.link} href="/register">
+            Register
+          </Link>
+          <Link className={styles.link} href="/login">
+            Log in
+          </Link>
+        </nav>
+      </div>
+    </footer>
+  );
+}

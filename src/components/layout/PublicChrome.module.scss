@@ -1,0 +1,163 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.header {
+  border-bottom: 1px solid $line;
+  background: $bg;
+}
+
+// Landing: transparent header laid over the dark hero — measured from the owner's design
+// (1672 px frame: logo at x 145, links centred, buttons end at x 1538, bar 64 px tall).
+.header[data-tone="overlay"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  border-bottom: 0;
+  background: transparent;
+  color: var(--l-text, #fff);
+
+  .bar { max-width: 1486px; min-height: 64px; padding-inline: clamp(16px, 3.5vw, 60px) clamp(16px, 2vw, 41px); }
+  .link {
+    position: relative;
+    padding: 6px 0;
+    color: var(--l-nav, #f2f2f2);
+    font-family: var(--font-body), system-ui, sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    @media (hover: hover) { &:hover { color: var(--l-text, #fff); text-decoration: none; } }
+    &[aria-current="page"] { color: var(--l-text, #fff); font-weight: 600; }
+    &[aria-current="page"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -8px;
+      height: 2px;
+      border-radius: 2px;
+      background: #29b083;
+    }
+    &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+  }
+}
+
+.centerNav {
+  display: flex;
+  align-items: center;
+  gap: 47px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 28px;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.themeBtn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--l-outline, rgba(255, 255, 255, 0.3));
+  border-radius: 10px;
+  background: var(--l-chip, rgba(15, 15, 17, 0.35));
+  backdrop-filter: blur(8px);
+  color: var(--l-text, #fff);
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+  @media (hover: hover) { &:hover { border-color: #29b083; color: #29b083; } }
+  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+}
+.loginBtn,
+.startBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  border-radius: 10px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+  &:focus-visible { outline: 3px solid #b4e9d8; outline-offset: 3px; }
+}
+.loginBtn {
+  padding: 8px 18px;
+  border: 1px solid var(--l-outline, rgba(255, 255, 255, 0.55));
+  background: var(--l-chip, rgba(15, 15, 17, 0.35));
+  backdrop-filter: blur(8px);
+  color: var(--l-text, #fff);
+  @media (hover: hover) { &:hover { border-color: var(--l-text, #fff); } }
+}
+.startBtn {
+  padding: 8px 16px;
+  background: #0f845d; // BUG-E2E-A11Y-06: 4.70:1 with white
+  color: #fff;
+  @media (hover: hover) { &:hover { background: #0d7553; } }
+}
+
+.footer {
+  border-top: 1px solid $line;
+  background: $bg;
+}
+// BUG-E2E-UI-02: at 320 px the footer links ran 18 px past the screen; let them wrap.
+.footer .bar { flex-wrap: wrap; row-gap: 4px; }
+.footer .nav { flex-wrap: wrap; }
+
+.bar {
+  @include container;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 3vw, 40px);
+}
+
+.link {
+  padding: 8px 4px;
+  color: $deep;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  @include hover-link;
+}
+
+.cta { padding-inline: 18px; }
+
+@media (max-width: 1180px) {
+  .centerNav { gap: 28px; padding-left: 0; }
+}
+
+@include below(md) {
+  .centerNav { display: none; } // links stay reachable in the page (features, explore, how it works)
+}
+
+@include below(sm) {
+  .bar { min-height: 60px; gap: 8px; }
+  .header .bar > a:first-child span { font-size: 18px; }
+  .nav { gap: 6px; }
+  .link { font-size: 15px; }
+  .header .nav .link:first-child { display: none; } // Explore lives in hero CTA on phones
+  .header[data-tone="overlay"] .bar { min-height: 62px; padding-inline: 12px; }
+  .header[data-tone="overlay"] .bar > a:first-child img { height: 25px; width: auto; }
+  .actions { gap: 6px; }
+  .themeBtn { width: 36px; height: 36px; }
+  .loginBtn { min-height: 36px; padding: 6px 10px; font-size: 14px; }
+  .startBtn { min-height: 36px; padding: 6px 11px; font-size: 14px; svg { display: none; } }
+}
+
+// BUG-E2E-UI-01: at 320 px the header was 26 px wider than the screen. Below 360 px the theme
+// switch is hidden; the theme still follows the saved choice or the system setting.
+@media (max-width: 359px) {
+  .themeBtn { display: none; }
+}

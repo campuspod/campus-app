@@ -1,0 +1,111 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.page { max-width: 1240px; padding: 24px clamp(16px, 2.5vw, 28px) 64px; display: grid; gap: 18px; align-content: start; }
+.title { display: flex; align-items: center; gap: 14px; @include display(clamp(26px, 3vw, 36px)); color: $ink; }
+.titleIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: $radius; background: $accent-soft; color: $deep; }
+.muted { color: $muted; font-size: 15px; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.side { display: grid; gap: 18px; }
+
+.panel { @include card; overflow: hidden; background: $surface; border-radius: $radius-lg; }
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: #f7f2ef;
+  font-size: clamp(20px, 2vw, 24px);
+  color: $deep;
+}
+
+.toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 18px; }
+.filters { display: flex; gap: 8px; a { padding: 6px 16px; border: 1px solid $line-strong; border-radius: 999px; color: $ink; text-decoration: none; font-weight: 500; @include hover-surface; &[aria-current="page"] { background: $primary; border-color: $primary; color: #fff; } } }
+
+.list { list-style: none; margin: 0; padding: 0; }
+
+.item {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px 16px;
+  padding: 16px 20px 16px 26px;
+  border-top: 1px solid $line;
+  &[data-unread] { background: #f7f2ef; }
+}
+
+.dot { position: absolute; left: 10px; top: 50%; width: 8px; height: 8px; border-radius: 50%; background: $danger; transform: translateY(-50%); }
+.icon { display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: $radius; background: $accent-soft; color: #229b72; }
+.body { min-width: 0; font-size: 17px; overflow-wrap: anywhere; strong { color: $ink; } }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; color: $muted; font-size: 14px; }
+.unreadTag { margin-left: 6px; padding: 1px 8px; border-radius: 6px; background: #cae7dd; color: $deep; font-weight: 600; }
+.cta { display: grid; justify-items: end; }
+.empty { padding: 0 18px 18px; }
+
+.prefs { display: grid; gap: 10px; padding: 14px 20px 20px; }
+.pref { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.prefIcon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: $radius-sm; color: $deep; }
+.prefText { display: grid; cursor: pointer; strong { font-size: 16px; } small { color: $muted; font-size: 13px; } }
+.channels { margin-top: 6px; padding-top: 10px; border-top: 1px solid $line; font-weight: 700; }
+
+.switch {
+  appearance: none;
+  position: relative;
+  width: 46px;
+  height: 26px;
+  margin: 0;
+  border-radius: 999px;
+  background: #d9cfcb;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 0.15s ease;
+  }
+  &:checked { background: $primary; &::after { transform: translateX(20px); } }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+  &:focus-visible { @include focus-ring; }
+}
+
+.settings {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  li + li { border-top: 1px solid $line; }
+  a, .disabled {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 20px;
+    color: $ink;
+    text-decoration: none;
+    span:nth-child(2) { display: grid; small { color: $muted; font-size: 13px; } }
+  }
+  a { @include hover-surface; }
+  .icon { width: 40px; height: 40px; color: $deep; }
+}
+
+.disabled { opacity: 0.75; }
+.later { padding: 1px 8px; border-radius: 999px; background: #f0eeed; color: $muted; font-size: 12px; font-weight: 600; }
+
+@include below(md) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@include below(sm) {
+  .item { grid-template-columns: auto minmax(0, 1fr); padding: 14px 14px 14px 22px; }
+  .cta { grid-column: 2; justify-items: start; }
+  .icon { width: 44px; height: 44px; }
+  .body { font-size: 16px; }
+}

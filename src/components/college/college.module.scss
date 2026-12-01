@@ -1,0 +1,87 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px 20px; margin-bottom: 8px; }
+.title { @include display(clamp(28px, 3.6vw, 42px)); }
+.sub { margin-top: 4px; font-size: 20px; color: $ink; }
+.note { color: $muted; font-size: 15px; }
+
+.period {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  > svg { position: absolute; left: 14px; color: $ink; pointer-events: none; }
+  :global(.input) { padding-left: 44px; min-width: 220px; }
+}
+
+.liveTag { display: inline-block; margin: 6px 0 14px; padding: 4px 12px; border-radius: $radius-sm; background: $accent-soft; color: $deep; font-size: 14px; font-weight: 600; }
+
+.ranks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-bottom: 18px; }
+
+.rankCard {
+  @include card;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px 24px;
+  background: $surface;
+  border-radius: $radius-lg;
+}
+
+.rankIcon { display: grid; place-items: center; flex: none; width: 66px; height: 66px; border-radius: $radius; background: $accent-soft; color: $deep; }
+.rankBody { display: grid; gap: 6px; justify-items: start; padding-left: 22px; border-left: 1px solid $line; min-width: 0; }
+.rankTitle { font-size: 22px; color: $ink; }
+.rankValue { font-size: 18px; strong { @include display(clamp(30px, 3vw, 40px)); color: $deep; } }
+.regionTag { padding: 3px 12px; border-radius: 999px; background: #cae7dd; color: $deep; font-weight: 600; }
+
+.card { @include card; display: grid; gap: 14px; padding: 20px 22px; margin-bottom: 18px; background: $surface; border-radius: $radius-lg; }
+.cardHead { display: flex; align-items: center; gap: 16px; }
+.tile { display: grid; place-items: center; width: 48px; height: 48px; border-radius: $radius-sm; background: $accent-soft; color: $deep; flex: none; }
+.cardTitle { font-size: clamp(20px, 2.2vw, 26px); color: $ink; }
+
+.bars {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 32px;
+  display: grid;
+  gap: 14px;
+  li { display: grid; grid-template-columns: 140px minmax(0, 1fr) 48px; align-items: center; gap: 16px; font-size: 17px; }
+  strong { text-align: right; font-size: 18px; }
+}
+
+.track {
+  display: block;
+  height: 18px;
+  border-radius: 999px;
+  background: #f2ece9;
+  overflow: hidden;
+  span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, $deep, $primary); }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  th { padding: 12px 16px; text-align: left; background: #cfe9e0; font-size: 16px; }
+  th:first-child { border-radius: $radius-sm 0 0 $radius-sm; }
+  th:last-child { border-radius: 0 $radius-sm $radius-sm 0; }
+  td { padding: 12px 16px; border-bottom: 1px solid $line; font-size: 17px; }
+  tr[data-mine] td { background: #f7f2ef; font-weight: 700; }
+  a { color: $ink; text-decoration: none; @include hover-link; }
+}
+
+.num { text-align: center !important; }
+.total { font-weight: 800; color: $deep; }
+
+@include below(md) {
+  .ranks { grid-template-columns: minmax(0, 1fr); }
+}
+
+@include below(sm) {
+  .rankCard { padding: 18px; gap: 14px; }
+  .rankIcon { width: 52px; height: 52px; }
+  .rankBody { padding-left: 14px; }
+  .bars { padding-left: 0; li { grid-template-columns: 100px minmax(0, 1fr) 36px; gap: 10px; font-size: 15px; } }
+  .table { th:nth-child(3), td:nth-child(3), th:nth-child(4), td:nth-child(4) { display: none; } th, td { padding: 10px 8px; font-size: 15px; } }
+  .period :global(.input) { min-width: 0; }
+}

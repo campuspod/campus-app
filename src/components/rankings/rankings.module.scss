@@ -1,0 +1,178 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.page { max-width: 1220px; padding: 20px clamp(16px, 2.5vw, 28px) 56px; display: grid; gap: 16px; align-content: start; color: var(--app-text); }
+.title { @include display(clamp(32px, 4.4vw, 54px)); }
+.titleIcon { display: flex; align-items: center; gap: 14px; @include display(clamp(30px, 4vw, 46px)); svg { color: var(--app-text); } }
+.note { color: var(--app-muted); font-size: 15px; }
+.pre { white-space: pre-line; overflow-wrap: anywhere; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--app-border);
+  a {
+    padding: 10px 28px;
+    border-radius: $radius;
+    background: var(--app-wash, #efebe8);
+    color: var(--app-text);
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    @include hover-surface;
+    &[aria-current="page"] { background: $primary; color: #fff; }
+  }
+}
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; :global(.input) { width: auto; min-width: 200px; } }
+.ctlLabel { display: inline-flex; align-items: center; gap: 6px; color: var(--app-muted); font-size: 14px; }
+.divider { width: 1px; height: 32px; background: var(--app-border); }
+
+.segmented {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: $radius;
+  background: var(--app-wash, #efebe8);
+  a, span {
+    padding: 8px 18px;
+    border-radius: $radius-sm;
+    color: var(--app-text);
+    text-decoration: none;
+    font-weight: 500;
+    @include hover-surface;
+  }
+  a[aria-current="page"] { background: var(--app-selected-bg, #1c1917); color: #fff; font-weight: 600; }
+  span[aria-disabled] { color: #a8999d; cursor: not-allowed; }
+}
+
+.panel { @include card; display: grid; gap: 12px; padding: 18px 20px; background: var(--app-surface); border-radius: 14px; font-size: 14.5px; }
+.panelHead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.panelTitle { display: flex; align-items: center; gap: 10px; font-family: var(--font-display), system-ui, sans-serif; font-size: 16.5px; font-weight: 700; color: var(--app-text); svg { color: var(--app-accent); } }
+.howLink { color: var(--app-accent-text); text-underline-offset: 3px; @include hover-link; }
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 6px;
+  th { padding: 12px 16px; text-align: left; background: var(--app-warm, #cfe9e0); font-size: 17px; }
+  th:first-child { border-radius: $radius-sm 0 0 $radius-sm; }
+  th:last-child { border-radius: 0 $radius-sm $radius-sm 0; }
+  td { padding: 12px 16px; background: var(--app-surface); border-top: 1px solid var(--app-line); border-bottom: 1px solid var(--app-line); font-size: 17px; }
+  td:first-child { border-left: 1px solid var(--app-line); border-radius: $radius-sm 0 0 $radius-sm; }
+  td:last-child { border-right: 1px solid var(--app-line); border-radius: 0 $radius-sm $radius-sm 0; }
+  tr[data-me] td { background: var(--app-warm, #cfe9e0); }
+  a { color: var(--app-text); font-weight: 700; text-decoration: none; @include hover-link; }
+}
+
+.num { text-align: center !important; }
+.total { font-weight: 800; }
+
+.rank {
+  display: inline-grid;
+  place-items: center;
+  min-width: 40px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: $radius-sm;
+  background: var(--app-wash, #efedec);
+  font-weight: 800;
+  &[data-rank="1"] { background: linear-gradient(180deg, #ffd889, #f2b84b); color: #5b3b00; }
+  &[data-rank="2"] { background: linear-gradient(180deg, #eceaea, #cfcaca); color: #3d3638; }
+  &[data-rank="3"] { background: linear-gradient(180deg, #57d8ad, #39a883); color: #0b3427; }
+}
+
+.who { display: inline-flex; align-items: center; gap: 12px; }
+.you { margin-left: 10px; padding: 2px 12px; border-radius: 999px; background: #66dbb4; color: var(--app-text); font-size: 14px; font-weight: 600; }
+.mine { padding: 10px 14px; border-radius: $radius-sm; background: var(--app-accent-soft); }
+.rules { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
+.cta {
+  @include card;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 22px;
+  background: var(--app-surface);
+  border-radius: $radius-lg;
+  > div { padding-left: 18px; border-left: 1px solid var(--app-line); }
+}
+
+.ctaIcon, .statIcon, .earnIcon { display: grid; place-items: center; border-radius: $radius; background: var(--app-accent-soft); color: var(--app-text); flex: none; }
+.ctaIcon { width: 76px; height: 76px; }
+
+// ---------- Rewards (S16) ----------
+.banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: center;
+  gap: 12px;
+  padding: 26px 32px;
+  border: 1px solid rgba(41, 174, 130, 0.24);
+  border-radius: 16px;
+  background: $panel-dark;
+  color: #f5f5f4;
+  box-shadow: var(--app-shadow);
+  overflow: hidden;
+  > div { display: grid; gap: 10px; justify-items: start; p { font-size: 15px; line-height: 1.5; color: #d6d3d1; max-width: 46ch; } }
+}
+
+.bannerTitle { font-family: var(--font-display), system-ui, sans-serif; font-size: clamp(22px, 2.6vw, 30px); font-weight: 800; letter-spacing: -0.02em; color: #fff; }
+.star { width: 100%; max-width: 220px; }
+.won { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: $radius-sm; background: var(--st-ok-bg, #e3f3e8); color: var(--app-success, #2f7a4b); font-weight: 600; }
+
+.progress { @include card; display: grid; gap: 14px; padding: 18px 20px; background: var(--app-surface); border-radius: 14px; }
+.progressGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  align-items: center;
+  gap: 16px;
+  > div { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--app-border); border-radius: 12px; background: var(--app-surface-2); }
+  small { display: block; color: var(--app-muted); font-size: 12px; }
+}
+
+.statIcon { width: 40px; height: 40px; border-radius: 10px; background: var(--app-accent-soft); color: var(--app-accent); }
+.bigNum { font-family: var(--font-display), system-ui, sans-serif; font-size: 26px; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--app-text); }
+.midNum { font-family: var(--font-display), system-ui, sans-serif; font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--app-text); small { display: inline; font-size: 13px; font-weight: 600; color: var(--app-muted); } }
+.toFirst { font-weight: 700; font-size: 14px; line-height: 1.35; }
+
+.earn { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.earnCard {
+  @include card;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  background: var(--app-surface);
+  border-radius: 14px;
+  color: var(--app-text);
+  text-decoration: none;
+  strong { display: block; font-family: var(--font-display), system-ui, sans-serif; font-size: 16px; color: var(--app-text); }
+  small { display: block; margin-top: 2px; font-size: 13px; color: var(--app-muted); }
+  > svg { color: var(--app-accent-text); }
+  @include hover-card;
+}
+.earnIcon { width: 52px; height: 52px; border-radius: 12px; color: var(--app-accent); svg { width: 26px; height: 26px; } }
+
+@include below(md) {
+  .progressGrid { grid-template-columns: 1fr 1fr; > div:nth-child(2) { border-right: 0; } }
+  .earn { grid-template-columns: minmax(0, 1fr); }
+  .banner { grid-template-columns: minmax(0, 1fr) 140px; padding: 24px; }
+}
+
+@include below(sm) {
+  .tabs a { padding: 8px 18px; font-size: 16px; }
+  .controls :global(.input) { min-width: 0; flex: 1; }
+  .divider { display: none; }
+  .segmented a, .segmented span { padding: 6px 12px; }
+  .table { th:nth-child(3), td:nth-child(3), th:nth-child(4), td:nth-child(4) { display: none; } th, td { padding: 10px 8px; font-size: 15px; } }
+  .who :global(span[aria-hidden]) { display: none; }
+  .cta { grid-template-columns: minmax(0, 1fr); > div { padding-left: 0; border-left: 0; } }
+  .ctaIcon { display: none; }
+  .banner { grid-template-columns: minmax(0, 1fr); > svg { display: none; } }
+  .progressGrid { grid-template-columns: minmax(0, 1fr); > div { border-right: 0; } }
+  .earnCard { grid-template-columns: minmax(0, 1fr) auto; .earnIcon { display: none; } }
+}

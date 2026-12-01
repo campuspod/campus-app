@@ -1,0 +1,278 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+:root {
+  --bg: #{$bg};
+  --surface: #{$surface};
+  --primary: #{$primary};
+  --deep: #{$deep};
+  --accent: #{$accent};
+  --accent-soft: #{$accent-soft};
+  --ink: #{$ink};
+  --muted: #{$muted};
+  --line: #{$line};
+  --hover-fill: #{$hover-fill};
+  --shadow-sm: #{$shadow-sm};
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: $bg;
+  color: $ink;
+  font-family: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: rgba($primary, 0.16); }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  color: $ink;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+p { margin: 0; }
+
+a {
+  color: inherit;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+:focus-visible { @include focus-ring; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px; top: -48px;
+  z-index: 100;
+  padding: 10px 14px;
+  background: $primary;
+  color: #fff;
+  border-radius: $radius-sm;
+  &:focus { top: 12px; }
+}
+
+// Buttons — every variant shares the same transition, hover and press feel.
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.005em;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  @include hover-transition;
+  white-space: nowrap;
+
+  @media (hover: hover) {
+    &:hover:not(:disabled):not([aria-disabled="true"]) { box-shadow: $shadow-sm; }
+  }
+  &:active:not(:disabled):not([aria-disabled="true"]) { transform: translateY(1px); box-shadow: none; }
+
+  &:disabled, &[aria-disabled="true"] {
+    background: #e9e7e4;
+    border-color: #e9e7e4;
+    color: #8a8386;
+    cursor: not-allowed;
+  }
+}
+.btn-primary {
+  background: $orange;
+  color: $on-orange;
+  box-shadow: 0 1px 2px rgba($orange, 0.3), 0 6px 16px rgba($orange, 0.18);
+  @include hover { background: $orange-hover; }
+}
+.btn-outline {
+  background: $surface;
+  color: $ink;
+  border-color: $line-strong;
+  @include hover { background: $surface-2; border-color: #c6c0ba; }
+}
+.btn-accent {
+  background: $accent-soft;
+  color: $primary-hover;
+  border-color: $accent-line;
+  @include hover { background: #d6f3ea; }
+}
+.btn-ghost {
+  background: transparent;
+  color: $ink;
+  @include hover { background: $hover-fill; box-shadow: none; }
+}
+.btn-block { width: 100%; }
+.btn-sm { min-height: 36px; padding: 6px 15px; font-size: 14px; }
+
+// Forms
+.field {
+  display: grid;
+  gap: 6px;
+}
+.label {
+  font-weight: 600;
+  font-size: 14px;
+  color: $ink;
+}
+.input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid $line-strong;
+  border-radius: $radius-sm;
+  background: #fff;
+  font: inherit;
+  color: $ink;
+  box-shadow: $shadow-xs;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  &::placeholder { color: #6b757a; }
+  &:hover:not(:focus-visible):is(select, :not(:read-only)) { border-color: #c6c0ba; }
+  &:focus-visible { border-color: $primary; outline: none; box-shadow: 0 0 0 4px rgba($primary, 0.12); }
+  &[aria-invalid="true"] { border-color: $danger; }
+  // <select> matches :read-only in browsers; only real read-only text fields get the muted fill.
+  &:read-only:not(select) { background: $surface-2; }
+}
+// Dropdowns: the browser's own arrow sits flush against the edge and differs per browser, so every
+// single-choice <select class="input"> gets one chevron, inset 14px and vertically centred, with room
+// reserved so text never runs under it (owner request 2026-12-01). Colour follows the theme below.
+select.input:not([multiple]) {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%2357534e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px 16px;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  &:disabled { cursor: not-allowed; opacity: 0.6; }
+}
+.field-error {
+  color: $danger;
+  font-size: 14px;
+}
+.field-hint {
+  color: $muted;
+  font-size: 14px;
+}
+.form-alert {
+  padding: 11px 14px;
+  border-radius: $radius-sm;
+  font-size: 14px;
+  border: 1px solid;
+  &[data-tone="error"] { background: #fdf0ef; border-color: #f2cfcb; color: #7d1d17; }
+  &[data-tone="info"] { background: #eef3fb; border-color: #d3e0f3; color: #24466f; }
+  &[data-tone="success"] { background: #edf6f0; border-color: #cbe3d3; color: #1f5434; }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: $surface-2;
+  border: 1px solid $line;
+  color: #3d4a50;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+// ---------------------------------------------------------------------------
+// Themed member pages (F17): shared controls follow the AppShell --app-* palette
+// inside any <main data-themed="true">, so they read in both light and dark.
+// The Home feed (<main data-home="true">) uses the same palette, so it shares these rules too
+// (owner report 2026-12-01: the composer's language dropdown opened as a white list in dark mode).
+// ---------------------------------------------------------------------------
+:is([data-themed="true"], [data-home="true"]) {
+  .btn-primary {
+    background: var(--app-accent);
+    color: var(--app-on-orange);
+  }
+  .btn-outline {
+    background: var(--app-surface);
+    color: var(--app-text);
+    border-color: var(--app-border);
+    @include hover { background: var(--app-hover); border-color: var(--app-accent); }
+  }
+  .btn-accent {
+    background: var(--app-accent-soft);
+    color: var(--app-accent-text);
+    border-color: transparent;
+    @include hover { background: var(--app-accent-soft); border-color: var(--app-accent); }
+  }
+  .btn-ghost {
+    color: var(--app-text);
+    @include hover { background: var(--app-hover); }
+  }
+  .btn:disabled, .btn[aria-disabled="true"] {
+    background: var(--app-disabled-bg);
+    border-color: var(--app-disabled-bg);
+    color: var(--app-disabled-text);
+  }
+  .label { color: var(--app-text); }
+  .field-hint { color: var(--app-muted); }
+  .field-error { color: var(--app-danger); }
+  .input {
+    background: var(--app-input-bg);
+    color: var(--app-text);
+    border-color: var(--app-border);
+    box-shadow: none;
+    &::placeholder { color: var(--app-muted); }
+    &:hover:not(:focus-visible):is(select, :not(:read-only)) { border-color: var(--app-card-hover-border); }
+    &:focus-visible { border-color: var(--app-accent); box-shadow: 0 0 0 3px rgba($orange, 0.16); }
+    &:read-only:not(select) { background: var(--app-surface-2); }
+  }
+  select option, select optgroup { background: var(--app-surface); color: var(--app-text); }
+  .chip {
+    background: var(--app-chip-bg);
+    border-color: var(--app-border);
+    color: var(--app-text);
+  }
+}
+
+html[data-theme="dark"] :is([data-themed="true"], [data-home="true"]) {
+  color-scheme: dark;
+  select.input:not([multiple]) { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23a8a29e' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .form-alert {
+    &[data-tone="error"] { background: rgba(239, 68, 68, 0.1); border-color: rgba(239, 68, 68, 0.3); color: #fca5a5; }
+    &[data-tone="info"] { background: rgba(96, 165, 250, 0.1); border-color: rgba(96, 165, 250, 0.28); color: #bfdbfe; }
+    &[data-tone="success"] { background: rgba(74, 222, 128, 0.1); border-color: rgba(74, 222, 128, 0.28); color: #bbf7d0; }
+  }
+}

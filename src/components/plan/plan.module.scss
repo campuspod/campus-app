@@ -1,0 +1,60 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// F25 Study plan — AppShell light/dark palette (--app-*).
+.section { display: grid; gap: 12px; }
+.heading { margin: 0; font-size: 18px; font-weight: 700; color: var(--app-text); }
+.card {
+  padding: 16px 18px;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow);
+  color: var(--app-text);
+}
+.hint, .summary { margin: 0; color: var(--app-muted); font-size: 13.5px; line-height: 1.5; }
+
+.form { display: grid; gap: 14px; }
+.grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.checks { margin: 0; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; min-width: 0; }
+.checks legend { width: 100%; margin-bottom: 6px; }
+.check { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--app-text); }
+.check input, .consent input, .task input { width: 18px; height: 18px; accent-color: var(--app-accent); flex: none; }
+.consent { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: $radius-sm; background: var(--app-accent-soft); color: var(--app-text); line-height: 1.5; }
+
+.tasksWrap { display: grid; gap: 12px; }
+.tasks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.task {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 16px;
+  border: 1px solid var(--app-border);
+  border-radius: 12px;
+  background: var(--app-surface);
+
+  input { margin-top: 3px; }
+  &[data-done] .taskTitle { text-decoration: line-through; color: var(--app-muted); }
+}
+.taskBody { display: grid; gap: 4px; min-width: 0; }
+.taskTitle { font-weight: 700; color: var(--app-text); cursor: pointer; overflow-wrap: anywhere; }
+.taskMeta { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; color: var(--app-muted); font-size: 13px; }
+.kind { padding: 1px 8px; border-radius: 999px; background: var(--app-accent-soft); color: var(--app-accent-text); font-weight: 700; font-size: 12px; }
+.carried { padding: 1px 8px; border-radius: 999px; background: var(--app-pill-bg, rgba(120, 113, 108, 0.14)); color: var(--app-text); font-weight: 700; font-size: 12px; }
+.reason { margin: 0; font-size: 14px; line-height: 1.45; color: var(--app-text); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.week { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 112px), 1fr)); }
+.day { padding: 10px 12px; border: 1px solid var(--app-border); border-radius: 10px; display: grid; gap: 2px; font-size: 13.5px; color: var(--app-text); }
+.day[data-off] { color: var(--app-muted); border-style: dashed; }
+.dayName { font-weight: 700; }
+
+.warn { margin: 0; padding: 10px 14px; border-radius: $radius-sm; border: 1px solid #f59e0b; background: rgba(245, 158, 11, 0.1); color: var(--app-text); line-height: 1.5; }
+.goals { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.goal { padding: 2px 10px; border-radius: 999px; border: 1px solid var(--app-border); font-size: 13px; color: var(--app-text); }
+
+@include below(sm) {
+  .task { grid-template-columns: auto minmax(0, 1fr); }
+  .task > a { grid-column: 2; justify-self: start; }
+}

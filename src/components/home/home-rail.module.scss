@@ -1,0 +1,321 @@
+@use "tokens" as *;
+
+.rail {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+
+  // Owner request (2026-12-01): on two-column layouts the rail stays put while the feed scrolls.
+  // It sits below the 60px top bar; if it is taller than the screen it scrolls inside itself.
+  @media (min-width: $bp-md) {
+    position: sticky;
+    top: 80px;
+    align-self: start;
+    max-height: calc(100vh - 100px);
+    max-height: calc(100dvh - 100px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    // Room for the cards' shadows, which overflow would otherwise clip.
+    padding: 2px 4px 10px;
+    margin: -2px -4px -10px;
+  }
+}
+
+.card {
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow);
+  padding: 15px 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cardTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--app-text);
+}
+
+.headIcon {
+  color: var(--app-accent);
+}
+
+.viewAll {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--app-accent-text);
+  text-decoration: none;
+  white-space: nowrap;
+  &:hover { text-decoration: underline; text-underline-offset: 3px; }
+}
+
+.weekPill {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--app-muted);
+  text-decoration: none;
+  &:hover { color: var(--app-text); }
+}
+
+// ---------- Scope tabs ----------
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--app-border);
+  background: var(--app-surface-2);
+}
+
+.tab {
+  min-height: 28px;
+  padding: 3px 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--app-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &[aria-selected="true"] {
+    background: var(--app-accent-soft);
+    color: var(--app-accent-text);
+  }
+  &:hover:not([aria-selected="true"]) { color: var(--app-text); }
+}
+
+// ---------- Rankings list ----------
+.rankList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.rankRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 10px;
+  background: transparent;
+  font-size: 13px;
+
+  &[data-top] {
+    background: var(--app-accent-soft);
+  }
+}
+
+.rankBadge {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--app-surface-2);
+  color: var(--app-muted);
+
+  &[data-rank="1"] { background: rgba(245, 158, 11, 0.22); color: #f59e0b; }
+  &[data-rank="2"] { background: rgba(148, 163, 184, 0.22); color: #94a3b8; }
+  &[data-rank="3"] { background: rgba(38, 163, 121, 0.22); color: #26a379; }
+}
+
+.rankName {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--app-text);
+}
+
+.rankPts {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--app-text);
+  white-space: nowrap;
+}
+
+.empty {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--app-muted);
+  padding: 4px 2px;
+}
+
+// ---------- Upcoming events ----------
+.eventList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.eventRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--app-line);
+  background: var(--app-surface-2);
+}
+
+.eventTile {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--app-accent-soft);
+  color: var(--app-accent);
+
+  &[data-tone="sage"] {
+    background: rgba(47, 122, 75, 0.14);
+    color: #3d9a61;
+  }
+}
+
+.eventInfo {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.eventName {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--app-text);
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  &:hover { color: var(--app-accent-text); }
+}
+
+.eventMeta {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--app-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eventBtn {
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(41, 174, 130, 0.45);
+  color: var(--app-accent-text);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+  @media (hover: hover) { &:hover { background: var(--app-accent-soft); } }
+}
+
+// ---------- Learning activity ----------
+.goalRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ringWrap {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+
+.ringSvg {
+  display: block;
+}
+
+.ringLabel {
+  position: absolute;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--app-text);
+}
+
+.goalCopy {
+  display: grid;
+  gap: 3px;
+  strong { font-size: 13.5px; font-weight: 700; color: var(--app-text); }
+  span { font-size: 12px; color: var(--app-muted); }
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.statBox {
+  display: grid;
+  gap: 3px;
+  padding: 9px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--app-line);
+  background: var(--app-surface-2);
+  text-decoration: none;
+  text-align: center;
+  transition: border-color 0.15s ease;
+
+  @media (hover: hover) { &:hover { border-color: var(--app-accent); } }
+}
+
+.statTop {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: var(--app-accent);
+
+  strong {
+    font-family: var(--font-display), system-ui, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--app-text);
+  }
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--app-muted);
+  white-space: nowrap;
+}

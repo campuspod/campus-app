@@ -1,0 +1,17 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 96px 24px;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  text-align: center;
+}
+
+.title { @include display(clamp(30px, 5vw, 42px)); }
+.body { color: $muted; font-size: 17px; }
+.ref { color: $muted; font-size: 13px; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px; }

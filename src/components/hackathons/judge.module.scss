@@ -1,0 +1,118 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.title { @include display(clamp(28px, 3.4vw, 40px)); color: $ink; margin-bottom: 10px; }
+.muted { color: $muted; font-size: 15px; }
+
+.context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.trophy { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: $accent-soft; color: #229b72; }
+.sep { padding-left: 14px; border-left: 1px solid $line-strong; font-size: 16px; }
+
+.layout { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 18px; align-items: start; }
+
+.list {
+  @include card;
+  background: $surface;
+  padding: 18px 0 8px;
+  ul { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid $line; }
+  > h2, > p { padding: 0 18px; }
+}
+
+.listTitle { font-size: 22px; color: $ink; }
+
+.item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid $line;
+  border-left: 4px solid transparent;
+  color: $ink;
+  text-decoration: none;
+  @include hover-surface;
+  &[aria-current="true"] { background: $accent-soft; border-left-color: $primary; }
+}
+
+.itemIcon, .bigIcon { display: grid; place-items: center; border-radius: $radius-sm; background: $accent-soft; color: $deep; }
+.itemIcon { width: 40px; height: 40px; }
+.bigIcon { width: 72px; height: 72px; border-radius: $radius; flex: none; }
+.itemText { display: grid; min-width: 0; span { color: $muted; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } }
+
+.state {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #efedec;
+  color: $muted;
+  &[data-state="draft"] { background: #cae7dd; color: $deep; }
+  &[data-state="submitted"] { background: #e3f3e8; color: $success; }
+}
+
+.detail { @include card; background: $surface; padding: 20px 22px; display: grid; gap: 16px; }
+.detailHead { display: flex; gap: 18px; align-items: flex-start; }
+.team { font-size: clamp(22px, 2.4vw, 28px); color: $ink; overflow-wrap: anywhere; }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 8px;
+  a { display: inline-flex; align-items: center; gap: 6px; color: $deep; font-weight: 500; }
+}
+
+.notes { margin-top: 8px; padding: 8px 12px; border-radius: $radius-sm; background: #f6f3f2; white-space: pre-line; overflow-wrap: anywhere; }
+.subTitle { font-family: var(--font-display), system-ui, sans-serif; font-weight: 700; font-size: 20px; color: $ink; }
+
+.scorecard { border: 1px solid $line; border-radius: $radius; overflow: hidden; }
+
+.scoreRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 10px 18px;
+  & + & { border-top: 1px solid $line; }
+  :global(.field-error) { grid-column: 2; justify-self: end; font-size: 13px; }
+}
+
+.critName { font-weight: 700; font-size: 17px; }
+.scoreInput { display: inline-flex; align-items: center; gap: 10px; :global(.input) { width: 110px; } }
+.max { color: $muted; min-width: 40px; }
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  background: #cfe9e0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: $deep;
+}
+
+.buttons { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 12px; }
+.lockedNote { display: inline-flex; align-items: center; gap: 8px; color: $success; font-weight: 600; }
+
+@include below(md) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+@include below(sm) {
+  .detail { padding: 16px; }
+  .detailHead { flex-direction: column; }
+  .scoreRow { padding: 10px 12px; }
+  .scoreInput :global(.input) { width: 84px; }
+  .buttons > * { flex: 1; }
+}

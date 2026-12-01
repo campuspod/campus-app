@@ -1,0 +1,49 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// F23 My Skills — follows the AppShell light/dark palette (--app-*).
+.section { display: grid; gap: 12px; }
+.heading { margin: 0; font-size: 18px; font-weight: 700; color: var(--app-text); }
+.muted { margin: 0; color: var(--app-muted); font-size: 14px; line-height: 1.5; }
+
+.card {
+  padding: 16px 18px;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow);
+}
+
+.readiness { display: grid; gap: 12px; }
+.readinessTop { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+.index { margin: 0; font-size: 15px; color: var(--app-text); }
+.index strong { font-size: 22px; }
+.bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.bar { display: grid; gap: 4px; font-size: 13.5px; color: var(--app-text); }
+.barHead { display: flex; justify-content: space-between; gap: 8px; }
+.track { height: 6px; border-radius: 999px; background: var(--app-ring-track, rgba(120, 113, 108, 0.18)); overflow: hidden; }
+.fill { height: 100%; border-radius: inherit; background: var(--app-accent); }
+
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.row { display: grid; gap: 6px; }
+.rowHead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.skill { margin: 0; font-size: 16px; font-weight: 700; color: var(--app-text); }
+.badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--app-accent-soft);
+  color: var(--app-accent-text);
+}
+.badge[data-status="unknown"] { background: var(--app-pill-bg, rgba(120, 113, 108, 0.14)); color: var(--app-text); }
+.badge[data-status="demonstrated"],
+.badge[data-status="retained"] { background: rgba(22, 163, 74, 0.14); color: #166534; }
+.meta { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--app-muted); font-size: 13.5px; }
+.reason { margin: 0; color: var(--app-text); font-size: 14px; line-height: 1.5; }
+.mistakes { margin: 0; color: var(--app-muted); font-size: 13.5px; }
+
+:global(html[data-theme="dark"]) [data-themed="true"] {
+  .badge[data-status="demonstrated"],
+  .badge[data-status="retained"] { background: rgba(74, 222, 128, 0.16); color: #86efac; }
+}

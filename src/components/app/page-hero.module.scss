@@ -1,0 +1,206 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// Quiz-Hub-style hero for the F17 member sections (light defaults, dark override below).
+.hero {
+  --ph-bg: linear-gradient(112deg, #ffffff 10%, #effaf7 62%, #d4f2e8 100%);
+  --ph-border: #c1e5d9;
+  --ph-glow-core: rgba(38, 162, 120, 0.16);
+  --ph-glow-mid: rgba(46, 195, 145, 0.06);
+  --ph-grid: rgba(15, 132, 93, 0.1);
+  --ph-ring: rgba(15, 132, 93, 0.16);
+  --ph-glyph: #119a6c;
+  --ph-glyph-fill: rgba(38, 162, 120, 0.07);
+  --ph-spark: rgba(15, 132, 93, 0.45);
+
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 0;
+  padding: 12px 22px;
+  border: 1px solid var(--ph-border);
+  border-radius: 16px;
+  background: var(--ph-bg);
+  box-shadow: var(--app-shadow);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+:global(html[data-theme="dark"]) [data-themed="true"] .hero {
+  --ph-bg: linear-gradient(112deg, #131110 8%, #091a14 65%, #06271c 100%);
+  --ph-border: rgba(41, 174, 130, 0.24);
+  --ph-glow-core: rgba(41, 174, 130, 0.3);
+  --ph-glow-mid: rgba(41, 174, 130, 0.09);
+  --ph-grid: rgba(41, 174, 130, 0.13);
+  --ph-ring: rgba(41, 174, 130, 0.2);
+  --ph-glyph: #68dbb5;
+  --ph-glyph-fill: rgba(41, 174, 130, 0.12);
+  --ph-spark: rgba(104, 219, 181, 0.6);
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 3px;
+  max-width: 720px;
+}
+
+.label {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--app-accent-text);
+}
+
+:global(html[data-theme="dark"]) [data-themed="true"] .label {
+  color: var(--app-accent);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(19px, 1.9vw, 23px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--app-text);
+}
+
+.lead {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--app-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.art {
+  position: relative;
+  z-index: 0;
+  width: 200px;
+  height: 100px;
+  margin: -22px -12px -22px 0;
+  flex: none;
+  pointer-events: none;
+}
+
+.grid path {
+  fill: none;
+  stroke: var(--ph-grid);
+  stroke-width: 1;
+}
+
+.rings ellipse {
+  fill: none;
+  stroke: var(--ph-ring);
+  stroke-width: 1;
+  stroke-dasharray: 2 5;
+}
+
+.sparks {
+  fill: var(--ph-spark);
+  stroke: var(--ph-spark);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+
+.glyph {
+  fill: var(--ph-glyph-fill);
+  stroke: var(--ph-glyph);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  path[d^="M"]:not([d$="Z"]) { fill: none; }
+  circle { fill: var(--ph-glyph-fill); }
+}
+
+@include below(sm) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px 14px;
+    min-height: 0;
+  }
+  .art {
+    position: absolute;
+    right: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+    opacity: 0.45;
+  }
+}
+
+// Hero actions — same shapes as the Quiz Hub challenge buttons.
+.cta,
+.ctaGhost {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: filter 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+
+  &:focus-visible { outline: 3px solid var(--app-accent); outline-offset: 2px; }
+}
+
+.cta {
+  border: 0;
+  background: var(--app-accent);
+  color: var(--app-on-orange);
+  box-shadow: 0 6px 18px rgba(38, 162, 120, 0.22);
+
+  @media (hover: hover) { &:hover { filter: brightness(1.06); } }
+}
+
+.ctaGhost {
+  border: 1px solid var(--ph-border);
+  background: color-mix(in srgb, var(--app-surface) 70%, transparent);
+  color: var(--app-text);
+  font-weight: 600;
+
+  @media (hover: hover) { &:hover { border-color: var(--app-accent); background: var(--app-surface); } }
+}
+
+// Compact variant (Messages): a slim band so the conversation keeps the height.
+.hero[data-compact] {
+  min-height: 0;
+  padding: 10px 20px;
+
+  .title { font-size: clamp(18px, 1.7vw, 21px); }
+  .art { width: 170px; height: 84px; margin: -24px -12px -24px 0; }
+}
+
+// Slim band (owner request 2026-11-30): actions sit beside the copy, not under it.
+.copy:has(.actions) {
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 20px;
+  max-width: none;
+
+  > :not(.actions) { grid-column: 1; }
+  .actions { grid-column: 2; grid-row: 1 / span 3; align-self: center; margin-top: 0; flex-wrap: nowrap; }
+}
+
+@include below(md) {
+  .copy:has(.actions) {
+    grid-template-columns: minmax(0, 1fr);
+    .actions { grid-column: 1; grid-row: auto; margin-top: 6px; flex-wrap: wrap; }
+  }
+}

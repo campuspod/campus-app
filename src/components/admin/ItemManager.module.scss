@@ -1,0 +1,101 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.manager {
+  display: grid;
+  gap: 18px;
+}
+
+.newBtn { justify-self: start; }
+
+.create {
+  @include card;
+  background: $surface;
+  padding: 20px;
+}
+
+.createTitle {
+  margin-bottom: 14px;
+  font-size: 20px;
+  color: $ink;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.row {
+  @include card;
+  background: $surface;
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.summary {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.thumb {
+  flex: none;
+  width: 260px;
+}
+
+.text {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+  color: $ink;
+  font-size: 15px;
+}
+
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: $ink;
+  overflow-wrap: anywhere;
+}
+
+.body {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  color: $muted;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.pill {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-body), system-ui, sans-serif;
+
+  &[data-state="Live"] { background: #e3f3e8; color: $success; }
+  &[data-state="Scheduled"] { background: $accent-soft; color: $deep; }
+  &[data-state="Ended"] { background: #efedec; color: $muted; }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@include below(sm) {
+  .summary { flex-direction: column; }
+  .thumb { width: 100%; max-width: 320px; }
+  .row { padding: 16px; }
+}

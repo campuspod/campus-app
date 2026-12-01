@@ -1,0 +1,33 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  text-decoration: none;
+  color: $deep;
+  border-radius: $radius-sm;
+}
+
+// Heights per placement; width follows the image's aspect ratio.
+.lockup, .mark { display: block; width: auto; height: 38px; }
+.logo[data-size="sm"] :is(.lockup, .mark) { height: 30px; }
+.logo[data-size="lg"] :is(.lockup, .mark) { height: clamp(44px, 6vw, 60px); }
+
+.word {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+
+  .logo[data-size="lg"] & { font-size: clamp(28px, 4vw, 40px); }
+  .logo[data-size="sm"] & { font-size: 20px; }
+}
+
+@include below(sm) {
+  .lockup, .mark { height: 30px; }
+  .word { font-size: 19px; }
+}

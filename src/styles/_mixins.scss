@@ -1,0 +1,119 @@
+@use "sass:list";
+@use "sass:map";
+
+@use "tokens" as *;
+
+@mixin below($bp) {
+  @if $bp == sm { @media (max-width: #{$bp-sm - 1px}) { @content; } }
+  @else if $bp == md { @media (max-width: #{$bp-md - 1px}) { @content; } }
+}
+
+@mixin container {
+  width: 100%;
+  max-width: $container;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 32px);
+}
+
+@mixin card {
+  background: var(--app-surface, #{$surface});
+  border: 1px solid var(--app-border, #{$line});
+  border-radius: $radius;
+  box-shadow: var(--app-shadow, #{$shadow-sm});
+}
+
+/** Soft rounded icon tile in a section accent colour (see $accents). */
+@mixin accent-tile($name, $size: 36px) {
+  $pair: map.get($accents, $name);
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: $size;
+  height: $size;
+  border-radius: calc(#{$size} * 0.3);
+  // Themed dark pages set --app-tile-keep: 0% → deep translucent tile, lighter glyph (F17).
+  background: color-mix(in srgb, #{list.nth($pair, 1)} var(--app-tile-keep, 100%), color-mix(in srgb, #{list.nth($pair, 2)} 34%, #141210));
+  color: color-mix(in srgb, #{list.nth($pair, 2)} var(--app-tile-keep, 100%), color-mix(in srgb, #{list.nth($pair, 2)} 38%, #ffffff));
+}
+
+/** Small uppercase label above a heading. */
+@mixin eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--app-muted, #{$muted});
+}
+
+@mixin display($size) {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  // Calm refresh: headings sit ~15% smaller than the original S01–S20 scale.
+  font-size: calc(#{$size} * 0.85);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--app-text, #{$ink});
+}
+
+@mixin focus-ring {
+  outline: 3px solid rgba($primary, 0.4);
+  outline-offset: 2px;
+}
+
+// ---------------------------------------------------------------------------
+// Hover system — one look per kind of interactive element (see docs/DESIGN.md).
+// Hover only applies on pointer devices and never to the current/selected/
+// disabled item, so selected tabs and disabled buttons don't flicker.
+// ---------------------------------------------------------------------------
+$hover-ease: 0.18s cubic-bezier(0.2, 0.7, 0.3, 1);
+
+@mixin hover-transition {
+  transition: background-color $hover-ease, color $hover-ease, border-color $hover-ease, box-shadow $hover-ease, transform $hover-ease;
+}
+
+@mixin hover {
+  @media (hover: hover) {
+    &:hover:not(:disabled):not([aria-disabled="true"]):not([aria-current]):not([data-checked]) {
+      @content;
+    }
+  }
+}
+
+/** Rows, menu items, nav items, icon buttons, pill tabs: quiet neutral fill, text darkens. */
+@mixin hover-surface {
+  @include hover-transition;
+  cursor: pointer;
+  @include hover {
+    background: var(--app-hover, #{$hover-fill});
+    color: var(--app-text, #{$ink});
+  }
+}
+
+/** Inline text links (names, breadcrumbs, "View profile"): primary + underline. */
+@mixin hover-link {
+  @include hover-transition;
+  @include hover {
+    color: var(--app-accent-text, #{$primary});
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+/** Whole-card links: deeper shadow, slightly stronger border, 2px lift. */
+@mixin hover-card {
+  @include hover-transition;
+  @include hover {
+    border-color: var(--app-card-hover-border, #{$line-strong});
+    box-shadow: var(--app-card-hover-shadow, #{$shadow-md});
+    transform: translateY(-2px);
+  }
+}
+
+/** Underlined tabs: primary text + a hint of the active underline. */
+@mixin hover-tab {
+  @include hover-transition;
+  @include hover {
+    color: var(--app-accent-text, #{$primary});
+    border-bottom-color: var(--app-border, #{$line-strong});
+  }
+}

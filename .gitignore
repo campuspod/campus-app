@@ -1,0 +1,25 @@
+node_modules/
+.next/
+.next-*/
+out/
+.env
+.env.local
+.env.*.local
+*.log
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+
+# Copied from node_modules/pyodide by scripts/runtimes.mjs
+public/runtimes/pyodide/
+
+# Owner credential dumps — never commit
+credentials.txt
+credential.txt
+
+# Playwright E2E (F22)
+test-results/
+playwright-report/
+tests/.e2e-state/
+blob-report/
+test-reports/

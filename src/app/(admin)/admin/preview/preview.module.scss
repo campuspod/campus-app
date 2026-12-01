@@ -1,0 +1,22 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 10px clamp(16px, 4vw, 32px);
+  background: $deep;
+  color: #fff;
+  font-size: 15px;
+}
+
+.fallback {
+  @include container;
+  padding-block: 48px;
+}

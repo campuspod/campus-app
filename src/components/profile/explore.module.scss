@@ -1,0 +1,120 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.page { max-width: 1220px; padding: 20px clamp(16px, 2.5vw, 28px) 56px; display: grid; gap: 16px; align-content: start; color: var(--app-text); }
+.head { display: flex; justify-content: space-between; gap: 12px; }
+.title { @include display(clamp(30px, 3.6vw, 44px)); }
+.lead { margin-top: 4px; font-size: 17px; color: var(--app-text); }
+
+.discover { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+
+.discoverCard {
+  @include card;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--app-surface);
+  border-radius: 14px;
+  color: var(--app-text);
+  text-decoration: none;
+  @include hover-card;
+  > svg { flex: none; padding: 10px; width: 44px; height: 44px; border-radius: 12px; background: var(--app-accent-soft); color: var(--app-accent); }
+  strong { display: block; font-family: var(--font-display), system-ui, sans-serif; font-size: 16px; color: var(--app-text); }
+  small { display: block; color: var(--app-muted); font-size: 13px; }
+}
+
+.sectionTitle { margin-top: 6px; font-family: var(--font-display), system-ui, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; color: var(--app-text); }
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 10px; border: 1px solid var(--app-border); border-radius: 14px; background: var(--app-surface); box-shadow: var(--app-shadow); :global(.input), :global(.btn) { min-height: 42px; } }
+
+.searchBox {
+  position: relative;
+  flex: 1 1 320px;
+  svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--app-muted); pointer-events: none; }
+  :global(.input) { padding-left: 44px; }
+}
+
+.segmented {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--app-surface-2);
+  border: 1px solid var(--app-border);
+  a {
+    padding: 6px 14px;
+    border-radius: 9px;
+    color: var(--app-muted);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    @include hover-surface;
+    &[aria-current="page"] { background: var(--app-accent); color: var(--app-on-orange); }
+  }
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+}
+
+.card {
+  @include card;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px 16px;
+  padding: 18px;
+  background: var(--app-surface);
+  border-radius: 14px;
+  @include hover-card;
+}
+
+.cardLink { border-radius: 50%; height: max-content; }
+.body { display: grid; gap: 4px; align-content: start; min-width: 0; }
+
+.name {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--app-text);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  @include hover-link;
+}
+
+.meta { display: flex; align-items: center; gap: 6px; color: var(--app-muted); font-size: 14px; overflow-wrap: anywhere; svg { color: var(--app-accent-text); flex: none; } }
+
+.skills {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  a {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--app-accent-soft);
+    color: var(--app-text);
+    font-size: 13px;
+    text-decoration: none;
+    @include hover-surface;
+  }
+}
+
+.action { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
+
+@include below(md) {
+  .discover { grid-template-columns: minmax(0, 1fr); }
+}
+
+@include below(sm) {
+  .controls :global(.btn) { flex: 1; }
+  .segmented { width: 100%; a { flex: 1; text-align: center; } }
+  .action { justify-content: stretch; > * { width: 100%; } }
+}

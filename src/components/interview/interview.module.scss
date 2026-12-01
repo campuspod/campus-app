@@ -1,0 +1,47 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// F27 Interview practice — AppShell light/dark palette (--app-*).
+.section { display: grid; gap: 12px; }
+.heading { margin: 0; font-size: 18px; font-weight: 700; color: var(--app-text); }
+.card {
+  padding: 16px 18px;
+  border: 1px solid var(--app-border);
+  border-radius: 14px;
+  background: var(--app-surface);
+  box-shadow: var(--app-shadow);
+  color: var(--app-text);
+  display: grid;
+  gap: 8px;
+}
+.meta { margin: 0; color: var(--app-muted); font-size: 13.5px; line-height: 1.5; }
+.start { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); align-items: end; }
+.start > :last-child, .start > p { grid-column: 1 / -1; }
+.session { display: grid; gap: 14px; }
+.questions { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.q { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
+.label { margin: 6px 0 0; font-size: 13.5px; font-weight: 700; color: var(--app-text); }
+.answer { margin: 0; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.5; }
+.points { margin: 0; padding-left: 20px; display: grid; gap: 4px; line-height: 1.5; }
+.rubric { margin: 8px 0 0; padding: 0; border: 0; display: grid; gap: 10px; min-width: 0; }
+.dim { display: grid; gap: 6px; }
+.dimLabel { font-weight: 600; font-size: 14px; }
+.scale { display: flex; flex-wrap: wrap; gap: 6px; }
+.score {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid var(--app-border);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 13.5px;
+
+  input { width: 16px; height: 16px; accent-color: var(--app-accent); }
+  &:has(input:checked) { border-color: var(--app-accent); background: var(--app-accent-soft); }
+}
+.anchor { color: var(--app-muted); font-size: 12px; }
+.history { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.historyRow { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; padding: 10px 14px; border: 1px solid var(--app-border); border-radius: 12px; color: var(--app-text); }
+.off { margin: 0; padding: 10px 14px; border-radius: $radius-sm; border: 1px dashed var(--app-border); color: var(--app-muted); font-size: 14px; }

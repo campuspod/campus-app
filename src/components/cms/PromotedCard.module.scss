@@ -1,0 +1,94 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  min-height: 236px;
+  padding: 22px;
+  border-radius: $radius;
+  isolation: isolate;
+
+  &[data-theme="burgundy"] {
+    background: $panel-dark;
+    color: #fff;
+    .title, .kind { color: #fff; }
+    .cta { background: #faf5f3; color: $deep; &:is(a) { @include hover { background: $accent; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); } } }
+  }
+
+  &[data-theme="peach"] {
+    background: $accent-soft;
+    color: $ink;
+    .title { color: $deep; }
+    .cta { background: $deep; color: #fff; &:is(a) { @include hover { background: $primary; box-shadow: 0 4px 12px rgba($deep, 0.2); } } }
+  }
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 72%;
+}
+
+// Paid-placement disclosure: plain text, never a pill (owner decision 2026-11-30).
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.kind {
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.title {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  // Sized for the 340px rail, not the viewport.
+  font-size: 26px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-bottom: 14px;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding: 9px 14px;
+  white-space: nowrap;
+  border-radius: $radius-sm;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+
+  &:is(a) { @include hover-transition; }
+}
+
+.art {
+  position: absolute;
+  z-index: 0;
+  right: 14px;
+  bottom: 16px;
+  width: 28%;
+  max-width: 100px;
+  pointer-events: none;
+}
+
+// Wider single-column layouts (rail stacks under the feed) have room for bigger art.
+@include below(md) {
+  .copy { max-width: 74%; }
+  .art { width: 26%; max-width: 150px; }
+}

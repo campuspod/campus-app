@@ -1,0 +1,542 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+$pad: clamp(16px, 2.5vw, 28px);
+
+// ---------- Setup (S04) ----------
+.setupPage {
+  max-width: 900px;
+  padding: 32px $pad 64px;
+}
+
+.setupTitle {
+  @include display(clamp(30px, 4vw, 44px));
+  color: $ink;
+}
+
+.underline {
+  background: linear-gradient(transparent 82%, rgba($accent, 0.9) 82%, rgba($accent, 0.9) 92%, transparent 92%);
+}
+
+.setupLead {
+  margin: 8px 0 24px;
+  color: $ink;
+  font-size: 18px;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+.section {
+  @include card;
+  background: $surface;
+  border-radius: $radius-lg;
+  padding: 18px 22px 22px;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid $line;
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: $radius-sm;
+  background: $accent-soft;
+  color: $deep;
+}
+
+.sectionTitle {
+  font-size: clamp(20px, 2.2vw, 24px);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 28px;
+}
+
+.photo {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 12px;
+  padding-right: 28px;
+  border-right: 1px solid $line;
+}
+
+.uploadNote {
+  color: $muted;
+  font-size: 13px;
+  text-align: center;
+}
+
+.detailFields {
+  display: grid;
+  gap: 16px;
+}
+
+.locked {
+  position: relative;
+  :global(.input) { padding-right: 42px; }
+}
+
+.lockIcon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: $ink;
+}
+
+.verified {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: $muted;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.twoColDivided {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 40px;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    border-left: 1px solid $line;
+  }
+}
+
+.dropzone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 66px;
+  padding: 12px;
+  border: 1.5px dashed #47cca0;
+  border-radius: $radius-sm;
+  background: #f7f2f0;
+  color: $ink;
+
+  &[aria-disabled="true"] { opacity: 0.7; }
+}
+
+.dropTitle { font-weight: 600; }
+.dropHint { color: $muted; font-size: 13px; }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 7px 10px;
+  border: 1px solid $line-strong;
+  border-radius: $radius-sm;
+  background: #fff;
+
+  &:focus-within { border-color: $primary; outline: 3px solid rgba($primary, 0.2); }
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px 4px 12px;
+  border-radius: $radius-sm;
+  background: $accent-soft;
+  color: $deep;
+  font-weight: 600;
+  font-size: 14px;
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    @include hover-surface;
+  }
+}
+
+.chipInput {
+  flex: 1;
+  min-width: 120px;
+  min-height: 32px;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 15px;
+  background: transparent;
+}
+
+.portfolio {
+  display: grid;
+  gap: 14px;
+}
+
+.portfolioRow {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 20px;
+  padding: 14px 16px;
+  border: 1px solid $line;
+  border-radius: $radius;
+  background: $surface;
+}
+
+.portfolioIntro {
+  display: flex;
+  gap: 12px;
+  padding-right: 16px;
+  border-right: 1px solid $line;
+}
+
+.portfolioTitle { font-size: 18px; color: $ink; }
+.portfolioHelp { margin-top: 2px; color: $muted; font-size: 13px; }
+
+.portfolioItems {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  gap: 8px;
+  align-items: start;
+
+  > div:only-of-type,
+  .itemWide { grid-column: 1 / 3; }
+}
+
+.removeItem {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 46px;
+  border: 0;
+  border-radius: $radius-sm;
+  background: transparent;
+  color: $muted;
+  cursor: pointer;
+  @include hover-surface;
+}
+
+.itemActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.footer {
+  display: grid;
+  justify-items: end;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid $line;
+}
+
+// ---------- Profile (S05) ----------
+.profilePage {
+  max-width: 1240px;
+  padding: 20px $pad 64px;
+  display: grid;
+  gap: 18px;
+}
+
+.header {
+  @include card;
+  overflow: hidden;
+  background: $surface;
+  border-radius: $radius-lg;
+}
+
+.banner {
+  height: 90px;
+  background:
+    radial-gradient(circle at 88% -30%, rgba(#fff, 0.7) 0 22%, transparent 23%),
+    radial-gradient(circle at 70% 140%, rgba($accent, 0.55) 0 30%, transparent 31%),
+    linear-gradient(115deg, #efe4f6 0%, #f8e6ee 45%, #e0f6ef 100%);
+}
+
+.headerBody {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 24px;
+  padding: 0 28px 22px;
+}
+
+.bigAvatar {
+  margin-top: -50px;
+  border: 5px solid $surface;
+  border-radius: 50%;
+  height: max-content;
+}
+
+.identity {
+  padding-top: 16px;
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.name {
+  @include display(clamp(28px, 3vw, 36px));
+  color: $ink;
+  overflow-wrap: anywhere;
+}
+
+.headline { color: $muted; font-size: 17px; }
+
+.metaLine {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: $ink;
+  svg { color: $primary; flex: none; }
+}
+
+.mutual { margin-top: 6px; color: $ink; }
+
+// Connect + Message stack in one narrow column so the name keeps its width.
+.headerAction { padding-top: 24px; display: grid; gap: 10px; align-content: start; justify-items: stretch; }
+
+.connectBox { display: grid; gap: 6px; justify-items: end; }
+.connectRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+.connect { min-width: 180px; font-size: 17px; }
+.connState { display: inline-flex; align-items: center; gap: 6px; color: $deep; font-weight: 600; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid $line;
+  overflow-x: auto;
+}
+
+.tab {
+  padding: 10px 16px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: $ink;
+  font-size: 17px;
+  text-decoration: none;
+  white-space: nowrap;
+
+  @include hover-tab;
+  &[aria-current="page"] { color: $primary; font-weight: 700; border-bottom-color: $primary; }
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  gap: 18px;
+  align-items: start;
+}
+
+.mainCol, .sideCol { display: grid; gap: 18px; }
+
+.panel {
+  @include card;
+  background: $surface;
+  padding: 18px 22px;
+}
+
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 21px;
+  color: $ink;
+  svg { color: $deep; }
+}
+
+.count {
+  padding: 0 9px;
+  border-radius: 999px;
+  background: $accent-soft;
+  color: $deep;
+  font-size: 14px;
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.projectCard {
+  overflow: hidden;
+  border: 1px solid $line;
+  border-radius: $radius;
+  background: #fff;
+}
+
+.projectCover {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 7;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(#fff, 0.35) 0 18%, transparent 19%),
+    linear-gradient(135deg, $accent-soft, $accent);
+  span {
+    font-family: var(--font-display), system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 44px;
+    color: rgba($deep, 0.55);
+  }
+}
+
+.projectBody { padding: 12px 16px 16px; display: grid; gap: 4px; }
+.projectTitle { font-size: 17px; color: $ink; overflow-wrap: anywhere; }
+.projectText { color: $muted; font-size: 14px; overflow-wrap: anywhere; }
+.projectLink a { color: $primary; font-weight: 600; font-size: 14px; }
+
+.pills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill, .skill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: $accent-soft;
+  color: $ink;
+  font-size: 15px;
+}
+
+.skill a { color: inherit; text-decoration: none; @include hover-link; }
+
+.about { white-space: pre-line; overflow-wrap: anywhere; }
+
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li + li { border-top: 1px solid $line; }
+  a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    color: $ink;
+    text-decoration: none;
+    svg { color: $deep; }
+    @include hover-link;
+  }
+}
+
+.ext { margin-left: auto; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  li { display: flex; align-items: center; gap: 10px; padding: 10px 0; svg { color: $primary; flex: none; } }
+  li + li { border-top: 1px solid $line; }
+}
+
+.issuer { color: $muted; }
+.emptyText { color: $muted; }
+
+// ---------- Lists (connections, search) ----------
+.listPage {
+  max-width: 900px;
+  padding: 28px $pad 64px;
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.pageTitle { @include display(clamp(28px, 3vw, 36px)); }
+
+.searchForm {
+  display: flex;
+  gap: 10px;
+}
+
+.people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.person {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid $line;
+  &:last-child { border-bottom: 0; }
+}
+
+.personText { min-width: 0; }
+.personName { font-weight: 700; color: $deep; text-decoration: none; @include hover-link; }
+.personMeta, .personSkills { color: $muted; font-size: 14px; overflow-wrap: anywhere; }
+
+// ---------- Responsive ----------
+@include below(md) {
+  .overview { grid-template-columns: minmax(0, 1fr); }
+  .portfolioRow { grid-template-columns: minmax(0, 1fr); }
+  .portfolioIntro { border-right: 0; padding-right: 0; }
+  .headerBody { grid-template-columns: auto minmax(0, 1fr); }
+  .headerAction { grid-column: 1 / -1; padding-top: 0; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: flex-start; }
+  .connectBox { justify-items: start; }
+  .connectRow { justify-content: flex-start; }
+}
+
+@include below(sm) {
+  .section { padding: 16px; }
+  .details { grid-template-columns: minmax(0, 1fr); }
+  .photo { border-right: 0; padding-right: 0; }
+  .twoCol, .twoColDivided { grid-template-columns: minmax(0, 1fr); }
+  .twoColDivided::before { display: none; }
+  .itemRow { grid-template-columns: minmax(0, 1fr) auto; > div { grid-column: 1 !important; } .removeItem { grid-column: 2; grid-row: 1; } }
+  .footer { justify-items: stretch; }
+  .headerBody { grid-template-columns: minmax(0, 1fr); padding: 0 18px 18px; }
+  .bigAvatar { width: max-content; :global(span), img { width: 120px !important; height: 120px !important; font-size: 44px !important; } }
+  .identity { padding-top: 0; }
+  .connect { width: 100%; }
+  .person { grid-template-columns: auto minmax(0, 1fr); > div:last-child { grid-column: 1 / -1; } }
+  .searchForm { flex-direction: column; }
+}

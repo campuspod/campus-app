@@ -1,0 +1,184 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fbf9f8;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 0 clamp(16px, 2.5vw, 32px);
+  background: #fdfbf9;
+  border-bottom: 1px solid $line;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.role {
+  padding-left: 20px;
+  border-left: 1px solid $line-strong;
+  font-weight: 600;
+  color: $ink;
+  white-space: nowrap;
+}
+
+.badge {
+  padding: 6px 14px;
+  border-radius: $radius-sm;
+  background: $accent-soft;
+  color: $primary;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.memberLink {
+  padding-right: 14px;
+  border-right: 1px solid $line-strong;
+  color: $deep;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: $accent;
+  color: $deep;
+  font-weight: 700;
+}
+
+.who {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: $muted;
+  font-size: 15px;
+}
+
+.signOut { gap: 6px; }
+
+.body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+
+.side {
+  border-right: 1px solid $line;
+  padding: 36px 10px;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: $radius-sm;
+  color: $ink;
+  font-size: 15px;
+  text-decoration: none;
+
+  svg { flex: none; color: $deep; }
+
+  &:is(a) { @include hover-surface; }
+
+  &[aria-current="page"] {
+    background: $accent-soft;
+    color: $primary;
+    font-weight: 600;
+    svg { color: $primary; }
+  }
+
+  &[aria-disabled="true"] {
+    color: #9a8b90;
+    cursor: default;
+    svg { color: #b9aaae; }
+  }
+}
+
+.later {
+  margin-left: auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #f0eeed;
+  color: $muted;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.main {
+  min-width: 0;
+  padding: 32px clamp(16px, 2.5vw, 28px) 56px;
+}
+
+@include below(md) {
+  .body { grid-template-columns: minmax(0, 1fr); }
+
+  .side {
+    position: sticky;
+    top: 72px;
+    z-index: 10;
+    padding: 8px 12px;
+    border-right: 0;
+    border-bottom: 1px solid $line;
+    background: #fbf9f8;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav ul {
+    display: flex;
+    gap: 6px;
+    width: max-content;
+  }
+
+  .navItem {
+    min-height: 40px;
+    padding: 8px 12px;
+    gap: 8px;
+    white-space: nowrap;
+    svg { width: 18px; height: 18px; }
+  }
+
+  .who { display: none; }
+}
+
+@include below(sm) {
+  .top { min-height: 60px; }
+  .side { top: 60px; }
+  .role, .memberLink { display: none; }
+  .badge { padding: 4px 10px; font-size: 14px; }
+  .signOut span { display: none; }
+  .signOut { padding-inline: 10px; }
+  .main { padding-top: 24px; }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "teavm-javac",
+  "description": "OpenJDK javac + TeaVM compiled to WebAssembly (WasmGC). Used by the Campus Pod in-browser Java runner (Local practice only).",
+  "source": "https://teavm.org/playground/ (build of https://github.com/konsoletyper/teavm-javac)",
+  "upstreamLastModified": "2025-06-15T11:05:04Z",
+  "retrieved": "2026-11-22",
+  "licenses": {
+    "teavm-javac sources": "Apache-2.0 (per-file headers, Copyright Alexey Andreev)",
+    "TeaVM and its class library": "Apache-2.0",
+    "OpenJDK javac (compiled into compiler.wasm)": "GPL-2.0 with Classpath Exception"
+  },
+  "files": {
+    "compiler.wasm": "a79245353ac623df4fde5740bb2bedacedc9c98544253f01aa4b63268f9cb8ba",
+    "compiler.wasm-runtime.js": "75b2b94394f162c384d42d540836375cdbb0207e6e5605b92a18ce56eb158741",
+    "compile-classlib-teavm.bin": "4ed72de9e6ea1b58adfaa1b75c30379d7bccde71c529f795df383d62045367d9",
+    "runtime-classlib-teavm.bin": "e62ab99ce291a3379abc0756a1e80f4796f00c60fee655e488b82e37b469d5b7"
+  }
+}

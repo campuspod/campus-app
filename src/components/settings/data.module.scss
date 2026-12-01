@@ -1,0 +1,9 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// F29 Your data — AppShell palette (--app-*), with light fallbacks.
+.stack { display: grid; gap: 14px; }
+.card { padding: 16px 18px; border: 1px solid var(--app-border, $line); border-radius: 14px; background: var(--app-surface, #fff); display: grid; gap: 10px; color: var(--app-text, $ink); }
+.title { margin: 0; font-size: 18px; font-weight: 700; }
+.muted { margin: 0; color: var(--app-muted, $muted); font-size: 14px; line-height: 1.5; }
+.inline { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 12px; .input { max-width: 220px; } label { width: 100%; } }

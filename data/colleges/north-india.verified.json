@@ -1,0 +1,1224 @@
+{
+  "verifiedAt": "2026-11-21T16:09:18.534Z",
+  "method": "Fetched the official website; required the final host to be the college domain and the institution name on the page. Colleges whose sites failed in Node (certificate chains, JS-rendered pages) were re-checked in a real browser.",
+  "passed": [
+    {
+      "name": "Indian Institute of Technology Delhi",
+      "domain": "iitd.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://home.iitd.ac.in",
+      "evidence": {
+        "title": "Home Page : IIT Delhi",
+        "matched": "iit delhi",
+        "finalUrl": "https://home.iitd.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.533Z"
+    },
+    {
+      "name": "Netaji Subhas University of Technology",
+      "domain": "nsut.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "http://www.nsut.ac.in",
+      "evidence": {
+        "title": "Homepage | NSUT",
+        "matched": "netaji subhas",
+        "finalUrl": "http://www.nsut.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indraprastha Institute of Information Technology Delhi",
+      "domain": "iiitd.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.iiitd.ac.in",
+      "evidence": {
+        "title": "IIIT-Delhi",
+        "matched": "browser check",
+        "finalUrl": "https://www.iiitd.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Indira Gandhi Delhi Technical University for Women",
+      "domain": "igdtuw.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.igdtuw.ac.in",
+      "evidence": {
+        "title": "IGDTUW - Delhi",
+        "matched": "igdtuw",
+        "finalUrl": "https://www.igdtuw.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Jamia Millia Islamia",
+      "domain": "jmi.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.jmi.ac.in",
+      "evidence": {
+        "title": "Official Website of Jamia Millia Islamia - Jamia Millia Islamia",
+        "matched": "jamia millia",
+        "finalUrl": "https://www.jmi.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Jawaharlal Nehru University",
+      "domain": "jnu.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.jnu.ac.in",
+      "evidence": {
+        "title": "Home | Official Website of Jawaharlal Nehru University, New Delhi, India",
+        "matched": "jawaharlal nehru university",
+        "finalUrl": "https://www.jnu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "University of Delhi",
+      "domain": "du.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.du.ac.in",
+      "evidence": {
+        "title": "Home - Delhi University",
+        "matched": "university of delhi",
+        "finalUrl": "https://www.du.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Guru Gobind Singh Indraprastha University",
+      "domain": "ipu.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.ipu.ac.in",
+      "evidence": {
+        "title": "Guru Gobind Singh Indraprastha University (Official Website)",
+        "matched": "guru gobind singh indraprastha",
+        "finalUrl": "https://www.ipu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Jamia Hamdard",
+      "domain": "jamiahamdard.edu",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "http://www.jamiahamdard.edu",
+      "evidence": {
+        "title": "Jamia Hamdard",
+        "matched": "jamia hamdard",
+        "finalUrl": "http://www.jamiahamdard.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Shri Ram College of Commerce",
+      "domain": "srcc.edu",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.srcc.edu",
+      "evidence": {
+        "title": "SRCC",
+        "matched": "shri ram college of commerce",
+        "finalUrl": "https://www.srcc.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "St. Stephen's College",
+      "domain": "ststephens.edu",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.ststephens.edu",
+      "evidence": {
+        "title": "Welcome to St. Stephen's College",
+        "matched": "stephen",
+        "finalUrl": "https://www.ststephens.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Miranda House",
+      "domain": "mirandahouse.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.mirandahouse.ac.in",
+      "evidence": {
+        "title": "Miranda House - University College for Women",
+        "matched": "miranda house",
+        "finalUrl": "https://www.mirandahouse.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Lady Shri Ram College for Women",
+      "domain": "lsr.edu.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://lsr.edu.in",
+      "evidence": {
+        "title": "Lady Shri Ram College &#8211; Excellence in women&#039;s education",
+        "matched": "lady shri ram",
+        "finalUrl": "https://lsr.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Hansraj College",
+      "domain": "hansrajcollege.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.hansrajcollege.ac.in",
+      "evidence": {
+        "title": "Hansraj College, University of Delhi",
+        "matched": "hansraj",
+        "finalUrl": "https://www.hansrajcollege.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Kirori Mal College",
+      "domain": "kmc.du.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.kmc.du.ac.in",
+      "evidence": {
+        "title": "Home | Kirori Mal College",
+        "matched": "kirori mal",
+        "finalUrl": "https://www.kmc.du.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Ramjas College",
+      "domain": "ramjas.du.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://ramjas.du.ac.in",
+      "evidence": {
+        "title": "Ramjas College | Home",
+        "matched": "browser check",
+        "finalUrl": "https://ramjas.du.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Maharaja Agrasen Institute of Technology",
+      "domain": "mait.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.mait.ac.in",
+      "evidence": {
+        "title": "Welcome to MAIT",
+        "matched": "maharaja agrasen",
+        "finalUrl": "https://www.mait.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Bharati Vidyapeeth's College of Engineering, New Delhi",
+      "domain": "bvcoend.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://bvcoend.ac.in",
+      "evidence": {
+        "title": "Bharati Vidyapeeths College of Engineering &#8211; New Delhi",
+        "matched": "bharati vidyapeeth",
+        "finalUrl": "https://bvcoend.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Bhagwan Parshuram Institute of Technology",
+      "domain": "bpitindia.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://bpitindia.ac.in",
+      "evidence": {
+        "title": "bpitindia.ac.in – BPIT (Bhagwan Parshuram Institute of Technology)",
+        "matched": "browser check",
+        "finalUrl": "https://bpitindia.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "All India Institute of Medical Sciences, New Delhi",
+      "domain": "aiims.edu",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.aiims.edu",
+      "evidence": {
+        "title": "AIIMS - All India Institute Of Medical Science",
+        "matched": "all india institute of medical sciences",
+        "finalUrl": "https://www.aiims.edu/index.php/en"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Foreign Trade",
+      "domain": "iift.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.iift.ac.in",
+      "evidence": {
+        "title": "IIFT",
+        "matched": "foreign trade",
+        "finalUrl": "https://www.iift.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Dr. B.R. Ambedkar University Delhi",
+      "domain": "aud.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://aud.delhi.gov.in",
+      "evidence": {
+        "title": "Home | Dr. B. R. Ambedkar University Delhi (aud.ac.in redirects here)",
+        "matched": "browser check",
+        "finalUrl": "https://aud.delhi.gov.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Delhi Pharmaceutical Sciences and Research University",
+      "domain": "dpsru.edu.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://dpsru.edu.in",
+      "evidence": {
+        "title": "DPSRU | Delhi Pharmaceutical Sciences and Research University",
+        "matched": "browser check",
+        "finalUrl": "https://dpsru.edu.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "School of Planning and Architecture, New Delhi",
+      "domain": "spa.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.spa.ac.in",
+      "evidence": {
+        "title": "| School of Planning and Architecture, New Delhi",
+        "matched": "planning and architecture",
+        "finalUrl": "https://www.spa.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "National Institute of Technology Delhi",
+      "domain": "nitdelhi.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://nitdelhi.ac.in",
+      "evidence": {
+        "title": "Home | NIT Delhi",
+        "matched": "national institute of technology delhi",
+        "finalUrl": "https://nitdelhi.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Guru Tegh Bahadur Institute of Technology",
+      "domain": "gtbit.ac.in",
+      "state": "Delhi",
+      "region": "Delhi NCR",
+      "website": "https://www.gtbit.ac.in",
+      "evidence": {
+        "title": "Guru Tegh Bahadur Institute of Technology, GGSIPU",
+        "matched": "browser check",
+        "finalUrl": "https://www.gtbit.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Amity University",
+      "domain": "amity.edu",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.amity.edu",
+      "evidence": {
+        "title": "Amity University – Leading Private University in India | World-Class Education",
+        "matched": "amity",
+        "finalUrl": "https://www.amity.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Shiv Nadar University",
+      "domain": "snu.edu.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://snu.edu.in",
+      "evidence": {
+        "title": "Shiv Nadar University",
+        "matched": "shiv nadar",
+        "finalUrl": "https://snu.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Bennett University",
+      "domain": "bennett.edu.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.bennett.edu.in",
+      "evidence": {
+        "title": "Best UG/PG College for Engineering, Management, Law &amp; Journalism - Bennett University",
+        "matched": "bennett",
+        "finalUrl": "https://www.bennett.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Jaypee Institute of Information Technology",
+      "domain": "jiit.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.jiit.ac.in",
+      "evidence": {
+        "title": "Best Engineering Colleges in Noida, Delhi, NCR | Private B Tech College - JIIT",
+        "matched": "jaypee",
+        "finalUrl": "https://www.jiit.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Galgotias University",
+      "domain": "galgotiasuniversity.edu.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.galgotiasuniversity.edu.in",
+      "evidence": {
+        "title": "India’s Leading Private University in Noida &amp; Delhi - Galgotias University",
+        "matched": "galgotias",
+        "finalUrl": "https://www.galgotiasuniversity.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Sharda University",
+      "domain": "sharda.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.sharda.ac.in",
+      "evidence": {
+        "title": "Sharda University - Best Private University in Delhi, NCR",
+        "matched": "sharda",
+        "finalUrl": "https://www.sharda.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Noida Institute of Engineering and Technology",
+      "domain": "niet.co.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.niet.co.in",
+      "evidence": {
+        "title": "NIET Greater Noida | Best Engineering, MBA, MCA & Pharmacy College in Delhi NCR",
+        "matched": "noida institute of engineering",
+        "finalUrl": "https://www.niet.co.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "G.L. Bajaj Institute of Technology and Management",
+      "domain": "glbitm.org",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.glbitm.org",
+      "evidence": {
+        "title": "GLBITM Engineering College in Greater Noida | Best Colleges in Noida for Btech",
+        "matched": "bajaj",
+        "finalUrl": "https://www.glbitm.org/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "KIET Group of Institutions",
+      "domain": "kiet.edu",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.kiet.edu",
+      "evidence": {
+        "title": "Best Engineering, Management, Pharmacy College in UP | KIET University, Delhi-NCR Ghaziabad",
+        "matched": "kiet",
+        "finalUrl": "https://www.kiet.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "ABES Engineering College",
+      "domain": "abes.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.abes.ac.in",
+      "evidence": {
+        "title": "ABES Engineering College for B.Tech, M.Tech, MCA in Delhi, NCR",
+        "matched": "abes",
+        "finalUrl": "https://www.abes.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Ajay Kumar Garg Engineering College",
+      "domain": "akgec.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.akgec.ac.in",
+      "evidence": {
+        "title": "Ajay Kumar Garg Engineering College (AKGEC) | Top Private Engineering Colleges in Ghaziabad UP (Delhi NCR)",
+        "matched": "ajay kumar garg",
+        "finalUrl": "https://www.akgec.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "JSS Academy of Technical Education, Noida",
+      "domain": "jssaten.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.jssaten.ac.in",
+      "evidence": {
+        "title": "JSSATE-NOIDA",
+        "matched": "jss academy",
+        "finalUrl": "https://www.jssaten.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "IMS Engineering College",
+      "domain": "imsec.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "http://www.imsec.ac.in",
+      "evidence": {
+        "title": "",
+        "matched": "ims engineering",
+        "finalUrl": "http://www.imsec.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Galgotias College of Engineering and Technology",
+      "domain": "galgotiacollege.edu",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.galgotiacollege.edu",
+      "evidence": {
+        "title": "India&#039;s Top Private College in Noida | Galgotias College",
+        "matched": "galgotia",
+        "finalUrl": "https://www.galgotiacollege.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Gautam Buddha University",
+      "domain": "gbu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "Delhi NCR",
+      "website": "https://www.gbu.ac.in",
+      "evidence": {
+        "title": "Gautam Buddha University",
+        "matched": "gautam buddha",
+        "finalUrl": "https://www.gbu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Technology Kanpur",
+      "domain": "iitk.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.iitk.ac.in",
+      "evidence": {
+        "title": "Indian Institute of Technology Kanpur | IIT Kanpur",
+        "matched": "iit kanpur",
+        "finalUrl": "https://www.iitk.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Technology (BHU) Varanasi",
+      "domain": "iitbhu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.iitbhu.ac.in",
+      "evidence": {
+        "title": "| Indian Institute of Technology (BHU) Varanasi",
+        "matched": "bhu",
+        "finalUrl": "https://www.iitbhu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Information Technology Allahabad",
+      "domain": "iiita.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.iiita.ac.in",
+      "evidence": {
+        "title": "| Indian Institute of Information Technology, Allahabad",
+        "matched": "information technology allahabad",
+        "finalUrl": "https://www.iiita.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Motilal Nehru National Institute of Technology Allahabad",
+      "domain": "mnnit.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.mnnit.ac.in",
+      "evidence": {
+        "title": "MNNIT Allahabad | Motilal Nehru National Institute of Technology Allahabad Prayagraj",
+        "matched": "motilal nehru",
+        "finalUrl": "https://www.mnnit.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Banaras Hindu University",
+      "domain": "bhu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.bhu.ac.in",
+      "evidence": {
+        "title": "Home - Banaras Hindu University, Varanasi, India.",
+        "matched": "banaras hindu",
+        "finalUrl": "https://www.bhu.ac.in/Site/Home/1_2_7047_Main-Site"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Aligarh Muslim University",
+      "domain": "amu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.amu.ac.in",
+      "evidence": {
+        "title": "Aligarh Muslim University | AMU",
+        "matched": "browser check",
+        "finalUrl": "https://www.amu.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "University of Lucknow",
+      "domain": "lkouniv.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.lkouniv.ac.in",
+      "evidence": {
+        "title": "University of Lucknow",
+        "matched": "university of lucknow",
+        "finalUrl": "https://www.lkouniv.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "University of Allahabad",
+      "domain": "allduniv.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.allduniv.ac.in",
+      "evidence": {
+        "title": "University of Allahabad",
+        "matched": "university of allahabad",
+        "finalUrl": "https://www.allduniv.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Harcourt Butler Technical University",
+      "domain": "hbtu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://hbtu.ac.in",
+      "evidence": {
+        "title": "HBTU",
+        "matched": "harcourt butler",
+        "finalUrl": "https://hbtu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Madan Mohan Malaviya University of Technology",
+      "domain": "mmmut.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.mmmut.ac.in",
+      "evidence": {
+        "title": "Madan Mohan Malaviya University of Technology, Gorakhpur (U.P.) India",
+        "matched": "madan mohan malaviya",
+        "finalUrl": "https://www.mmmut.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Institute of Engineering and Technology, Lucknow",
+      "domain": "ietlucknow.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.ietlucknow.ac.in",
+      "evidence": {
+        "title": "Welcome to Institute of Engineering &amp; Technology Lucknow | Institute of Engineering &amp; Technology, Lucknow",
+        "matched": "institute of engineering and technology",
+        "finalUrl": "https://www.ietlucknow.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Dr. A.P.J. Abdul Kalam Technical University",
+      "domain": "aktu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://aktu.ac.in",
+      "evidence": {
+        "title": ":: Dr. A.P.J. Abdul Kalam Technical University Uttar Pradesh, Lucknow ::",
+        "matched": "abdul kalam technical",
+        "finalUrl": "https://aktu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Management Lucknow",
+      "domain": "iiml.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.iiml.ac.in",
+      "evidence": {
+        "title": "Home | Official Website of Indian Institute of Management,Lucknow",
+        "matched": "management lucknow",
+        "finalUrl": "https://www.iiml.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Information Technology Lucknow",
+      "domain": "iiitl.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://iiitl.ac.in",
+      "evidence": {
+        "title": "Indian Institute of Information Technology, Lucknow",
+        "matched": "iiit lucknow",
+        "finalUrl": "https://iiitl.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Kamla Nehru Institute of Technology",
+      "domain": "knit.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://knit.ac.in",
+      "evidence": {
+        "title": "Kamla Nehru Institute of Technology, Sultanpur (U.P.) - KNIT",
+        "matched": "browser check",
+        "finalUrl": "https://knit.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Bundelkhand University",
+      "domain": "bujhansi.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.bujhansi.ac.in",
+      "evidence": {
+        "title": "Home | Official Website of Bundelkhand University Jhansi (BU Jhansi)",
+        "matched": "bundelkhand",
+        "finalUrl": "https://www.bujhansi.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Chaudhary Charan Singh University",
+      "domain": "ccsuniversity.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.ccsuniversity.ac.in",
+      "evidence": {
+        "title": "Chaudhary Charan Singh University, Meerut",
+        "matched": "charan singh",
+        "finalUrl": "https://www.ccsuniversity.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "GLA University",
+      "domain": "gla.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.gla.ac.in",
+      "evidence": {
+        "title": "Private University in Uttar Pradesh, India | GLA Group",
+        "matched": "browser check",
+        "finalUrl": "https://www.gla.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Babu Banarasi Das University",
+      "domain": "bbdu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://bbdu.ac.in",
+      "evidence": {
+        "title": "Babu Banarasi Das University (BBDU) | Top Private University in Lucknow",
+        "matched": "babu banarasi das",
+        "finalUrl": "https://bbdu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Dayalbagh Educational Institute",
+      "domain": "dei.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.dei.ac.in",
+      "evidence": {
+        "title": "Dayalbagh Educational Institute (dei.ac.in/dei/)",
+        "matched": "browser check",
+        "finalUrl": "https://www.dei.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Sam Higginbottom University of Agriculture, Technology and Sciences",
+      "domain": "shiats.edu.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.shiats.edu.in",
+      "evidence": {
+        "title": "SHUATS: Sam Higginbottom University of Agriculture, Technology And Sciences",
+        "matched": "higginbottom",
+        "finalUrl": "https://www.shiats.edu.in/index.asp"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "King George's Medical University",
+      "domain": "kgmu.org",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.kgmu.org",
+      "evidence": {
+        "title": "",
+        "matched": "king george",
+        "finalUrl": "https://www.kgmu.org/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Rajiv Gandhi Institute of Petroleum Technology",
+      "domain": "rgipt.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.rgipt.ac.in",
+      "evidence": {
+        "title": "Official Website of Rajiv Gandhi Institute of Petroleum Technology, Jais, Amethi, India.",
+        "matched": "petroleum technology",
+        "finalUrl": "https://www.rgipt.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Mahatma Jyotiba Phule Rohilkhand University",
+      "domain": "mjpru.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://mjpru.ac.in",
+      "evidence": {
+        "title": "Mahatma Jyotiba Phule Rohilkhand University, Bareilly",
+        "matched": "rohilkhand",
+        "finalUrl": "https://mjpru.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Dr. Ram Manohar Lohiya National Law University",
+      "domain": "rmlnlu.ac.in",
+      "state": "Uttar Pradesh",
+      "region": "North India",
+      "website": "https://www.rmlnlu.ac.in",
+      "evidence": {
+        "title": "Dr. Ram Manohar Lohiya National Law University, Lucknow, UP, India",
+        "matched": "browser check",
+        "finalUrl": "https://www.rmlnlu.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Indian Institute of Technology Ropar",
+      "domain": "iitrpr.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.iitrpr.ac.in",
+      "evidence": {
+        "title": "IIT Ropar",
+        "matched": "ropar",
+        "finalUrl": "https://www.iitrpr.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Dr. B.R. Ambedkar National Institute of Technology Jalandhar",
+      "domain": "nitj.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.nitj.ac.in",
+      "evidence": {
+        "title": "Dr B R Ambedkar National Institute of Technology, Jalandhar",
+        "matched": "jalandhar",
+        "finalUrl": "https://www.nitj.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Thapar Institute of Engineering and Technology",
+      "domain": "thapar.edu",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.thapar.edu",
+      "evidence": {
+        "title": "Best Engineering College in India | TIET, Patiala",
+        "matched": "thapar",
+        "finalUrl": "https://www.thapar.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Lovely Professional University",
+      "domain": "lpu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.lpu.in",
+      "evidence": {
+        "title": "India’s Best Private University in Punjab - LPU",
+        "matched": "browser check",
+        "finalUrl": "https://www.lpu.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Chitkara University",
+      "domain": "chitkara.edu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.chitkara.edu.in",
+      "evidence": {
+        "title": "Chitkara University - Best University In India (Punjab, Himachal &amp; Haryana)",
+        "matched": "chitkara",
+        "finalUrl": "https://www.chitkara.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Chandigarh University",
+      "domain": "cuchd.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.cuchd.in",
+      "evidence": {
+        "title": "Best Private University in Punjab, North India (India) - Chandigarh University",
+        "matched": "chandigarh university",
+        "finalUrl": "https://www.cuchd.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Punjabi University, Patiala",
+      "domain": "punjabiuniversity.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.punjabiuniversity.ac.in",
+      "evidence": {
+        "title": "Punjabi University, Patiala | Higher Education Institute | NAAC \"A\" Grade | Punjab",
+        "matched": "punjabi university",
+        "finalUrl": "https://www.punjabiuniversity.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Guru Nanak Dev University",
+      "domain": "gndu.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.gndu.ac.in",
+      "evidence": {
+        "title": "Guru Nanak Dev University (gndu.ac.in → digital.gndu.ac.in)",
+        "matched": "browser check",
+        "finalUrl": "https://www.gndu.ac.in"
+      },
+      "verifiedAt": "2026-11-21T16:16:49.744Z",
+      "verifiedBy": "browser"
+    },
+    {
+      "name": "Punjab Agricultural University",
+      "domain": "pau.edu",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://pau.edu",
+      "evidence": {
+        "title": "Punjab Agricultural University - PAU - Ludhiana, Punjab - INDIA - pau.edu",
+        "matched": "punjab agricultural",
+        "finalUrl": "https://pau.edu/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "I.K. Gujral Punjab Technical University",
+      "domain": "ptu.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://ptu.ac.in",
+      "evidence": {
+        "title": "I.K. Gujral Punjab Technical University Jalandhar &#8211; Punjab &#8211; One of the leading state technical university developed under the a",
+        "matched": "gujral",
+        "finalUrl": "https://ptu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Guru Nanak Dev Engineering College, Ludhiana",
+      "domain": "gndec.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.gndec.ac.in",
+      "evidence": {
+        "title": "Guru Nanak Dev Engineering College, Ludhiana |",
+        "matched": "guru nanak dev engineering",
+        "finalUrl": "https://www.gndec.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Sant Longowal Institute of Engineering and Technology",
+      "domain": "sliet.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://sliet.ac.in",
+      "evidence": {
+        "title": "Sant Longowal Institute of Engineering &amp; Technology &#8211; The Institute Website",
+        "matched": "longowal",
+        "finalUrl": "https://sliet.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Management Amritsar",
+      "domain": "iimamritsar.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.iimamritsar.ac.in",
+      "evidence": {
+        "title": "Home - IIM Amritsar",
+        "matched": "amritsar",
+        "finalUrl": "https://www.iimamritsar.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Indian Institute of Science Education and Research Mohali",
+      "domain": "iisermohali.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.iisermohali.ac.in",
+      "evidence": {
+        "title": "Home",
+        "matched": "mohali",
+        "finalUrl": "https://www.iisermohali.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "All India Institute of Medical Sciences, Bathinda",
+      "domain": "aiimsbathinda.edu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.aiimsbathinda.edu.in",
+      "evidence": {
+        "title": "Home || AIIMS || Bathinda",
+        "matched": "bathinda",
+        "finalUrl": "https://www.aiimsbathinda.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Central University of Punjab",
+      "domain": "cup.edu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.cup.edu.in",
+      "evidence": {
+        "title": "Home 2 | Central University of Punjab",
+        "matched": "central university of punjab",
+        "finalUrl": "https://www.cup.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Rajiv Gandhi National University of Law",
+      "domain": "rgnul.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.rgnul.ac.in",
+      "evidence": {
+        "title": "Rajiv Gandhi National University of Law Punjab [ACCREDITED BY NAAC WTH 'A' GRADE]",
+        "matched": "rajiv gandhi national university of law",
+        "finalUrl": "https://www.rgnul.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Guru Angad Dev Veterinary and Animal Sciences University",
+      "domain": "gadvasu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.gadvasu.in",
+      "evidence": {
+        "title": "GADVASU - Guru Angad Dev Veterinary And Animal Sciences University",
+        "matched": "guru angad dev",
+        "finalUrl": "https://www.gadvasu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Maharaja Ranjit Singh Punjab Technical University",
+      "domain": "mrsptu.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.mrsptu.ac.in",
+      "evidence": {
+        "title": "MRSPTU",
+        "matched": "maharaja ranjit singh",
+        "finalUrl": "https://www.mrsptu.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Baba Farid University of Health Sciences",
+      "domain": "bfuhs.ac.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://bfuhs.ac.in",
+      "evidence": {
+        "title": "Baba Farid University of Health Sciences, Faridkot",
+        "matched": "baba farid",
+        "finalUrl": "https://bfuhs.ac.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Desh Bhagat University",
+      "domain": "deshbhagatuniversity.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://deshbhagatuniversity.in",
+      "evidence": {
+        "title": "Desh Bhagat University – Top Ranked University in Punjab",
+        "matched": "desh bhagat",
+        "finalUrl": "https://deshbhagatuniversity.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "DAV University, Jalandhar",
+      "domain": "davuniversity.org",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://davuniversity.org",
+      "evidence": {
+        "title": "Top University in Jalandhar - Best Institute in Jalandhar Punjab",
+        "matched": "dav university",
+        "finalUrl": "https://davuniversity.org/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "CT University",
+      "domain": "ctuniversity.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.ctuniversity.in",
+      "evidence": {
+        "title": "Top Private University in Punjab for Quality Education | CT University (CTU)",
+        "matched": "ct university",
+        "finalUrl": "https://www.ctuniversity.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Chandigarh Group of Colleges, Landran",
+      "domain": "cgc.edu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.cgc.edu.in",
+      "evidence": {
+        "title": "Chandigarh Group of Colleges, Landran (CGC) | 25 Years of Excellence | NAAC A+",
+        "matched": "chandigarh group of colleges",
+        "finalUrl": "https://www.cgc.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    },
+    {
+      "name": "Khalsa College, Amritsar",
+      "domain": "khalsacollege.edu.in",
+      "state": "Punjab",
+      "region": "North India",
+      "website": "https://www.khalsacollege.edu.in",
+      "evidence": {
+        "title": "Khalsa College - Amritsar",
+        "matched": "khalsa college",
+        "finalUrl": "https://www.khalsacollege.edu.in/"
+      },
+      "verifiedAt": "2026-11-21T16:09:18.534Z"
+    }
+  ],
+  "failed": [
+    {
+      "name": "Delhi Technological University",
+      "domain": "dtu.ac.in",
+      "reason": "unreachable (403)"
+    },
+    {
+      "name": "Hindu College",
+      "domain": "hinducollege.ac.in",
+      "reason": "unreachable (502)"
+    },
+    {
+      "name": "Integral University",
+      "domain": "iul.ac.in",
+      "reason": "unreachable (AbortError)"
+    },
+    {
+      "name": "Rayat Bahra University",
+      "domain": "rayatbahrauniversity.edu.in",
+      "reason": "unreachable (522)"
+    }
+  ]
+}

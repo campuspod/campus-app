@@ -1,0 +1,249 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+.pageTitle {
+  @include display(clamp(28px, 3.2vw, 40px));
+  color: $ink;
+  margin-bottom: 22px;
+}
+
+.lead {
+  max-width: 64ch;
+  margin: -10px 0 22px;
+  color: $muted;
+}
+
+.card {
+  @include card;
+  background: $surface;
+  border-radius: $radius-lg;
+  padding: 22px 22px 8px;
+  margin-bottom: 26px;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 18px;
+}
+
+.tile {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 54px;
+  height: 54px;
+  border-radius: $radius;
+  background: $accent-soft;
+  color: $deep;
+}
+
+.cardTitle {
+  font-size: clamp(20px, 2vw, 24px);
+  color: $ink;
+}
+
+.cardSub {
+  margin-top: 2px;
+  color: $muted;
+}
+
+.count {
+  margin-left: auto;
+  padding: 7px 14px;
+  border-radius: $radius-sm;
+  background: $accent-soft;
+  color: $primary;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cardBody { padding-bottom: 16px; }
+
+.reviewList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reviewRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 18px 24px;
+  padding: 20px 0;
+  border-top: 1px solid $line;
+}
+
+.reviewText {
+  min-width: 0;
+  color: $ink;
+  font-size: 15px;
+  display: grid;
+  gap: 2px;
+}
+
+.reviewTitle {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: $ink;
+}
+
+.clip {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  a { color: $primary; }
+}
+
+.when {
+  color: $muted;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.rowCta { min-width: 190px; }
+
+.more {
+  padding: 0 0 16px;
+  a { color: $primary; font-weight: 600; @include hover-link; }
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+
+  .card { margin-bottom: 0; padding-bottom: 22px; }
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.note {
+  margin-top: 12px;
+  color: $muted;
+  font-size: 14px;
+}
+
+// College approvals
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid $line;
+  overflow-x: auto;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: $muted;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  @include hover-tab;
+  &[aria-current="page"] { color: $primary; border-bottom-color: $primary; }
+}
+
+.tabCount {
+  min-width: 24px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: $accent-soft;
+  color: $deep;
+  font-size: 13px;
+  text-align: center;
+}
+
+.requestList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.request {
+  @include card;
+  background: $surface;
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  scroll-margin-top: 96px;
+
+  &:target { border-color: $primary; box-shadow: 0 0 0 3px rgba($primary, 0.12); }
+}
+
+.requestHead {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: start;
+}
+
+.requestName {
+  font-size: 19px;
+  color: $ink;
+  overflow-wrap: anywhere;
+}
+
+.meta {
+  color: $muted;
+  font-size: 14px;
+  text-align: right;
+  display: grid;
+  gap: 2px;
+}
+
+.reason {
+  padding: 10px 14px;
+  border-radius: $radius-sm;
+  background: #f5f3f1;
+  color: $ink;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+@include below(md) {
+  .reviewRow {
+    grid-template-columns: auto minmax(0, 1fr);
+    .when { grid-column: 2; margin-top: -10px; }
+    .rowCta { grid-column: 1 / -1; }
+  }
+  .split { grid-template-columns: minmax(0, 1fr); }
+}
+
+@include below(sm) {
+  .card { padding: 18px 16px 6px; }
+  .cardHead { gap: 14px; flex-wrap: wrap; }
+  .tile { width: 46px; height: 46px; }
+  .count { margin-left: 0; }
+  .reviewRow { gap: 12px 14px; }
+  .rowCta { width: 100%; min-width: 0; }
+  .actions > * { flex: 1 1 100%; }
+  .requestHead { grid-template-columns: auto minmax(0, 1fr); }
+  .meta { grid-column: 1 / -1; text-align: left; }
+}
+
+.rewardRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: $radius; background: #f7f2ef; }
+
+.inlineLink {
+  color: $primary;
+  font-weight: 600;
+  @include hover-link;
+}
+
+.quote { font-style: italic; overflow-wrap: anywhere; }
+.notes { margin: 4px 0 0; padding-left: 18px; color: $muted; font-size: 14px; overflow-wrap: anywhere; }
