@@ -325,6 +325,17 @@ function RegisterCard({ autoFocus, email, setEmail, onUnknownDomain, onOpenReque
           />
         </div>
         <FormAlert alert={alert} />
+        <p className={styles.regSwitch}>
+          By creating an account you agree to the{" "}
+          <Link className={styles.regLink} href="/terms">
+            Terms of Use
+          </Link>{" "}
+          and{" "}
+          <Link className={styles.regLink} href="/privacy">
+            Privacy Policy
+          </Link>
+          .
+        </p>
         <button className={styles.regSubmitBtn} type="submit" disabled={!verified || busy === "complete"}>
           {busy === "complete" ? "Creating account…" : "Complete registration"}
         </button>

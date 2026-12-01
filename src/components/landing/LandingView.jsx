@@ -42,7 +42,9 @@ const FOOTER_LINKS = [
   { href: "/", label: "Home" },
   { href: "/#features", label: "Features" },
   { href: "/explore", label: "Explore" },
-  { href: "/#community", label: "Community" },
+  { href: "/community", label: "Community" },
+  { href: "/terms", label: "Terms" },
+  { href: "/privacy", label: "Privacy" },
   { href: "/#why", label: "About" },
 ];
 

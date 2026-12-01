@@ -1,0 +1,92 @@
+@use "tokens" as *;
+@use "mixins" as *;
+
+// F31 public info pages (/community, /terms, /privacy). The hero band is dark in both themes, like
+// /explore; the body uses the theme-aware tokens, so it follows light and dark (<main data-shell-theme>).
+.main {
+  background: $bg;
+  color: $ink;
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(96px, 12vw, 140px) clamp(16px, 4vw, 60px) clamp(40px, 6vw, 64px);
+  background:
+    radial-gradient(ellipse 50% 90% at 85% 0%, rgba(41, 174, 130, 0.18), transparent 70%),
+    #0f0f11;
+  color: #fff;
+}
+.heroInner { max-width: 1120px; margin: 0 auto; display: grid; gap: 12px; }
+.kicker { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #2ec391; }
+.h1 { margin: 0; font-family: var(--font-display), system-ui, sans-serif; font-weight: 800; font-size: clamp(30px, 4.4vw, 52px); line-height: 1.08; letter-spacing: -0.03em; }
+.lead { margin: 0; max-width: 64ch; font-size: clamp(15px, 1.4vw, 17.5px); line-height: 1.6; color: #d6d1cc; }
+.updated { margin: 4px 0 0; font-size: 13.5px; color: #a8a29e; }
+
+.body { max-width: 1120px; margin: 0 auto; padding: clamp(32px, 5vw, 56px) clamp(16px, 4vw, 60px) clamp(48px, 6vw, 80px); display: grid; gap: clamp(32px, 4vw, 48px); }
+.section { display: grid; gap: 14px; }
+.h2 { margin: 0; font-family: var(--font-display), system-ui, sans-serif; font-size: clamp(21px, 2.2vw, 26px); font-weight: 800; letter-spacing: -0.02em; color: $ink; }
+.p { margin: 0; max-width: 72ch; font-size: 15.5px; line-height: 1.65; color: $muted; }
+.p a, .list a, .toc a { color: $primary; text-underline-offset: 3px; }
+
+.grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.card {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  height: 100%;
+  padding: 18px 20px;
+  border: 1px solid $line;
+  border-radius: 16px;
+  background: $surface;
+  color: $ink;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+  @media (hover: hover) { &:hover { border-color: $accent-line; transform: translateY(-2px); } }
+  &:focus-visible { outline: 3px solid $primary; outline-offset: 3px; }
+}
+.cardIcon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: $brand-tint; color: $primary; }
+.cardTitle { margin: 0; font-size: 16.5px; font-weight: 700; color: $ink; }
+.cardText { margin: 0; font-size: 14.5px; line-height: 1.55; color: $muted; }
+.cardLink { font-size: 14px; font-weight: 700; color: $primary; }
+
+.colleges { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.college { display: flex; justify-content: space-between; gap: 10px; padding: 12px 14px; border: 1px solid $line; border-radius: 12px; background: $surface; font-size: 14.5px; color: $ink; overflow-wrap: anywhere; }
+.region { flex: none; color: $muted; font-size: 13px; }
+.note { margin: 0; padding: 14px 16px; border: 1px dashed $line-strong; border-radius: 12px; color: $muted; font-size: 14.5px; line-height: 1.55; }
+
+.list { margin: 0; padding-left: 20px; display: grid; gap: 8px; max-width: 72ch; font-size: 15.5px; line-height: 1.6; color: $muted; strong { color: $ink; } }
+
+.cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 22px 24px; border-radius: 18px; background: #0f0f11; color: #fff; }
+.ctaTitle { margin: 0; font-size: 19px; font-weight: 800; }
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #0f845d;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  @media (hover: hover) { &:hover { background: #0d7553; } }
+  &:focus-visible { outline: 3px solid #2ec391; outline-offset: 3px; }
+}
+
+// Legal pages: table of contents beside the text on wide screens.
+.legal { display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1000px) { .legal { grid-template-columns: 240px minmax(0, 1fr); align-items: start; } }
+.toc {
+  position: sticky;
+  top: 88px;
+  padding: 16px 18px;
+  border: 1px solid $line;
+  border-radius: 14px;
+  background: $surface;
+  ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 14px; }
+}
+.tocTitle { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: $muted; }
+.legalText { display: grid; gap: 28px; }
+.legalText .section { scroll-margin-top: 90px; }
+@media (max-width: 999px) { .toc { position: static; } }

@@ -14,7 +14,7 @@ export function siteUrl() {
 }
 
 /** Routes that are public and indexable. Keep in sync with sitemap.js. */
-export const PUBLIC_ROUTES = ["/", "/explore"];
+export const PUBLIC_ROUTES = ["/", "/explore", "/community", "/terms", "/privacy"];
 
 /** Route prefixes that require a signed-in session. */
 export const PROTECTED_PREFIXES = [

@@ -144,7 +144,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   border: 2px solid var(--app-accent-text);
   color: var(--app-accent-text);
   font-weight: 700;
-  &[data-status="published"] { background: $primary; color: #fff; }
+  &[data-status="published"] { background: $primary; color: $surface; }
   &[data-status="open"], &[data-status="judging"] { background: $accent; color: $deep; }
 }
 

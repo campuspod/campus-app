@@ -10,6 +10,16 @@
 - **Image assets:** the logo, the mark, `src/app/icon.png` and `apple-icon.png` were recoloured the same way. The originals are in `public/brand/original/orange-2026-11/`.
 - **Landing photo:** it now uses `public/images/hero-students-emerald.jpg`. Only strongly saturated orange was changed, so skin tones are untouched.
 
+**Dark theme everywhere (2026-12-01, owner: "sab par banao").**
+- **Theme-aware tokens.** `$bg`, `$surface`, `$surface-2`, `$hover-fill`, `$ink`, `$muted`, `$line`, `$line-strong`, `$primary`, `$brand-tint`, `$accent-soft`, `$accent-line`, `$success` and `$danger` are now CSS variables (`--t-*`). Each has its light value as the fallback, so light pages are unchanged. Use `$<name>-hex` inside Sass colour functions.
+- **Where the dark values apply.** `globals.scss` sets them under `html[data-theme="dark"]`, on these containers:
+  - `[data-themed]`: every member page `<main>`
+  - `[data-home]`
+  - `[data-shell-theme]`: the admin, faculty, organizer and judge shell, the public footer, and the community and legal pages
+- **The light/dark switch** shows on every member page and in the role shells.
+- **`$deep`** stays charcoal for dark panels. Text that used it now uses `$ink`.
+- **White text on `$primary`.** In dark, `$primary` is light emerald, so text on it uses `$surface` instead.
+
 Earlier note: the owner chose the landing page's charcoal-and-orange look for the whole site; this replaces the earlier Ocean & Mustard teal. Orange is the logo's pencil-tip colour. There is no burgundy anywhere except the logo file. The calm layout is unchanged: a soft canvas, white cards with gentle shadows, and one colour per section.
 
 | Token | Value | Use |

@@ -130,7 +130,7 @@ $pad: clamp(16px, 2.5vw, 28px);
 .openTag { background: var(--st-ok-bg, #e3f3e8); color: var(--st-ok-fg, #256b3e); border-radius: 7px; }
 .skillTag { background: var(--app-wash, $surface-2); border: 1px solid var(--app-line); color: var(--app-text); font-weight: 500; }
 .roleTag { background: var(--app-accent-soft); color: var(--app-text); font-weight: 500; }
-.leadTag { background: $primary; color: #fff; }
+.leadTag { background: $primary; color: $surface; }
 .pendingTag { background: $accent; color: $deep; }
 .closedTag { background: var(--app-wash, $hover-fill); color: var(--app-muted); }
 
@@ -263,7 +263,7 @@ $pad: clamp(16px, 2.5vw, 28px);
   white-space: nowrap;
   & + & { border-left: 1px solid var(--app-border); }
   @include hover-surface;
-  &[data-checked] { background: $primary; color: #fff; }
+  &[data-checked] { background: $primary; color: $surface; }
   &:focus-within { outline: 3px solid rgba($primary-hex, 0.4); outline-offset: -3px; }
 }
 

@@ -154,3 +154,11 @@
   .table td { border: 0; padding: 4px 0; }
   .submitRow > * { flex: 1; }
 }
+
+// Dark theme (2026-12-01): answer review tints follow the theme.
+:global(html[data-theme="dark"]) [data-themed="true"] {
+  .option[data-correct] { border-color: rgba(74, 222, 128, 0.45); background: rgba(74, 222, 128, 0.1); }
+  .option[data-chosen]:not([data-correct]) { border-color: rgba(248, 113, 113, 0.45); background: rgba(248, 113, 113, 0.1); }
+  .tag { background: rgba(74, 222, 128, 0.16); }
+  .tagWrong { background: rgba(248, 113, 113, 0.16); }
+}

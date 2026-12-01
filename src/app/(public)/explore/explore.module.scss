@@ -355,6 +355,7 @@ $x-body: var(--font-body), system-ui, sans-serif;
 // ---------- Dark theme (2026-12-01: owner asked for dark on every page) ----------
 // The hero and CTA bands are already dark; the sand body and its cards follow the saved theme.
 :global(html[data-theme="dark"]) {
+  .main { background: #0c0c0c; }
   .body {
     background:
       radial-gradient(ellipse 800px 480px at 100% 0%, rgba(41, 174, 130, 0.12), transparent 70%),

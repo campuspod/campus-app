@@ -5,7 +5,7 @@ import styles from "./PublicChrome.module.scss";
 
 /**
  * Public header. `tone="overlay"` (landing page) sits transparently on the dark hero:
- * the owner's logo (recoloured orange, 2026-11-30), centred links (Features, Community and About jump to sections of this page) with an orange
+ * the owner's logo (recoloured orange, 2026-11-30), centred links (Features and About jump to sections of this page; Explore and Community are their own pages) with an orange
  * underline on the current one, and Log in / Get Started on the right.
  */
 export function PublicHeader({ wordmark, tone, current = "home" }) {
@@ -24,15 +24,15 @@ export function PublicHeader({ wordmark, tone, current = "home" }) {
             <Link className={styles.link} href="/explore" aria-current={current === "explore" ? "page" : undefined}>
               Explore
             </Link>
-            <a className={styles.link} href="/#community">
+            <Link className={styles.link} href="/community" aria-current={current === "community" ? "page" : undefined}>
               Community
-            </a>
+            </Link>
             <a className={styles.link} href="/#why">
               About
             </a>
           </nav>
           <div className={styles.actions}>
-            {current === "home" || current === "explore" ? <ThemeToggle className={styles.themeBtn} /> : null}
+            {["home", "explore", "community", "terms", "privacy"].includes(current) ? <ThemeToggle className={styles.themeBtn} /> : null}
             <Link className={styles.loginBtn} href="/login">
               Log In
             </Link>
@@ -75,6 +75,15 @@ export function PublicFooter({ wordmark }) {
         <nav aria-label="Footer" className={styles.nav}>
           <Link className={styles.link} href="/explore">
             Explore
+          </Link>
+          <Link className={styles.link} href="/community">
+            Community
+          </Link>
+          <Link className={styles.link} href="/terms">
+            Terms
+          </Link>
+          <Link className={styles.link} href="/privacy">
+            Privacy
           </Link>
           <Link className={styles.link} href="/register">
             Register

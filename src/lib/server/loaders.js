@@ -64,3 +64,15 @@ export function getPublishedOpportunities(kind, { limit = 12 } = {}) {
       .toArray(),
   );
 }
+
+/** F31: approved colleges for the public community page (names and regions only). */
+export function getApprovedColleges({ limit = 500 } = {}) {
+  return load((db) =>
+    db
+      .collection("colleges")
+      .find({ status: "approved" }, { projection: { _id: 0, name: 1, region: 1 } })
+      .sort({ name: 1 })
+      .limit(limit)
+      .toArray(),
+  );
+}

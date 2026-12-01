@@ -21,7 +21,7 @@
     font-weight: 600;
     text-decoration: none;
     @include hover-surface;
-    &[aria-current="page"] { background: $primary; color: #fff; }
+    &[aria-current="page"] { background: $primary; color: $surface; }
   }
 }
 

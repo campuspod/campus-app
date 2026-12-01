@@ -3,7 +3,7 @@
 
 .page { max-width: 1240px; padding: 24px clamp(16px, 2.5vw, 28px) 64px; display: grid; gap: 18px; align-content: start; }
 .title { display: flex; align-items: center; gap: 14px; @include display(clamp(26px, 3vw, 36px)); color: $ink; }
-.titleIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: $radius; background: $accent-soft; color: $deep; }
+.titleIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: $radius; background: $accent-soft; color: $ink; }
 .muted { color: $muted; font-size: 15px; }
 
 .grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; align-items: start; }
@@ -18,11 +18,11 @@
   padding: 14px 20px;
   background: $bg;
   font-size: clamp(20px, 2vw, 24px);
-  color: $deep;
+  color: $ink;
 }
 
 .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 18px; }
-.filters { display: flex; gap: 8px; a { padding: 6px 16px; border: 1px solid $line-strong; border-radius: 999px; color: $ink; text-decoration: none; font-weight: 500; @include hover-surface; &[aria-current="page"] { background: $primary; border-color: $primary; color: #fff; } } }
+.filters { display: flex; gap: 8px; a { padding: 6px 16px; border: 1px solid $line-strong; border-radius: 999px; color: $ink; text-decoration: none; font-weight: 500; @include hover-surface; &[aria-current="page"] { background: $primary; border-color: $primary; color: $surface; } } }
 
 .list { list-style: none; margin: 0; padding: 0; }
 

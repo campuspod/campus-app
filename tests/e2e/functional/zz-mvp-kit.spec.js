@@ -206,4 +206,20 @@ test.describe.serial("MVP Kit sections", () => {
     await expect(page.getByText(/invalid, expired or already used/)).toBeVisible();
     expect(page.url()).not.toContain("#");
   });
+
+  test("F31 community, terms and privacy are their own public pages @smoke", async ({ page }) => {
+    await page.goto("/community");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("learn, build and compete");
+    await expect(page.getByText("E2E Test College A")).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Colleges on .* \(2\)/ })).toBeVisible();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/community$/);
+    await expect(page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Community" })).toHaveAttribute("aria-current", "page");
+    for (const [path, title] of [["/terms", "Terms of Use"], ["/privacy", "Privacy Policy"]]) {
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1, name: title })).toBeVisible();
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", new RegExp(`${path}$`));
+    }
+    await page.goto("/");
+    await expect(page.getByRole("navigation", { name: "Footer" }).getByRole("link", { name: "Privacy" })).toHaveAttribute("href", "/privacy");
+  });
 });
