@@ -878,6 +878,12 @@
   text-align: center;
   font-size: 19px;
   font-weight: 600;
+  // E2E theme audit 2026-12-01: the code boxes kept the global white .input fill in dark theme.
+  &:global(.input) {
+    background: var(--r-input-bg, var(--a-input-bg, #fff));
+    border-color: var(--r-input-border, var(--a-input-border, #{$line-strong}));
+    color: var(--r-input-text, var(--a-input-text, #{$ink}));
+  }
 
   &:disabled {
     opacity: 0.6;

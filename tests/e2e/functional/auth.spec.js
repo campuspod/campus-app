@@ -9,8 +9,12 @@ test.describe("login", () => {
     const ctx = await browser.newContext();
     const page = readyPage(await ctx.newPage());
     await page.goto("/login");
-    await page.getByLabel("College email").fill(fx.users.studentB.email);
-    await page.getByLabel("Password", { exact: true }).fill(fx.users.studentB.password);
+    // WebKit can hydrate after the first keystrokes and reset a field; refill until both values stick.
+    await expect(async () => {
+      await page.getByLabel("College email").fill(fx.users.studentB.email);
+      await page.getByLabel("Password", { exact: true }).fill(fx.users.studentB.password);
+      await expect(page.getByLabel("College email")).toHaveValue(fx.users.studentB.email, { timeout: 500 });
+    }).toPass({ timeout: 10_000 });
     await page.getByRole("button", { name: /^Log in/ }).click();
     await expect(page).toHaveURL(/\/home$/);
     await expect(page.getByRole("navigation", { name: "Sections" })).toBeVisible();

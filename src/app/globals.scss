@@ -163,7 +163,9 @@ img, svg { display: block; max-width: 100%; }
   &:focus-visible { border-color: $primary; outline: none; box-shadow: 0 0 0 4px rgba($primary, 0.12); }
   &[aria-invalid="true"] { border-color: $danger; }
   // <select> matches :read-only in browsers; only real read-only text fields get the muted fill.
-  &:read-only:not(select) { background: $surface-2; }
+  // :where() keeps this at .input's own weight, so page/module styles (dark auth pages, themed
+  // sections) win for disabled and read-only fields (E2E theme audit 2026-12-01).
+  &:where(:read-only:not(select)) { background: $surface-2; }
 }
 // Dropdowns: the browser's own arrow sits flush against the edge and differs per browser, so every
 // single-choice <select class="input"> gets one chevron, inset 14px and vertically centred, with room
