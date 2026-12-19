@@ -645,6 +645,17 @@ $o-btn-hover: #a8452b;
 .ctaText { grid-column: 3; grid-row: 1; max-width: 36ch; font-size: 15px; line-height: 1.55; color: #e4dfda; }
 .cta .ctaPrimary { grid-column: 4; grid-row: 1; }
 
+// ---------- What is Campus Pod (F36) ----------
+.what { @include wrap; padding-top: 40px; padding-bottom: 40px; }
+.whatText {
+  margin: 14px 0 0;
+  max-width: 72ch;
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--l-body);
+  a { color: var(--l-accent); font-weight: 600; text-underline-offset: 3px; }
+}
+
 // ---------- Footer ----------
 .footer { padding: 36px 0 32px; }
 .footerInner {

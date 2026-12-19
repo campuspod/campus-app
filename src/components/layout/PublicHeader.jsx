@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { ThemeToggle } from "@/components/landing/ThemeToggle";
+import { SocialLinks } from "@/components/public/SocialLinks";
 import styles from "./PublicChrome.module.scss";
 
 /**
@@ -32,7 +33,7 @@ export function PublicHeader({ wordmark, tone, current = "home" }) {
             </Link>
           </nav>
           <div className={styles.actions}>
-            {["home", "explore", "community", "about", "terms", "privacy"].includes(current) ? <ThemeToggle className={styles.themeBtn} /> : null}
+            {["home", "explore", "community", "about", "faq", "terms", "privacy"].includes(current) ? <ThemeToggle className={styles.themeBtn} /> : null}
             <Link className={styles.loginBtn} href="/login">
               Log In
             </Link>
@@ -82,6 +83,9 @@ export function PublicFooter({ wordmark }) {
           <Link className={styles.link} href="/about">
             About
           </Link>
+          <Link className={styles.link} href="/faq">
+            FAQ
+          </Link>
           <Link className={styles.link} href="/terms">
             Terms
           </Link>
@@ -94,6 +98,7 @@ export function PublicFooter({ wordmark }) {
           <Link className={styles.link} href="/login">
             Log in
           </Link>
+          <SocialLinks className={styles.link} />
         </nav>
       </div>
     </footer>

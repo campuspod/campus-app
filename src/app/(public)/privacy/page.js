@@ -1,14 +1,19 @@
 import Link from "next/link";
 import { LegalPage } from "@/components/public/LegalPage";
+import { JsonLd } from "@/components/public/JsonLd";
 import { getBrand } from "@/lib/server/settings";
+import { pageGraph, pageMetadata } from "@/lib/shared/seo";
 import styles from "@/components/public/info.module.scss";
 
 export const revalidate = 3600;
-export const metadata = {
+const SEO = {
+  path: "/privacy",
   title: "Privacy Policy",
   description: "What Campus Pod collects, why, who can see it, the services that process it, cookies, retention and your rights to export and delete your data.",
-  alternates: { canonical: "/privacy" },
 };
+export async function generateMetadata() {
+  return pageMetadata({ ...SEO, brand: (await getBrand()).wordmark });
+}
 
 const P = ({ children }) => <p className={styles.p}>{children}</p>;
 const L = ({ items }) => (
@@ -203,14 +208,17 @@ export default async function PrivacyPage() {
     },
   ];
   return (
-    <LegalPage
-      wordmark={wordmark}
-      current="privacy"
-      kicker="Legal"
-      title="Privacy Policy"
-      lead={`What ${wordmark} collects, why, who can see it, and how you stay in control.`}
-      updated="1 December 2026"
-      sections={sections}
-    />
+    <>
+      <LegalPage
+        wordmark={wordmark}
+        current="privacy"
+        kicker="Legal"
+        title="Privacy Policy"
+        lead={`What ${wordmark} collects, why, who can see it, and how you stay in control.`}
+        updated="1 December 2026"
+        sections={sections}
+      />
+      <JsonLd data={pageGraph({ ...SEO, brand: wordmark, dateModified: "2026-12-01" })} />
+    </>
   );
 }

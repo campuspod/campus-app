@@ -1,17 +1,22 @@
 import Link from "next/link";
 import { PublicHeader, PublicFooter } from "@/components/layout/PublicHeader";
 import { Icon } from "@/components/admin/icons";
+import { JsonLd } from "@/components/public/JsonLd";
 import { getBrand } from "@/lib/server/settings";
+import { pageGraph, pageMetadata } from "@/lib/shared/seo";
 import { getApprovedColleges } from "@/lib/server/loaders";
 import styles from "@/components/public/info.module.scss";
 
 // Always fresh: a newly approved college should appear right away (E2E 2026-12-01 found a 5-minute stale list).
 export const dynamic = "force-dynamic";
-export const metadata = {
-  title: "Community",
-  description: "Campus Pod is a community of students from verified colleges: post, team up, join hackathons and events, and learn together. See the colleges on Campus Pod and the community guidelines.",
-  alternates: { canonical: "/community" },
+const SEO = {
+  path: "/community",
+  title: "Student community from verified colleges",
+  description: "Students from verified colleges post, team up, join hackathons and learn together on Campus Pod. See the approved colleges and the community guidelines.",
 };
+export async function generateMetadata() {
+  return pageMetadata({ ...SEO, brand: (await getBrand()).wordmark });
+}
 
 const PLACES = [
   { icon: "home", title: "Home feed", text: "Share what you're building, ask questions, post code snippets and achievements, and see what students at your college are up to.", href: "/home" },
@@ -128,6 +133,7 @@ export default async function CommunityPage() {
         </div>
       </main>
       <PublicFooter wordmark={brand.wordmark} />
+      <JsonLd data={pageGraph({ ...SEO, brand: brand.wordmark })} />
     </>
   );
 }

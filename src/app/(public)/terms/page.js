@@ -1,14 +1,19 @@
 import Link from "next/link";
 import { LegalPage } from "@/components/public/LegalPage";
+import { JsonLd } from "@/components/public/JsonLd";
 import { getBrand } from "@/lib/server/settings";
+import { pageGraph, pageMetadata } from "@/lib/shared/seo";
 import styles from "@/components/public/info.module.scss";
 
 export const revalidate = 3600;
-export const metadata = {
+const SEO = {
+  path: "/terms",
   title: "Terms of Use",
   description: "The rules for using Campus Pod: accounts, acceptable use, your content, academic honesty, opportunities and our responsibilities.",
-  alternates: { canonical: "/terms" },
 };
+export async function generateMetadata() {
+  return pageMetadata({ ...SEO, brand: (await getBrand()).wordmark });
+}
 
 const P = ({ children }) => <p className={styles.p}>{children}</p>;
 const L = ({ items }) => (
@@ -166,14 +171,17 @@ export default async function TermsPage() {
     },
   ];
   return (
-    <LegalPage
-      wordmark={wordmark}
-      current="terms"
-      kicker="Legal"
-      title="Terms of Use"
-      lead={`The rules for using ${wordmark}, written to be read. Please read them with the Privacy Policy.`}
-      updated="1 December 2026"
-      sections={sections}
-    />
+    <>
+      <LegalPage
+        wordmark={wordmark}
+        current="terms"
+        kicker="Legal"
+        title="Terms of Use"
+        lead={`The rules for using ${wordmark}, written to be read. Please read them with the Privacy Policy.`}
+        updated="1 December 2026"
+        sections={sections}
+      />
+      <JsonLd data={pageGraph({ ...SEO, brand: wordmark, dateModified: "2026-12-01" })} />
+    </>
   );
 }

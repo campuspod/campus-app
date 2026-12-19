@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { PublicHeader, PublicFooter } from "@/components/layout/PublicHeader";
 import { Icon } from "@/components/admin/icons";
+import { JsonLd } from "@/components/public/JsonLd";
 import { getBrand } from "@/lib/server/settings";
+import { pageGraph, pageMetadata } from "@/lib/shared/seo";
 import { getPublishedOpportunities } from "@/lib/server/loaders";
 import { HACKATHON_MODES } from "@/lib/shared/hackathon-options";
 import { labelFor } from "@/lib/shared/team-options";
@@ -9,11 +11,14 @@ import styles from "./explore.module.scss";
 
 export const revalidate = 300;
 
-export const metadata = {
+const SEO = {
+  path: "/explore",
   title: "Explore hackathons and campus events",
   description: "Browse published hackathons and campus events open for registration, and find teams recruiting students.",
-  alternates: { canonical: "/explore" },
 };
+export async function generateMetadata() {
+  return pageMetadata({ ...SEO, brand: (await getBrand()).wordmark });
+}
 
 const dateFmt = new Intl.DateTimeFormat("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
 
@@ -63,7 +68,7 @@ function Section({ kind, result }) {
         </span>
         <div>
           <h2 id={`${sec.id}-title`} className={styles.h2}>
-            {sec.title}
+            {sec.title}{" "}
             <span className={styles.count}>{items.length ? `${items.length} open` : "None open"}</span>
           </h2>
           <p className={styles.blurb}>{sec.blurb}</p>
@@ -179,6 +184,7 @@ export default async function ExplorePage() {
         </div>
       </main>
       <PublicFooter wordmark={brand.wordmark} />
+      <JsonLd data={pageGraph({ ...SEO, brand: brand.wordmark, type: "CollectionPage" })} />
     </>
   );
 }

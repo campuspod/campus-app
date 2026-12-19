@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/admin/icons";
 import { Logo, LogoMark } from "@/components/brand/Logo";
+import { SocialLinks } from "@/components/public/SocialLinks";
+import { definition } from "@/lib/shared/seo";
 import heroPhoto from "../../../public/images/hero-students-brick.jpg";
 import styles from "./landing.module.scss";
 
@@ -46,6 +48,7 @@ const FOOTER_LINKS = [
   { href: "/terms", label: "Terms" },
   { href: "/privacy", label: "Privacy" },
   { href: "/about", label: "About" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 function Arrow({ size = 18 }) {
@@ -62,7 +65,7 @@ function SplitTitle({ text }) {
   const cut = Math.max(0, words.length - 2);
   return (
     <>
-      {cut ? <span className={styles.block}>{words.slice(0, cut).join(" ")}</span> : null}
+      {cut ? <span className={styles.block}>{words.slice(0, cut).join(" ")}</span> : null}{" "}
       <span className={styles.accent}>{words.slice(cut).join(" ")}</span>
     </>
   );
@@ -202,7 +205,7 @@ export function LandingView({ content: c, leaderboard, wordmark = "Campus Pod" }
           <h1 id="hero-title" className={styles.heroTitle}>
             <span className={styles.titleWhite}>
               {c.heroLine1} {c.heroLine2}
-            </span>
+            </span>{" "}
             <span className={styles.titleOrange}>{c.heroAccent}</span>
           </h1>
           <p className={styles.heroLead}>{c.heroLead}</p>
@@ -302,10 +305,20 @@ export function LandingView({ content: c, leaderboard, wordmark = "Campus Pod" }
         <LaptopMockup />
       </section>
 
+      {/* ---------- What it is (F36) ---------- */}
+      <section id="what-is" className={styles.what} aria-labelledby="what-title">
+        <h2 id="what-title" className={styles.h2}>
+          What is <span className={styles.accentInline}>{wordmark}?</span>
+        </h2>
+        <p className={styles.whatText}>
+          {definition(wordmark)} <Link href="/faq">Read the FAQ</Link>
+        </p>
+      </section>
+
       {/* ---------- Closing call to action ---------- */}
       <section className={styles.cta} aria-labelledby="cta-title">
         <h2 id="cta-title" className={styles.ctaTitle}>
-          Ready to Build, Compete
+          Ready to Build, Compete{" "}
           <br />
           and Grow with <span className={styles.accentInline}>{wordmark}?</span>
         </h2>
@@ -335,6 +348,7 @@ export function LandingFooter({ wordmark = "Campus Pod" }) {
           ))}
           <Link href="/login">Log In</Link>
           <Link href="/register">Register</Link>
+          <SocialLinks />
         </nav>
       </div>
     </footer>

@@ -1,15 +1,20 @@
 import Link from "next/link";
 import { PublicHeader, PublicFooter } from "@/components/layout/PublicHeader";
 import { Icon } from "@/components/admin/icons";
+import { JsonLd } from "@/components/public/JsonLd";
 import { getBrand } from "@/lib/server/settings";
+import { definition, pageGraph, pageMetadata } from "@/lib/shared/seo";
 import styles from "@/components/public/info.module.scss";
 
 export const revalidate = 3600;
-export const metadata = {
-  title: "About",
+const SEO = {
+  path: "/about",
+  title: "About: a verified student platform in India",
   description: "Why Campus Pod exists, what it does for college students, and the principles it is built on: verified colleges, real data only, and privacy by default.",
-  alternates: { canonical: "/about" },
 };
+export async function generateMetadata() {
+  return pageMetadata({ ...SEO, brand: (await getBrand()).wordmark });
+}
 
 const OFFER = [
   { icon: "people", title: "A verified student community", text: "Everyone signs up with a college email from an approved college, so the feed, teams and messages are with real students." },
@@ -45,6 +50,15 @@ export default async function AboutPage() {
         </section>
 
         <div className={styles.body}>
+          <section className={styles.section} aria-labelledby="what-title">
+            <h2 id="what-title" className={styles.h2}>
+              What is {wordmark}?
+            </h2>
+            <p className={styles.p}>
+              {definition(wordmark)} More answers are in the <Link href="/faq">FAQ</Link>.
+            </p>
+          </section>
+
           <section className={styles.section} aria-labelledby="offer-title">
             <h2 id="offer-title" className={styles.h2}>
               What {wordmark} does
@@ -100,6 +114,7 @@ export default async function AboutPage() {
         </div>
       </main>
       <PublicFooter wordmark={wordmark} />
+      <JsonLd data={pageGraph({ ...SEO, brand: wordmark, type: "AboutPage" })} />
     </>
   );
 }
